@@ -1,8 +1,9 @@
 # app-admin
 
-Painel web para o CRUD do catálogo de exercícios (coleção `exercises` do Cloud Firestore).
-React + TypeScript + Vite + React-Bootstrap, com acesso direto ao Firestore pelo Firebase SDK
-(sem backend e, por enquanto, sem autenticação).
+Painel web para o CRUD do catálogo de exercícios (`exercises`) e dos catálogos auxiliares
+(`muscles`, `bodyParts`, `equipment`) no Cloud Firestore. React + TypeScript + Vite +
+React-Bootstrap, com acesso direto ao Firestore pelo Firebase SDK (sem backend) e login por e-mail e
+senha (Firebase Authentication), restrito a administradores.
 
 ## Pré-requisitos
 
@@ -36,18 +37,37 @@ VITE_FIREBASE_APP_ID=...
 Esses valores identificam o projeto e não são segredos; quem protege os dados são as Security Rules.
 O `.env` não é versionado.
 
-### Security Rules (importante)
+## Autenticação e administradores
 
-**Situação atual (temporária, para testes):** o projeto real usa
-`../exercise-catalog-importer/firestore.open-for-testing.rules` — `exercises`, `bodyParts`,
-`equipment` e `muscles` com leitura e escrita públicas. Qualquer pessoa com a configuração Web pode
-alterar ou apagar esses dados.
+Só entra no painel quem tem login no Firebase Authentication **e** um documento `admins/{uid}`
+no Firestore. Estar logado não basta: com login por e-mail e senha, qualquer pessoa pode criar uma
+conta pela API do Firebase, por isso as Security Rules liberam escrita apenas para administradores.
+
+Configuração no console do Firebase (uma vez):
+
+1. **Authentication → Começar → Método de login → E-mail/senha → Ativar** (não é preciso ativar
+   "Link do e-mail").
+2. **Authentication → Configurações → Ações do usuário:** desmarque **"Ativar criação (inscrição)"**,
+   para que ninguém crie contas pelo app (as contas passam a ser criadas só pelo console).
+3. **Authentication → Usuários → Adicionar usuário:** e-mail e senha do administrador. Copie o
+   **UID do usuário**.
+4. **Firestore Database → Iniciar coleção** `admins` → **ID do documento = UID** copiado → campo
+   `email` (texto) com o e-mail. Para revogar, exclua o documento.
+
+Se a conta não for administradora, o painel mostra "Acesso não autorizado" com o UID, para facilitar
+o passo 4. "Esqueci a senha" envia o e-mail de redefinição do Firebase.
+
+### Security Rules
+
+Definidas em `../exercise-catalog-importer/firestore.rules`:
+
+| Coleção | Leitura | Escrita |
+|---|---|---|
+| `exercises`, `muscles`, `bodyParts`, `equipment` | usuário autenticado | administrador |
+| `admins/{uid}` | o próprio usuário | ninguém (só pelo console) |
 
 ```bash
 cd ../exercise-catalog-importer
-# publicar as regras abertas (testes)
-npx firebase-tools deploy --only firestore:rules --config firebase.open-for-testing.json --project treino-academia-cb5f9
-# voltar às regras seguras (leitura autenticada, sem escrita) quando houver autenticação
 npx firebase-tools deploy --only firestore:rules --project treino-academia-cb5f9
 ```
 
@@ -61,28 +81,37 @@ cd ../exercise-catalog-importer
 npx firebase-tools deploy --only firestore:indexes --project treino-academia-cb5f9
 ```
 
-## Execução local com o Firestore Emulator
+## Execução local com o Firebase Emulator
 
-O `firebase.json` desta pasta inicia o emulador com regras abertas (`firestore.emulator.rules`),
-válidas **somente no emulador**.
+Os emuladores usam as mesmas regras de produção (`firebase.json` do importador).
 
 ```bash
-# 1. Emulador (deixe rodando)
-npx firebase-tools emulators:start --only firestore --project demo-exercise-catalog
-
-# 2. Dados: importa os exercícios e catálogos no emulador (Git Bash, outro terminal)
+# 1. Emuladores Firestore + Auth (deixe rodando)
 cd ../exercise-catalog-importer
+npx firebase-tools emulators:start --only firestore,auth --project demo-exercise-catalog
+
+# 2. Dados: importa exercícios e catálogos (Git Bash, outro terminal, mesma pasta)
 FIRESTORE_EMULATOR_HOST=127.0.0.1:8080 FIREBASE_PROJECT_ID=demo-exercise-catalog \
 GOOGLE_APPLICATION_CREDENTIALS= EXERCISES_SOURCE_DIR=../setup/data/exercises/pt-BR \
   scripts/import-exercises.sh FULL --firebase.project-id=demo-exercise-catalog
+
+# 3. Administrador de teste: cria a conta no Auth Emulator e o documento admins/{uid}
+UID=$(curl -s -X POST 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signUp?key=demo' \
+  -H 'Content-Type: application/json' \
+  -d '{"email":"admin@teste.com","password":"senha123","returnSecureToken":true}' \
+  | sed -n 's/.*"localId": *"\([^"]*\)".*/\1/p')
+curl -s -X PATCH -H 'Authorization: Bearer owner' -H 'Content-Type: application/json' \
+  "http://127.0.0.1:8080/v1/projects/demo-exercise-catalog/databases/(default)/documents/admins/$UID" \
+  -d '{"fields":{"email":{"stringValue":"admin@teste.com"}}}'
 ```
 
-`.env` para o emulador:
+`.env` para o emulador (login: `admin@teste.com` / `senha123`):
 
 ```env
 VITE_FIREBASE_API_KEY=demo
 VITE_FIREBASE_PROJECT_ID=demo-exercise-catalog
 VITE_FIRESTORE_EMULATOR_HOST=127.0.0.1:8080
+VITE_AUTH_EMULATOR_HOST=127.0.0.1:9099
 ```
 
 ```bash
@@ -124,11 +153,13 @@ npm run preview    # serve dist/ localmente
 
 ```
 src/
-  config/firebase.ts           inicialização do Firebase (env + emulador opcional)
+  App.tsx                      controle de acesso (login → admin → painel) e menu
+  config/firebase.ts           inicialização do Firebase (Firestore + Auth, emuladores opcionais)
   models/exercise.ts           interfaces
+  services/authService.ts      login, logout, redefinição de senha, verificação de admin
   services/exerciseService.ts  listagem paginada, contagem, criar, editar, excluir
   services/catalogService.ts   coleções muscles, bodyParts, equipment
   utils/                       validação e rótulos
-  components/                  tabela, formulário, modais, campos de lista
-  pages/ExercisesPage.tsx      página de gerenciamento
+  components/                  tabela, formulários, modais, campos de lista
+  pages/                       login, exercícios, catálogos
 ```

@@ -112,9 +112,13 @@ Se vazio, é usado o `project_id` da Service Account (quando houver).
 Arquivo `firestore.rules`:
 
 ```javascript
-match /exercises/{exerciseId} {
-  allow read: if request.auth != null;   // somente usuários autenticados no Firebase Auth
-  allow write: if false;                 // nenhum aplicativo cria/altera/exclui exercícios
+// exercises, muscles, bodyParts, equipment
+allow read: if signedIn();   // usuários autenticados no Firebase Auth
+allow write: if isAdmin();   // só administradores do painel app-admin (documento admins/{uid})
+
+match /admins/{uid} {        // cada usuário lê o próprio documento; escrita só pelo console
+  allow read: if signedIn() && request.auth.uid == uid;
+  allow write: if false;
 }
 ```
 

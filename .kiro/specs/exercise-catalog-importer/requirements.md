@@ -171,7 +171,9 @@ catálogo e que ninguém além do importador o altere.
 
 1. O arquivo `firestore.rules` DEVE permitir leitura de `exercises/{id}` apenas quando
    `request.auth != null`.
-2. As regras DEVEM negar qualquer escrita em `exercises/{id}` por clientes.
+2. As regras DEVEM negar escrita em `exercises/{id}` por clientes, exceto administradores do painel
+   `app-admin` (usuário autenticado com documento `admins/{uid}`; a coleção `admins` não aceita
+   escrita de clientes). *Revisado com a autenticação do painel admin; antes: nenhuma escrita.*
 3. As regras NÃO DEVEM ser substituídas por regras permissivas.
 4. A gravação administrativa DEVE ser controlada por IAM da Service Account (o Admin SDK ignora as
    Security Rules), com permissões mínimas documentadas.

@@ -1,18 +1,71 @@
-import { useCallback, useEffect, useState } from 'react';
-import { Alert, Badge, Container, Nav, Navbar } from 'react-bootstrap';
+import { type ReactNode, useCallback, useEffect, useState } from 'react';
+import { Alert, Badge, Button, Container, Nav, Navbar, Spinner } from 'react-bootstrap';
 import { usingEmulator } from './config/firebase';
 import { CATALOG_LABELS, type CatalogName, type Catalogs } from './models/exercise';
 import { CatalogPage } from './pages/CatalogPage';
 import { ExercisesPage } from './pages/ExercisesPage';
+import { LoginPage } from './pages/LoginPage';
+import { type User, isAdmin, logout, watchAuth } from './services/authService';
 import { loadCatalogs } from './services/catalogService';
 import { errorMessage } from './utils/labels';
 
 type PageId = 'exercises' | CatalogName;
+type Access = 'checking' | 'signed-out' | 'denied' | 'admin';
 
 const EMPTY_CATALOGS: Catalogs = { muscles: [], bodyParts: [], equipment: [] };
 const CATALOG_PAGES: CatalogName[] = ['muscles', 'bodyParts', 'equipment'];
 
+function FullPage({ children }: { children: ReactNode }) {
+  return (
+    <Container className="d-flex flex-column justify-content-center align-items-center text-center" style={{ minHeight: '100vh' }}>
+      {children}
+    </Container>
+  );
+}
+
+/** Controla o acesso: só administradores (documento `admins/{uid}`) veem o painel. */
 export default function App() {
+  const [user, setUser] = useState<User | null>(null);
+  const [access, setAccess] = useState<Access>('checking');
+  const [accessError, setAccessError] = useState('');
+
+  useEffect(() => watchAuth(async (current) => {
+    setUser(current);
+    setAccessError('');
+    if (!current) {
+      setAccess('signed-out');
+      return;
+    }
+    setAccess('checking');
+    try {
+      setAccess((await isAdmin(current)) ? 'admin' : 'denied');
+    } catch (error) {
+      setAccessError(errorMessage(error));
+      setAccess('denied');
+    }
+  }), []);
+
+  if (access === 'checking') {
+    return <FullPage><Spinner /></FullPage>;
+  }
+  if (access === 'signed-out' || !user) {
+    return <LoginPage />;
+  }
+  if (access === 'denied') {
+    return (
+      <FullPage>
+        <h1 className="h4">Acesso não autorizado</h1>
+        <p className="text-muted mb-1">A conta <strong>{user.email}</strong> não é administradora.</p>
+        {accessError && <p className="text-danger small">{accessError}</p>}
+        <p className="text-muted small">UID: <code>{user.uid}</code></p>
+        <Button variant="outline-secondary" onClick={() => void logout()}>Sair</Button>
+      </FullPage>
+    );
+  }
+  return <AdminShell user={user} />;
+}
+
+function AdminShell({ user }: { user: User }) {
   const [page, setPage] = useState<PageId>('exercises');
   const [catalogs, setCatalogs] = useState<Catalogs>(EMPTY_CATALOGS);
   const [catalogsLoading, setCatalogsLoading] = useState(true);
@@ -48,7 +101,11 @@ export default function App() {
                 <Nav.Link key={name} eventKey={name}>{CATALOG_LABELS[name].plural}</Nav.Link>
               ))}
             </Nav>
-            {usingEmulator && <Badge bg="warning" text="dark">Firestore Emulator</Badge>}
+            <div className="d-flex align-items-center gap-3">
+              {usingEmulator && <Badge bg="warning" text="dark">Firebase Emulator</Badge>}
+              <span className="text-light small">{user.email}</span>
+              <Button size="sm" variant="outline-light" onClick={() => void logout()}>Sair</Button>
+            </div>
           </Navbar.Collapse>
         </Container>
       </Navbar>
