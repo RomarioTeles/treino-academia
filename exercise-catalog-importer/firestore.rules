@@ -64,6 +64,11 @@ service cloud.firestore {
       allow read, write: if isAdmin();
     }
 
+    // Convites de alunos: acessados somente pelas Cloud Functions (Admin SDK).
+    match /student_invites/{inviteId} {
+      allow read, write: if false;
+    }
+
     match /admins/{uid} {
       allow read: if signedIn() && request.auth.uid == uid;
       allow write: if false;

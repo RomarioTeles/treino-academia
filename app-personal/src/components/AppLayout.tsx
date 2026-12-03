@@ -14,6 +14,7 @@ export function AppLayout() {
           <Navbar.Collapse id="main-nav">
             <Nav className="me-auto">
               <Nav.Link as={NavLink} to="/" end>Início</Nav.Link>
+              <Nav.Link as={NavLink} to="/alunos">Alunos</Nav.Link>
               <Nav.Link as={NavLink} to="/perfil">Perfil</Nav.Link>
             </Nav>
             <div className="d-flex align-items-center gap-3">

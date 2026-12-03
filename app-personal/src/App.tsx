@@ -7,6 +7,7 @@ import { HomePage } from './pages/HomePage';
 import { LoginPage } from './pages/LoginPage';
 import { ProfilePage } from './pages/ProfilePage';
 import { RegisterPage } from './pages/RegisterPage';
+import { StudentsPage } from './pages/StudentsPage';
 import { UnauthorizedPage } from './pages/UnauthorizedPage';
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
           <Route element={<RequireAccess />}>
             <Route element={<AppLayout />}>
               <Route index element={<HomePage />} />
+              <Route path="alunos" element={<StudentsPage />} />
               <Route path="perfil" element={<ProfilePage />} />
             </Route>
           </Route>
