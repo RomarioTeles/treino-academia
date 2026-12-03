@@ -5,11 +5,13 @@ import { CATALOG_LABELS, type CatalogName, type Catalogs } from './models/exerci
 import { CatalogPage } from './pages/CatalogPage';
 import { ExercisesPage } from './pages/ExercisesPage';
 import { LoginPage } from './pages/LoginPage';
+import { LinksPage } from './pages/LinksPage';
+import { UsersPage } from './pages/UsersPage';
 import { type User, isAdmin, logout, watchAuth } from './services/authService';
 import { loadCatalogs } from './services/catalogService';
 import { errorMessage } from './utils/labels';
 
-type PageId = 'exercises' | CatalogName;
+type PageId = 'exercises' | CatalogName | 'users' | 'links';
 type Access = 'checking' | 'signed-out' | 'denied' | 'admin';
 
 const EMPTY_CATALOGS: Catalogs = { muscles: [], bodyParts: [], equipment: [] };
@@ -100,6 +102,8 @@ function AdminShell({ user }: { user: User }) {
               {CATALOG_PAGES.map((name) => (
                 <Nav.Link key={name} eventKey={name}>{CATALOG_LABELS[name].plural}</Nav.Link>
               ))}
+              <Nav.Link eventKey="users">Usuários</Nav.Link>
+              <Nav.Link eventKey="links">Vínculos</Nav.Link>
             </Nav>
             <div className="d-flex align-items-center gap-3">
               {usingEmulator && <Badge bg="warning" text="dark">Firebase Emulator</Badge>}
@@ -116,10 +120,13 @@ function AdminShell({ user }: { user: User }) {
             Catálogos auxiliares não carregados ({catalogsError}). Os valores serão exibidos como IDs.
           </Alert>
         )}
-        {page === 'exercises'
-          ? <ExercisesPage catalogs={catalogs} />
-          : <CatalogPage key={page} catalog={page} items={catalogs[page]} loading={catalogsLoading}
-              onChanged={reloadCatalogs} />}
+        {page === 'exercises' && <ExercisesPage catalogs={catalogs} />}
+        {page === 'users' && <UsersPage />}
+        {page === 'links' && <LinksPage />}
+        {page !== 'exercises' && page !== 'users' && page !== 'links' && (
+          <CatalogPage key={page} catalog={page} items={catalogs[page]} loading={catalogsLoading}
+            onChanged={reloadCatalogs} />
+        )}
       </Container>
     </>
   );

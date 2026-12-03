@@ -39,6 +39,16 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // Usuários (personal/aluno), mantidos pelo painel admin. ID do documento aleatório.
+    match /users/{userId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Vínculos personal ↔ aluno (marco futuro; personalId/studentId = IDs de users): só administradores.
+    match /personal_students/{linkId} {
+      allow read, write: if isAdmin();
+    }
+
     match /admins/{uid} {
       allow read: if signedIn() && request.auth.uid == uid;
       allow write: if false;

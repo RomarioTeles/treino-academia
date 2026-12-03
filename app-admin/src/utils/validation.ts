@@ -1,4 +1,5 @@
 import type { CatalogItem, Exercise } from '../models/exercise';
+import type { UserInput } from '../models/user';
 
 /** Formato dos valores categóricos: MAIÚSCULAS, sem acentos, com underscore. */
 export const ENUM_VALUE = /^[A-Z][A-Z0-9_]*$/;
@@ -47,6 +48,17 @@ export function validateCatalogItem(item: CatalogItem): FormErrors {
   if (!item.id) errors.id = 'Informe o ID.';
   else if (!ENUM_VALUE.test(item.id)) errors.id = 'Use MAIÚSCULAS, sem acentos, com underscore (ex.: POSTERIOR_DE_COXA).';
   if (!item.name.trim()) errors.name = 'Informe o nome.';
+  return errors;
+}
+
+const EMAIL = /^[^\s@/]+@[^\s@/]+\.[^\s@/]+$/;
+
+export function validateUser(input: UserInput): FormErrors {
+  const errors: FormErrors = {};
+  if (!input.name.trim()) errors.name = 'Informe o nome.';
+  if (!input.email.trim()) errors.email = 'Informe o e-mail.';
+  else if (!EMAIL.test(input.email.trim())) errors.email = 'Informe um e-mail válido.';
+  if (input.roles.length === 0) errors.roles = 'Selecione pelo menos um papel.';
   return errors;
 }
 
