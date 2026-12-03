@@ -6,6 +6,9 @@ import { ForgotPasswordPage } from './pages/ForgotPasswordPage';
 import { InvitePage } from './pages/InvitePage';
 import { LoginPage } from './pages/LoginPage';
 import { ProfilePage } from './pages/ProfilePage';
+import { SessionPage } from './pages/SessionPage';
+import { WorkoutViewPage } from './pages/WorkoutViewPage';
+import { WorkoutsPage } from './pages/WorkoutsPage';
 export default function App() {
   return (
     <BrowserRouter>
@@ -19,6 +22,9 @@ export default function App() {
           <Route element={<RequireAccess />}>
             <Route element={<AppLayout />}>
               <Route index element={<ProfilePage />} />
+              <Route path="treinos" element={<WorkoutsPage />} />
+              <Route path="treinos/:id" element={<WorkoutViewPage />} />
+              <Route path="sessao/:id" element={<SessionPage />} />
             </Route>
           </Route>
           <Route path="*" element={<Navigate to="/" replace />} />

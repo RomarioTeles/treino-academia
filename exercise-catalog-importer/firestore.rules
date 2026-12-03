@@ -67,8 +67,28 @@ service cloud.firestore {
 
     // Fichas de treino: personalId/studentId = IDs de users. O personal lê somente as próprias fichas
     // e só cria/altera fichas de alunos com vínculo ativo. Sem exclusão (a ficha é suspensa).
+    // Aluno ativo dono do documento users/{studentId} (UID associado ao aceitar o convite).
+    function isActiveStudent(studentId) {
+      let student = get(/databases/$(database)/documents/users/$(studentId)).data;
+      return signedIn()
+        && request.auth.token.email_verified == true
+        && student.uid == request.auth.uid
+        && student.roles is list
+        && 'STUDENT' in student.roles
+        && student.get('active', true) == true;
+    }
+
+    function isPublishedWorkoutOf(workoutId, studentId, personalId) {
+      let workout = get(/databases/$(database)/documents/workouts/$(workoutId)).data;
+      return workout.status == 'PUBLISHED' && workout.studentId == studentId && workout.personalId == personalId;
+    }
+
+    // O aluno lê somente as próprias fichas disponibilizadas (PUBLISHED); rascunhos e suspensas ficam ocultos.
+    // O aluno não tem escrita: create/update exigem o personal dono da ficha.
     match /workouts/{workoutId} {
-      allow read: if isAdmin() || isActivePersonal(resource.data.personalId);
+      allow read: if isAdmin()
+        || isActivePersonal(resource.data.personalId)
+        || (resource.data.status == 'PUBLISHED' && isActiveStudent(resource.data.studentId));
       allow create: if isActivePersonal(request.resource.data.personalId)
         && hasActiveLink(request.resource.data.personalId, request.resource.data.studentId)
         && isValidWorkout(request.resource.data)
@@ -78,6 +98,75 @@ service cloud.firestore {
         && request.resource.data.createdAt == resource.data.createdAt
         && isValidWorkout(request.resource.data)
         && (hasActiveLink(resource.data.personalId, request.resource.data.studentId) || isSuspendOnly());
+      allow delete: if false;
+    }
+
+    // A divisão divisionIndex da ficha existe, tem o nome informado e os exercícios copiados são
+    // exatamente os dela (sem exercícios de outras divisões).
+    function isDivisionOf(workoutId, index, name, exercises) {
+      let divisions = get(/databases/$(database)/documents/workouts/$(workoutId)).data.divisions;
+      return index is int && index >= 0 && index < divisions.size()
+        && divisions[index].name == name
+        && divisions[index].exercises == exercises;
+    }
+
+    function sessionPath(sessionId) {
+      return /databases/$(database)/documents/workout_sessions/$(sessionId);
+    }
+
+    // Sessões de treino de UMA divisão da ficha (app-aluno). studentId/personalId = IDs de users;
+    // workoutId = ID de workouts; divisionIndex/divisionName identificam a divisão (nomes são únicos na
+    // ficha); exercises = cópia da prescrição da divisão no início; progress = séries realizadas.
+    // Criada somente pelo próprio aluno, para uma ficha PUBLISHED dele, junto (mesmo batch) com o
+    // marcador active_workout_sessions/{studentId}, que garante uma única sessão IN_PROGRESS por aluno.
+    // Sessões antigas (sem divisionName, criadas antes da execução por divisão) só podem ser canceladas.
+    match /workout_sessions/{sessionId} {
+      allow read: if isAdmin() || isActiveStudent(resource.data.studentId);
+      allow create: if isActiveStudent(request.resource.data.studentId)
+        && request.resource.data.keys().hasOnly(['studentId', 'personalId', 'workoutId', 'divisionIndex', 'divisionName',
+          'exercises', 'progress', 'status', 'startedAt', 'updatedAt'])
+        && request.resource.data.keys().hasAll(['studentId', 'personalId', 'workoutId', 'divisionIndex', 'divisionName',
+          'exercises', 'progress', 'status', 'startedAt', 'updatedAt'])
+        && request.resource.data.status == 'IN_PROGRESS'
+        && request.resource.data.startedAt == request.time
+        && request.resource.data.updatedAt == request.time
+        && request.resource.data.workoutId is string
+        && request.resource.data.divisionName is string
+        && isPublishedWorkoutOf(request.resource.data.workoutId, request.resource.data.studentId, request.resource.data.personalId)
+        && isDivisionOf(request.resource.data.workoutId, request.resource.data.divisionIndex,
+          request.resource.data.divisionName, request.resource.data.exercises)
+        && request.resource.data.progress is list
+        && request.resource.data.progress.size() == request.resource.data.exercises.size()
+        && getAfter(/databases/$(database)/documents/active_workout_sessions/$(request.resource.data.studentId)).data.sessionId == sessionId;
+      // Progresso da sessão em andamento: somente `progress` (mesmo número de exercícios) e `updatedAt`.
+      allow update: if isActiveStudent(resource.data.studentId)
+        && resource.data.status == 'IN_PROGRESS'
+        && (
+          ('divisionName' in resource.data
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['progress', 'updatedAt'])
+            && request.resource.data.progress is list
+            && request.resource.data.progress.size() == resource.data.exercises.size()
+            && request.resource.data.updatedAt == request.time)
+          || (!('divisionName' in resource.data)
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+            && request.resource.data.status == 'CANCELED')
+        );
+      allow delete: if false;
+    }
+
+    // Marcador da sessão em andamento (ID = studentId). Sem exclusão; só passa a apontar para uma nova
+    // sessão quando a anterior não está mais IN_PROGRESS, o que impede duas sessões simultâneas.
+    match /active_workout_sessions/{studentId} {
+      allow read: if isAdmin() || isActiveStudent(studentId);
+      allow create: if isActiveStudent(studentId)
+        && request.resource.data.keys().hasOnly(['sessionId'])
+        && request.resource.data.sessionId is string
+        && getAfter(sessionPath(request.resource.data.sessionId)).data.studentId == studentId;
+      allow update: if isActiveStudent(studentId)
+        && request.resource.data.keys().hasOnly(['sessionId'])
+        && request.resource.data.sessionId is string
+        && get(sessionPath(resource.data.sessionId)).data.status != 'IN_PROGRESS'
+        && getAfter(sessionPath(request.resource.data.sessionId)).data.studentId == studentId;
       allow delete: if false;
     }
 

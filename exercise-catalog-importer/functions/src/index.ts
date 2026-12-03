@@ -369,6 +369,28 @@ export const acceptStudentInvite = onCall({ maxInstances: 10 }, async (request) 
   });
 });
 
+/**
+ * App-aluno: nomes dos personais responsáveis pelas fichas disponibilizadas (status PUBLISHED) ao aluno
+ * autenticado. Devolve somente `id` e `name`; o aluno não tem leitura direta dos documentos de `users`
+ * de outras pessoas.
+ */
+export const listMyWorkoutPersonals = onCall({ maxInstances: 10 }, async (request) => {
+  if (!request.auth) throw new HttpsError('unauthenticated', 'Faça login para continuar.');
+  if (request.auth.token.email_verified !== true) throw new HttpsError('failed-precondition', 'Verifique o e-mail.');
+  const found = await users.where('uid', '==', request.auth.uid).limit(1).get();
+  const student = found.docs[0];
+  const data = student?.data();
+  if (!student || data?.active === false || !Array.isArray(data?.roles) || !data.roles.includes('STUDENT')) {
+    throw new HttpsError('permission-denied', 'Acesso restrito a alunos ativos.');
+  }
+  const workouts = await getFirestore().collection('workouts')
+    .where('studentId', '==', student.id).where('status', '==', 'PUBLISHED').get();
+  const personalIds = [...new Set(workouts.docs.map((d) => String(d.data().personalId)))];
+  const docs = personalIds.length ? await getFirestore().getAll(...personalIds.map((id) => users.doc(id))) : [];
+  const personals = docs.filter((d) => d.exists).map((d) => ({ id: d.id, name: String(d.data()?.name ?? '') }));
+  return { personals };
+});
+
 /** Desvincula: apenas `active: false` no vínculo; o usuário e os demais vínculos não mudam. */
 export const unlinkStudent = onCall({ maxInstances: 10 }, async (request) => {
   const personal = await requirePersonal(request.auth);

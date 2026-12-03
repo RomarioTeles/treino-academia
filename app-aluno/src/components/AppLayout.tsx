@@ -14,6 +14,7 @@ export function AppLayout() {
           <Navbar.Collapse id="main-nav">
             <Nav className="me-auto">
               <Nav.Link as={NavLink} to="/" end>Perfil</Nav.Link>
+              <Nav.Link as={NavLink} to="/treinos">Treinos</Nav.Link>
             </Nav>
             <div className="d-flex align-items-center gap-3">
               {usingEmulator && <span className="badge text-bg-warning">Firebase Emulator</span>}
