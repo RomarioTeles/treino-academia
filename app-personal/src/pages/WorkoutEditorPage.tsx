@@ -1,0 +1,430 @@
+import { type FormEvent, useEffect, useRef, useState } from 'react';
+import { Alert, Badge, Button, ButtonGroup, Card, Col, Form, ListGroup, Row, Spinner } from 'react-bootstrap';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { ExercisePickerModal } from '../components/ExercisePickerModal';
+import { GifPreview } from '../components/GifPreview';
+import { useAuth } from '../context/authContext';
+import type { CatalogExercise, Muscle } from '../models/exercise';
+import type { Student } from '../models/student';
+import {
+  DIVISION_NAME_MAX, DIVISIONS_MAX, LOAD_MAX, NOTES_MAX, REPS_MAX, WORKOUT_DESCRIPTION_MAX, WORKOUT_NAME_MAX,
+  WORKOUT_STATUS, type WorkoutInput, type WorkoutStatus, exerciseCount,
+} from '../models/workout';
+import { getExercisesByIds, listMuscles, muscleLabels } from '../services/exerciseCatalogService';
+import { functionErrorMessage, listMyStudents } from '../services/studentService';
+import { createWorkout, firestoreErrorMessage, getWorkout, updateWorkout } from '../services/workoutService';
+
+const SETS_MAX = 99;
+const REST_MAX = 3600;
+
+/** Valores do formulário (números como texto enquanto são digitados); `key` é só para a renderização. */
+interface ExerciseForm {
+  key: number;
+  exerciseId: string;
+  sets: string;
+  reps: string;
+  load: string;
+  restSeconds: string;
+  notes: string;
+}
+
+type EditableField = 'sets' | 'reps' | 'load' | 'restSeconds' | 'notes';
+
+interface DivisionForm {
+  key: number;
+  name: string;
+  exercises: ExerciseForm[];
+}
+
+interface WorkoutForm {
+  studentId: string;
+  name: string;
+  description: string;
+  status: WorkoutStatus;
+  divisions: DivisionForm[];
+}
+
+type Errors = Record<string, string>;
+
+let nextKey = 1;
+const newKey = () => nextKey++;
+
+function nextDivisionName(divisions: DivisionForm[]): string {
+  const used = new Set(divisions.map((d) => d.name.trim().toUpperCase()));
+  for (let i = 0; i < 26; i++) {
+    const letter = String.fromCharCode(65 + i);
+    if (!used.has(letter)) return letter;
+  }
+  return '';
+}
+
+function isInt(value: string, min: number, max: number): boolean {
+  if (!/^\d+$/.test(value.trim())) return false;
+  const n = Number(value);
+  return n >= min && n <= max;
+}
+
+function validate(form: WorkoutForm, students: Student[]): Errors {
+  const errors: Errors = {};
+  const name = form.name.trim();
+  if (!name) errors.name = 'Informe o nome da ficha.';
+  else if (name.length > WORKOUT_NAME_MAX) errors.name = `O nome deve ter até ${WORKOUT_NAME_MAX} caracteres.`;
+  if (form.description.trim().length > WORKOUT_DESCRIPTION_MAX) {
+    errors.description = `A descrição deve ter até ${WORKOUT_DESCRIPTION_MAX} caracteres.`;
+  }
+  if (!form.studentId) errors.studentId = 'Selecione o aluno.';
+  else if (!students.some((s) => s.id === form.studentId)) errors.studentId = 'Selecione um aluno ativo vinculado a você.';
+  if (form.divisions.length === 0) errors.divisions = 'Inclua pelo menos uma divisão.';
+  const names = form.divisions.map((d) => d.name.trim().toUpperCase());
+  form.divisions.forEach((division, i) => {
+    const dn = division.name.trim();
+    if (!dn) errors[`d${division.key}`] = 'Informe o nome da divisão.';
+    else if (dn.length > DIVISION_NAME_MAX) errors[`d${division.key}`] = `Até ${DIVISION_NAME_MAX} caracteres.`;
+    else if (names.indexOf(names[i]) !== i) errors[`d${division.key}`] = 'Já existe uma divisão com este nome.';
+    division.exercises.forEach((e) => {
+      const k = `e${e.key}`;
+      if (!isInt(e.sets, 1, SETS_MAX)) errors[`${k}.sets`] = `1 a ${SETS_MAX}.`;
+      if (!e.reps.trim()) errors[`${k}.reps`] = 'Obrigatório.';
+      else if (e.reps.trim().length > REPS_MAX) errors[`${k}.reps`] = `Até ${REPS_MAX} caracteres.`;
+      if (e.load.trim().length > LOAD_MAX) errors[`${k}.load`] = `Até ${LOAD_MAX} caracteres.`;
+      if (!isInt(e.restSeconds, 0, REST_MAX)) errors[`${k}.restSeconds`] = `0 a ${REST_MAX} s.`;
+      if (e.notes.trim().length > NOTES_MAX) errors[`${k}.notes`] = `Até ${NOTES_MAX} caracteres.`;
+    });
+  });
+  if (form.status === 'PUBLISHED' && exerciseCount(form) === 0) {
+    errors.status = 'Adicione exercícios antes de disponibilizar a ficha.';
+  }
+  return errors;
+}
+
+function toInput(form: WorkoutForm): WorkoutInput {
+  return {
+    studentId: form.studentId,
+    name: form.name,
+    description: form.description,
+    status: form.status,
+    divisions: form.divisions.map((d) => ({
+      name: d.name,
+      exercises: d.exercises.map((e) => ({
+        exerciseId: e.exerciseId,
+        sets: Number(e.sets),
+        reps: e.reps,
+        load: e.load,
+        restSeconds: Number(e.restSeconds),
+        notes: e.notes,
+      })),
+    })),
+  };
+}
+
+function move<T>(list: T[], index: number, delta: number): T[] {
+  const target = index + delta;
+  if (target < 0 || target >= list.length) return list;
+  const copy = [...list];
+  [copy[index], copy[target]] = [copy[target], copy[index]];
+  return copy;
+}
+
+/** Criação (`/treinos/nova`) e edição (`/treinos/:id`) de fichas. */
+export function WorkoutEditorPage() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+  const { profile } = useAuth();
+  const [form, setForm] = useState<WorkoutForm>({
+    studentId: '', name: '', description: '', status: 'DRAFT',
+    divisions: [{ key: newKey(), name: 'A', exercises: [] }],
+  });
+  const [students, setStudents] = useState<Student[]>([]);
+  const [muscles, setMuscles] = useState<Muscle[]>([]);
+  const [catalog, setCatalog] = useState<Map<string, CatalogExercise>>(new Map());
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState('');
+  const [errors, setErrors] = useState<Errors>({});
+  const [feedback, setFeedback] = useState<{ variant: 'success' | 'danger'; message: string } | null>(null);
+  const [saving, setSaving] = useState(false);
+  const [pickerFor, setPickerFor] = useState<number | null>(null);
+  const loadedId = useRef<string | undefined>(undefined);
+
+  useEffect(() => {
+    // Após criar, a URL muda para /treinos/:id: o formulário já está atualizado.
+    if (loadedId.current !== undefined && loadedId.current === id) return;
+    let active = true;
+    (async () => {
+      setLoading(true);
+      setLoadError('');
+      try {
+        const [loadedStudents, loadedMuscles, workout] = await Promise.all([
+          listMyStudents().catch((e) => { throw new Error(`Erro ao carregar alunos: ${functionErrorMessage(e)}`); }),
+          listMuscles(),
+          id ? getWorkout(id) : Promise.resolve(null),
+        ]);
+        if (!active) return;
+        setStudents(loadedStudents.filter((s) => s.active && s.linkActive));
+        setMuscles(loadedMuscles);
+        if (id) {
+          if (!workout) throw new Error('Ficha não encontrada.');
+          const ids = workout.divisions.flatMap((d) => d.exercises.map((e) => e.exerciseId));
+          setCatalog(await getExercisesByIds(ids));
+          if (!active) return;
+          setForm({
+            studentId: workout.studentId,
+            name: workout.name,
+            description: workout.description,
+            status: workout.status,
+            divisions: workout.divisions.map((d) => ({
+              key: newKey(),
+              name: d.name,
+              exercises: d.exercises.map((e) => ({
+                key: newKey(),
+                exerciseId: e.exerciseId,
+                sets: String(e.sets),
+                reps: e.reps,
+                load: e.load ?? '',
+                restSeconds: String(e.restSeconds),
+                notes: e.notes ?? '',
+              })),
+            })),
+          });
+        }
+        loadedId.current = id;
+      } catch (e) {
+        if (active) setLoadError(e instanceof Error && !('code' in e) ? e.message : firestoreErrorMessage(e));
+      } finally {
+        if (active) setLoading(false);
+      }
+    })();
+    return () => { active = false; };
+  }, [id]);
+
+  const setDivisions = (update: (divisions: DivisionForm[]) => DivisionForm[]) =>
+    setForm((f) => ({ ...f, divisions: update(f.divisions) }));
+
+  const updateDivision = (key: number, patch: Partial<DivisionForm>) =>
+    setDivisions((ds) => ds.map((d) => (d.key === key ? { ...d, ...patch } : d)));
+
+  const updateExercise = (divisionKey: number, exerciseKey: number, patch: Partial<ExerciseForm>) =>
+    setDivisions((ds) => ds.map((d) => (d.key !== divisionKey ? d : {
+      ...d, exercises: d.exercises.map((e) => (e.key === exerciseKey ? { ...e, ...patch } : e)),
+    })));
+
+  const addExercise = (exercise: CatalogExercise) => {
+    if (pickerFor === null) return;
+    setCatalog((c) => new Map(c).set(exercise.id, exercise));
+    setDivisions((ds) => ds.map((d) => (d.key !== pickerFor ? d : {
+      ...d,
+      exercises: [...d.exercises, {
+        key: newKey(), exerciseId: exercise.id, sets: '3', reps: '12', load: '', restSeconds: '60', notes: '',
+      }],
+    })));
+  };
+
+  const submit = async (event: FormEvent) => {
+    event.preventDefault();
+    const validation = validate(form, students);
+    setErrors(validation);
+    setFeedback(null);
+    if (Object.keys(validation).length) {
+      setFeedback({ variant: 'danger', message: 'Corrija os campos destacados.' });
+      return;
+    }
+    if (!profile) return;
+    setSaving(true);
+    try {
+      if (id) {
+        await updateWorkout(id, toInput(form));
+      } else {
+        const created = await createWorkout(profile.id, toInput(form));
+        loadedId.current = created;
+        navigate(`/treinos/${created}`, { replace: true });
+      }
+      setFeedback({ variant: 'success', message: `Ficha "${form.name.trim()}" salva (${WORKOUT_STATUS[form.status].label.toLowerCase()}).` });
+    } catch (e) {
+      setFeedback({ variant: 'danger', message: `Erro ao salvar a ficha: ${firestoreErrorMessage(e)}` });
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  if (loading) return <div className="text-center my-5"><Spinner /></div>;
+  if (loadError) {
+    return (
+      <Alert variant="danger">
+        {loadError}
+        <div className="mt-2"><Link className="btn btn-sm btn-outline-danger" to="/treinos">Voltar para as fichas</Link></div>
+      </Alert>
+    );
+  }
+
+  const studentMissing = Boolean(form.studentId) && !students.some((s) => s.id === form.studentId);
+  const pickerDivision = form.divisions.find((d) => d.key === pickerFor);
+
+  return (
+    <Form noValidate onSubmit={submit}>
+      <div className="d-flex justify-content-between align-items-center mb-3">
+        <h1 className="h4 mb-0">{id ? 'Editar ficha' : 'Nova ficha'}</h1>
+        <Link className="btn btn-link" to="/treinos">Voltar para as fichas</Link>
+      </div>
+      {feedback && (
+        <Alert variant={feedback.variant} dismissible onClose={() => setFeedback(null)}>{feedback.message}</Alert>
+      )}
+
+      <Card className="mb-3">
+        <Card.Body>
+          <Row className="g-3">
+            <Col md={6}>
+              <Form.Group controlId="workout-name">
+                <Form.Label>Nome da ficha</Form.Label>
+                <Form.Control value={form.name} maxLength={WORKOUT_NAME_MAX} isInvalid={Boolean(errors.name)} disabled={saving}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })} />
+                <Form.Control.Feedback type="invalid">{errors.name}</Form.Control.Feedback>
+              </Form.Group>
+            </Col>
+            <Col md={6}>
+              <Form.Group controlId="workout-student">
+                <Form.Label>Aluno</Form.Label>
+                <Form.Select value={form.studentId} isInvalid={Boolean(errors.studentId)} disabled={saving}
+                  onChange={(e) => setForm({ ...form, studentId: e.target.value })}>
+                  <option value="">Selecione…</option>
+                  {studentMissing && <option value={form.studentId} disabled>Aluno não vinculado</option>}
+                  {students.map((s) => <option key={s.id} value={s.id}>{s.name} ({s.email})</option>)}
+                </Form.Select>
+                <Form.Control.Feedback type="invalid">{errors.studentId}</Form.Control.Feedback>
+                {students.length === 0 && <Form.Text>Nenhum aluno ativo vinculado. Cadastre alunos na área Alunos.</Form.Text>}
+              </Form.Group>
+            </Col>
+            <Col xs={12}>
+              <Form.Group controlId="workout-description">
+                <Form.Label>Descrição <span className="text-muted">(opcional)</span></Form.Label>
+                <Form.Control as="textarea" rows={2} value={form.description} maxLength={WORKOUT_DESCRIPTION_MAX}
+                  isInvalid={Boolean(errors.description)} disabled={saving}
+                  onChange={(e) => setForm({ ...form, description: e.target.value })} />
+                <Form.Control.Feedback type="invalid">{errors.description}</Form.Control.Feedback>
+              </Form.Group>
+            </Col>
+            <Col xs={12}>
+              <Form.Label className="d-block">Situação</Form.Label>
+              {(Object.keys(WORKOUT_STATUS) as WorkoutStatus[]).map((status) => (
+                <Form.Check key={status} inline type="radio" id={`status-${status}`} name="workout-status"
+                  label={WORKOUT_STATUS[status].label} checked={form.status === status} disabled={saving}
+                  isInvalid={Boolean(errors.status)} onChange={() => setForm({ ...form, status })} />
+              ))}
+              {errors.status && <div className="text-danger small">{errors.status}</div>}
+              <Form.Text className="d-block">
+                Rascunho: só você vê. Disponível: liberada para o aluno. Suspensa: deixa de estar disponível, sem excluir a ficha.
+              </Form.Text>
+            </Col>
+          </Row>
+        </Card.Body>
+      </Card>
+
+      {errors.divisions && <Alert variant="danger" className="py-2">{errors.divisions}</Alert>}
+      {form.divisions.map((division, di) => (
+        <Card key={division.key} className="mb-3">
+          <Card.Header className="d-flex flex-wrap gap-2 align-items-center">
+            <span className="fw-semibold">Divisão</span>
+            <div style={{ width: 160 }}>
+              <Form.Control size="sm" value={division.name} maxLength={DIVISION_NAME_MAX} aria-label="Nome da divisão"
+                isInvalid={Boolean(errors[`d${division.key}`])} disabled={saving}
+                onChange={(e) => updateDivision(division.key, { name: e.target.value })} />
+              <Form.Control.Feedback type="invalid">{errors[`d${division.key}`]}</Form.Control.Feedback>
+            </div>
+            <Badge bg="light" text="dark">{division.exercises.length} exercício(s)</Badge>
+            <ButtonGroup size="sm" className="ms-auto">
+              <Button variant="outline-secondary" disabled={saving || di === 0} title="Mover divisão para cima"
+                onClick={() => setDivisions((ds) => move(ds, di, -1))}>↑</Button>
+              <Button variant="outline-secondary" disabled={saving || di === form.divisions.length - 1} title="Mover divisão para baixo"
+                onClick={() => setDivisions((ds) => move(ds, di, 1))}>↓</Button>
+              <Button variant="outline-primary" disabled={saving} onClick={() => setPickerFor(division.key)}>+ Exercícios</Button>
+              <Button variant="outline-danger" disabled={saving}
+                onClick={() => setDivisions((ds) => ds.filter((d) => d.key !== division.key))}>Remover divisão</Button>
+            </ButtonGroup>
+          </Card.Header>
+          <ListGroup variant="flush">
+            {division.exercises.length === 0 && (
+              <ListGroup.Item className="text-muted text-center py-3">Nenhum exercício nesta divisão.</ListGroup.Item>
+            )}
+            {division.exercises.map((item, ei) => {
+              const exercise = catalog.get(item.exerciseId);
+              const k = `e${item.key}`;
+              const field = (name: EditableField) => ({
+                value: item[name],
+                isInvalid: Boolean(errors[`${k}.${name}`]),
+                disabled: saving,
+                onChange: (e: { target: { value: string } }) =>
+                  updateExercise(division.key, item.key, { [name]: e.target.value } as Partial<ExerciseForm>),
+              });
+              return (
+                <ListGroup.Item key={item.key}>
+                  <div className="d-flex gap-3 align-items-start">
+                    <span className="text-muted fw-semibold pt-1">{ei + 1}.</span>
+                    <GifPreview url={exercise?.gifUrl ?? ''} alt={exercise?.name ?? item.exerciseId} size={72} />
+                    <div className="flex-grow-1">
+                      <div className="d-flex flex-wrap justify-content-between gap-2">
+                        <div>
+                          <div className="fw-semibold">
+                            {exercise?.name ?? <span className="text-danger">Exercício não encontrado no catálogo ({item.exerciseId})</span>}
+                          </div>
+                          <small className="text-muted">{exercise ? muscleLabels(muscles, exercise.primaryMuscles) : '—'}</small>
+                        </div>
+                        <ButtonGroup size="sm">
+                          <Button variant="outline-secondary" disabled={saving || ei === 0} title="Mover para cima"
+                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, -1) })}>↑</Button>
+                          <Button variant="outline-secondary" disabled={saving || ei === division.exercises.length - 1} title="Mover para baixo"
+                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, 1) })}>↓</Button>
+                          <Button variant="outline-danger" disabled={saving} title="Remover da ficha"
+                            onClick={() => updateDivision(division.key, { exercises: division.exercises.filter((e) => e.key !== item.key) })}>
+                            Remover
+                          </Button>
+                        </ButtonGroup>
+                      </div>
+                      <Row className="g-2 mt-1">
+                        <Col xs={6} md={2}>
+                          <Form.Label className="small mb-0" htmlFor={`${k}-sets`}>Séries</Form.Label>
+                          <Form.Control id={`${k}-sets`} size="sm" type="number" min={1} max={SETS_MAX} {...field('sets')} />
+                          <Form.Control.Feedback type="invalid">{errors[`${k}.sets`]}</Form.Control.Feedback>
+                        </Col>
+                        <Col xs={6} md={2}>
+                          <Form.Label className="small mb-0" htmlFor={`${k}-reps`}>Repetições</Form.Label>
+                          <Form.Control id={`${k}-reps`} size="sm" placeholder="12 ou 8-10" maxLength={REPS_MAX} {...field('reps')} />
+                          <Form.Control.Feedback type="invalid">{errors[`${k}.reps`]}</Form.Control.Feedback>
+                        </Col>
+                        <Col xs={6} md={2}>
+                          <Form.Label className="small mb-0" htmlFor={`${k}-load`}>Carga <span className="text-muted">(opc.)</span></Form.Label>
+                          <Form.Control id={`${k}-load`} size="sm" placeholder="ex.: 20 kg" maxLength={LOAD_MAX} {...field('load')} />
+                          <Form.Control.Feedback type="invalid">{errors[`${k}.load`]}</Form.Control.Feedback>
+                        </Col>
+                        <Col xs={6} md={2}>
+                          <Form.Label className="small mb-0" htmlFor={`${k}-rest`}>Descanso (s)</Form.Label>
+                          <Form.Control id={`${k}-rest`} size="sm" type="number" min={0} max={REST_MAX} {...field('restSeconds')} />
+                          <Form.Control.Feedback type="invalid">{errors[`${k}.restSeconds`]}</Form.Control.Feedback>
+                        </Col>
+                        <Col xs={12} md={4}>
+                          <Form.Label className="small mb-0" htmlFor={`${k}-notes`}>Observações <span className="text-muted">(opc.)</span></Form.Label>
+                          <Form.Control id={`${k}-notes`} size="sm" maxLength={NOTES_MAX} {...field('notes')} />
+                          <Form.Control.Feedback type="invalid">{errors[`${k}.notes`]}</Form.Control.Feedback>
+                        </Col>
+                      </Row>
+                    </div>
+                  </div>
+                </ListGroup.Item>
+              );
+            })}
+          </ListGroup>
+        </Card>
+      ))}
+
+      <div className="d-flex flex-wrap gap-2 justify-content-between mb-4">
+        <Button variant="outline-secondary" disabled={saving || form.divisions.length >= DIVISIONS_MAX}
+          onClick={() => setDivisions((ds) => [...ds, { key: newKey(), name: nextDivisionName(ds), exercises: [] }])}>
+          + Divisão
+        </Button>
+        <Button type="submit" disabled={saving}>
+          {saving && <Spinner size="sm" className="me-2" />}Salvar ficha
+        </Button>
+      </div>
+
+      <ExercisePickerModal show={pickerFor !== null} divisionName={pickerDivision?.name ?? ''} muscles={muscles}
+        onClose={() => setPickerFor(null)} onAdd={addExercise} />
+    </Form>
+  );
+}

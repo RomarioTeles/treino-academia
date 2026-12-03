@@ -30,6 +30,57 @@ service cloud.firestore {
         && request.resource.data.name.size() <= 100
         && request.resource.data.updatedAt == request.time;
     }
+    // Personal ativo dono do documento users/{personalId}: o UID autenticado é o `uid` associado a ele.
+    function isActivePersonal(personalId) {
+      let personal = get(/databases/$(database)/documents/users/$(personalId)).data;
+      return signedIn()
+        && request.auth.token.email_verified == true
+        && personal.uid == request.auth.uid
+        && personal.roles is list
+        && 'PERSONAL' in personal.roles
+        && personal.get('active', true) == true;
+    }
+
+    function hasActiveLink(personalId, studentId) {
+      let link = /databases/$(database)/documents/personal_students/$(personalId + '_' + studentId);
+      return exists(link) && get(link).data.active == true;
+    }
+
+    // Campos e limites da ficha. O conteúdo das divisões (lista de exercícios) é validado pelo app;
+    // o tamanho do documento é limitado pelo Firestore.
+    function isValidWorkout(data) {
+      return data.keys().hasOnly(['personalId', 'studentId', 'name', 'description', 'status', 'divisions', 'createdAt', 'updatedAt'])
+        && data.keys().hasAll(['personalId', 'studentId', 'name', 'description', 'status', 'divisions', 'createdAt', 'updatedAt'])
+        && data.studentId is string && data.studentId.size() > 0
+        && data.name is string && data.name.trim().size() > 0 && data.name.size() <= 100
+        && data.description is string && data.description.size() <= 1000
+        && data.status in ['DRAFT', 'PUBLISHED', 'SUSPENDED']
+        && data.divisions is list && data.divisions.size() <= 20
+        && data.updatedAt == request.time;
+    }
+
+    // Suspensão sem outras alterações: permitida mesmo se o vínculo com o aluno já foi encerrado.
+    function isSuspendOnly() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt'])
+        && request.resource.data.status == 'SUSPENDED';
+    }
+
+    // Fichas de treino: personalId/studentId = IDs de users. O personal lê somente as próprias fichas
+    // e só cria/altera fichas de alunos com vínculo ativo. Sem exclusão (a ficha é suspensa).
+    match /workouts/{workoutId} {
+      allow read: if isAdmin() || isActivePersonal(resource.data.personalId);
+      allow create: if isActivePersonal(request.resource.data.personalId)
+        && hasActiveLink(request.resource.data.personalId, request.resource.data.studentId)
+        && isValidWorkout(request.resource.data)
+        && request.resource.data.createdAt == request.time;
+      allow update: if isActivePersonal(resource.data.personalId)
+        && request.resource.data.personalId == resource.data.personalId
+        && request.resource.data.createdAt == resource.data.createdAt
+        && isValidWorkout(request.resource.data)
+        && (hasActiveLink(resource.data.personalId, request.resource.data.studentId) || isSuspendOnly());
+      allow delete: if false;
+    }
+
     match /exercises/{exerciseId} {
       allow read: if signedIn();
       allow write: if isAdmin();

@@ -9,6 +9,8 @@ import { ProfilePage } from './pages/ProfilePage';
 import { RegisterPage } from './pages/RegisterPage';
 import { StudentsPage } from './pages/StudentsPage';
 import { UnauthorizedPage } from './pages/UnauthorizedPage';
+import { WorkoutEditorPage } from './pages/WorkoutEditorPage';
+import { WorkoutsPage } from './pages/WorkoutsPage';
 export default function App() {
   return (
     <BrowserRouter>
@@ -24,6 +26,9 @@ export default function App() {
             <Route element={<AppLayout />}>
               <Route index element={<HomePage />} />
               <Route path="alunos" element={<StudentsPage />} />
+              <Route path="treinos" element={<WorkoutsPage />} />
+              <Route path="treinos/nova" element={<WorkoutEditorPage />} />
+              <Route path="treinos/:id" element={<WorkoutEditorPage />} />
               <Route path="perfil" element={<ProfilePage />} />
             </Route>
           </Route>
