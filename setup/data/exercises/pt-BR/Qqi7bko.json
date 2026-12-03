@@ -1,0 +1,37 @@
+{
+  "id": "Qqi7bko",
+  "name": "Barra fixa com pegada aberta",
+  "originalName": "Wide-Grip Pull-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/Qqi7bko.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com as palmas afastadas de você e as mãos mais largas do que a largura dos ombros.",
+    "Contraia o tronco e puxe as omoplatas um para o outro.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "0br45wL",
+  "name": "Flexão com chute interno com a perna",
+  "originalName": "push-up inside leg kick",
+  "gifUrl": "https://static.exercisedb.dev/media/0br45wL.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece com as mãos além da largura dos ombros e os pés juntos.",
+    "Abaixe o corpo em direção ao chão flexionando os cotovelos, com a coluna firme e os músculos abdominais contraídos.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "7xeukSt",
+  "name": "Flexões de escápula",
+  "originalName": "scapula dips",
+  "gifUrl": "https://static.exercisedb.dev/media/7xeukSt.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "ROMBOIDES",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece com os pés afastados na largura dos ombros e os braços estendidos à sua frente.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

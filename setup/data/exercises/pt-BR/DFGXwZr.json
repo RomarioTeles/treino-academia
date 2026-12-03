@@ -1,0 +1,38 @@
+{
+  "id": "DFGXwZr",
+  "name": "O maior alongamento do mundo",
+  "originalName": "world greatest stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/DFGXwZr.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em uma posição de afundo com o pé direito para frente e o pé esquerdo para trás.",
+    "Coloque as mãos no chão em ambos os lados do pé direito.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "vobtVkm",
+  "name": "Alongamento de panturrilha com as mãos apoiadas na parede",
+  "originalName": "calf push stretch with hands against wall",
+  "gifUrl": "https://static.exercisedb.dev/media/vobtVkm.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique de frente para uma parede com os pés de largura.",
+    "Coloque as mãos na parede na altura dos ombros.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

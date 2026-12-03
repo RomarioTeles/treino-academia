@@ -1,0 +1,37 @@
+{
+  "id": "dCJnuVq",
+  "name": "Supino com medicine ball em postura de 3 pontos",
+  "originalName": "medicine ball chest push from 3 point stance",
+  "gifUrl": "https://static.exercisedb.dev/media/dCJnuVq.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MEDICINE_BALL"
+  ],
+  "instructions": [
+    "Comece em 3 pontos com uma mão na medicine ball e a outra mão no chão.",
+    "Estenda as pernas e posicione o corpo em linha reta.",
+    "Adote uma base firme e deixe espaço livre suficiente para a trajetória da bola.",
+    "Lance a bola com força, usando os braços e o tronco em conjunto; pegue-a ou recolha-a antes de se reposicionar.",
+    "Siga com todo o corpo enquanto mantém o controle da aterrissagem ou captura.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

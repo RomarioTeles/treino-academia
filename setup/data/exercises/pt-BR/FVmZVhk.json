@@ -1,0 +1,37 @@
+{
+  "id": "FVmZVhk",
+  "name": "Crossover baixo",
+  "originalName": "cable low fly",
+  "gifUrl": "https://static.exercisedb.dev/media/FVmZVhk.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte os puxadores às polias baixas de uma polia e selecione um peso apropriado.",
+    "Posicione-se no meio da máquina com os pés afastados na largura dos ombros e uma leve flexão dos joelhos.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

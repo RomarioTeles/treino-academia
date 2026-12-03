@@ -1,0 +1,37 @@
+{
+  "id": "eYmsEPR",
+  "name": "Rosca de punho inversa na polia",
+  "originalName": "cable reverse wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/eYmsEPR.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "PUNHOS"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma polia a uma polia baixa e sente-se no banco de frente para a polia.",
+    "Segure o puxador com as palmas viradas para baixo.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

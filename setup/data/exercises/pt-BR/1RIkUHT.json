@@ -1,0 +1,37 @@
+{
+  "id": "1RIkUHT",
+  "name": "Cruz de ferro com halteres",
+  "originalName": "dumbbell iron cross",
+  "gifUrl": "https://static.exercisedb.dev/media/1RIkUHT.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés, com um halter em cada mão.",
+    "Antes de se mover, levante os braços para os lados até que estejam paralelos ao chão, formando uma forma T com o corpo.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Abra os braços para os lados para formar um T e depois os coloque com controle.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

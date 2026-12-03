@@ -1,0 +1,38 @@
+{
+  "id": "TUZLh71",
+  "name": "Agachamento com elástico",
+  "originalName": "band squat",
+  "gifUrl": "https://static.exercisedb.dev/media/TUZLh71.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, com a faixa elástica colocada logo acima dos joelhos.",
+    "Com o peito para cima e os músculos abdominais contraídos, empurre os quadris para trás e flexione os joelhos para baixar em uma posição de agachamento.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

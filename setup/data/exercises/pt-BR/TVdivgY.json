@@ -1,0 +1,37 @@
+{
+  "id": "TVdivgY",
+  "name": "Supino inclinado alternado com halteres",
+  "originalName": "dumbbell incline alternate press",
+  "gifUrl": "https://static.exercisedb.dev/media/TVdivgY.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com um halter em cada mão, descansando nas coxas.",
+    "Recline-se no banco e use as coxas para ajudar a elevar os halteres à altura dos ombros, palmas voltadas para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

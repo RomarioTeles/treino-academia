@@ -1,0 +1,36 @@
+{
+  "id": "OUQ0ZyW",
+  "name": "Encolhimento de ombros no Smith",
+  "originalName": "smith shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/OUQ0ZyW.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Segure a barra com as palmas viradas para baixo, mãos além da largura dos ombros.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Suba e desça na vertical, sem girar os ombros.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

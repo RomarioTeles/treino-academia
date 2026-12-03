@@ -1,0 +1,37 @@
+{
+  "id": "bRlbdjK",
+  "name": "Encolhimento de ombros declinado com halteres",
+  "originalName": "dumbbell decline shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/bRlbdjK.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Prepare um banco declinado em um ângulo de 45 graus.",
+    "Coloque-se de bruços no banco com o peito e estômago descansando nele.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Suba e desça na vertical, sem girar os ombros.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

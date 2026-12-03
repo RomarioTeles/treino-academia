@@ -1,0 +1,37 @@
+{
+  "id": "KQfySvS",
+  "name": "Remada com halteres e pegada invertida",
+  "originalName": "Dumbbell Reverse-Grip Row",
+  "gifUrl": "https://static.exercisedb.dev/media/KQfySvS.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Pegue um halter em cada mão com palmas viradas para baixo, palmas viradas para o corpo.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

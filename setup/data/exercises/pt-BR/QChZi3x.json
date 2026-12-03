@@ -1,0 +1,38 @@
+{
+  "id": "QChZi3x",
+  "name": "Agachamento com elevação dos braços acima da cabeça",
+  "originalName": "squat to overhead reach",
+  "gifUrl": "https://static.exercisedb.dev/media/QChZi3x.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e as pontas dos pés levemente voltadas para fora.",
+    "Antes de se mover, abaixe o corpo em uma posição de agachamento flexionando os joelhos e empurrando os quadris para trás.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "iPm26QU",
+  "name": "Salto de caixa para baixo com estabilização em uma perna só",
+  "originalName": "Box Jump Down With Single-Leg Stabilization",
+  "gifUrl": "https://static.exercisedb.dev/media/iPm26QU.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione-se na frente de uma caixa ou plataforma com os pés afastados na largura dos ombros.",
+    "Antes de se mover, flexione os joelhos e pule na caixa, pousando suavemente com um pé na caixa e o outro pé pendurado na borda.",
+    "Flexione levemente os quadris e os joelhos para preparar o salto.",
+    "Prepare as pernas com uma leve flexão, impulsione o corpo contra o chão e aterrisse suavemente.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Amorteça a aterrissagem com os quadris e os joelhos antes de repetir; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "7zdxRTl",
+  "name": "Leg press no Smith",
+  "originalName": "smith leg press",
+  "gifUrl": "https://static.exercisedb.dev/media/7zdxRTl.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione o assento e a placa da máquina Smith para uma posição confortável.",
+    "Sente-se na máquina com as costas contra o encosto e os pés com o ombro na placa.",
+    "Apoie bem os pés na plataforma e mantenha o quadril encostado no assento.",
+    "Flexione os joelhos para trazer a plataforma em sua direção e depois empurre-a com os pés.",
+    "Pare a descida antes que os quadris levantem do assento.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vAwm6rK",
+  "name": "cable press on exercise ball",
+  "originalName": "cable press on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/vAwm6rK.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e os joelhos em um ângulo de 90 graus.",
+    "Segure os puxadores na altura do peito com as palmas viradas para baixo e os cotovelos flexionados.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

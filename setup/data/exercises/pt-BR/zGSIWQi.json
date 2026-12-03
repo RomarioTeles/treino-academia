@@ -1,0 +1,37 @@
+{
+  "id": "zGSIWQi",
+  "name": "Desenvolvimento com halter deitado unilateral",
+  "originalName": "Dumbbell Lying Single-Arm Press",
+  "gifUrl": "https://static.exercisedb.dev/media/zGSIWQi.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite em um banco com um halter na mão e os pés apoiados no chão.",
+    "Segure o halter na altura dos ombros com a palma da mão virada para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

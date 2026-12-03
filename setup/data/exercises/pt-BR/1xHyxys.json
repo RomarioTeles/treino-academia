@@ -1,0 +1,36 @@
+{
+  "id": "1xHyxys",
+  "name": "Tríceps francês na polia alta",
+  "originalName": "Cable High Pulley Overhead Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/1xHyxys.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma corda a uma polia alta e fique longe da máquina.",
+    "Segure a corda com as duas mãos e estenda os braços.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços apontados para cima e estenda os cotovelos sem abrir as costelas.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

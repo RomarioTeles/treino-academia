@@ -1,0 +1,38 @@
+{
+  "id": "sJFIDIp",
+  "name": "biceps leg concentration curl",
+  "originalName": "biceps leg concentration curl",
+  "gifUrl": "https://static.exercisedb.dev/media/sJFIDIp.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as pernas abertas e os pés apoiados no chão.",
+    "Pegue um halter em uma mão e coloque o cotovelo na parte de dentro da coxa, logo acima do joelho.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

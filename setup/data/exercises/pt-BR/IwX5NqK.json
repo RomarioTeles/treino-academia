@@ -1,0 +1,36 @@
+{
+  "id": "IwX5NqK",
+  "name": "Rosca Scott inversa na polia",
+  "originalName": "cable reverse preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/IwX5NqK.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione a polia para que o apoio do banco Scott esteja na altura do peito.",
+    "Sente-se no banco Scott e coloque os braços no apoio, com as palmas viradas para baixo e os cotovelos retos.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

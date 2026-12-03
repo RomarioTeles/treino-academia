@@ -1,0 +1,37 @@
+{
+  "id": "fF6GKVh",
+  "name": "Alongamento com perna estendida na cadeira",
+  "originalName": "chair leg extended stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/fF6GKVh.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se na borda de uma cadeira com as costas retas e pés apoiados no chão.",
+    "Estenda uma perna à sua frente, mantendo o calcanhar no chão.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

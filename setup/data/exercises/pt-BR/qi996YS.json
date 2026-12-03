@@ -1,0 +1,41 @@
+{
+  "id": "qi996YS",
+  "name": "barbell clean-grip front squat",
+  "originalName": "barbell clean-grip front squat",
+  "gifUrl": "https://static.exercisedb.dev/media/qi996YS.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Comece com os pés afastados na largura dos ombros e a barra descansando no peito superior, com os cotovelos apontando para frente.",
+    "Antes de se mover, abaixe o corpo flexionando os joelhos e empurrando os quadris para trás, como se estivesse sentado em uma cadeira.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

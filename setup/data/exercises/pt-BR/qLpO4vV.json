@@ -1,0 +1,37 @@
+{
+  "id": "qLpO4vV",
+  "name": "Extensão lombar na bola suíça",
+  "originalName": "back extension on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/qLpO4vV.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Posicione a bola suíça no chão e posicione-se de bruços em cima dela, com os quadris descansando na bola e os pés contra uma parede ou outra superfície estável.",
+    "Coloque as mãos atrás da cabeça ou cruze o peito.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

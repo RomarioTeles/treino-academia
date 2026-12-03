@@ -1,0 +1,36 @@
+{
+  "id": "xXm4nYq",
+  "name": "Crucifixo declinado com halteres",
+  "originalName": "dumbbell decline fly",
+  "gifUrl": "https://static.exercisedb.dev/media/xXm4nYq.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Segure os pés em um banco declinado, mantendo a cabeça abaixo dos quadris.",
+    "Pegue um halter em cada mão com as palmas viradas e os braços estendidos acima do peito.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

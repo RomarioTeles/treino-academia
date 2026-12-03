@@ -1,0 +1,36 @@
+{
+  "id": "G08RZcQ",
+  "name": "Rosca na polia",
+  "originalName": "cable curl",
+  "gifUrl": "https://static.exercisedb.dev/media/G08RZcQ.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique de frente para a polia em uma base estável, com os pés afastados na largura dos ombros.",
+    "Segure a polia com as palmas viradas para cima.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

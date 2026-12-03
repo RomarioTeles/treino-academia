@@ -1,0 +1,37 @@
+{
+  "id": "Xd65M9w",
+  "name": "Pullover com halter ao redor",
+  "originalName": "dumbbell around pullover",
+  "gifUrl": "https://static.exercisedb.dev/media/Xd65M9w.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "LATISSIMO_DO_DORSO"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se em um banco com a cabeça em uma ponta e os pés firmemente no chão.",
+    "Pegue um halter com as duas mãos e estenda os braços acima do peito.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

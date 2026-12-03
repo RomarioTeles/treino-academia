@@ -1,0 +1,36 @@
+{
+  "id": "Gchi5Tr",
+  "name": "Extensão de tríceps alternada na polia",
+  "originalName": "cable alternate triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/Gchi5Tr.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique de frente para a polia em uma base estável, com os pés afastados na largura dos ombros.",
+    "Segure o puxador com a mão direita e levante o braço para que o braço seja paralelo ao chão e o cotovelo esteja dobrado em um ângulo de 90 graus.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

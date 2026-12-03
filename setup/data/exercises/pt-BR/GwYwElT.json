@@ -1,0 +1,37 @@
+{
+  "id": "GwYwElT",
+  "name": "Flexão inversa de pernas com assistência automática",
+  "originalName": "self assisted inverse leg curl",
+  "gifUrl": "https://static.exercisedb.dev/media/GwYwElT.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas em um tapete ou banco com as pernas estendidas.",
+    "Coloque as mãos ao lado ou sob os glúteos para apoio.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

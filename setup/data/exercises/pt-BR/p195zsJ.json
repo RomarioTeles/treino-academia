@@ -1,0 +1,39 @@
+{
+  "id": "p195zsJ",
+  "name": "Two Toe Touch",
+  "originalName": "Two Toe Touch",
+  "gifUrl": "https://static.exercisedb.dev/media/p195zsJ.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e os braços estendidos para os lados.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e os joelhos levemente flexionados.",
+    "Suavize os joelhos e deixe os quadris começarem a dobra.",
+    "Flexione para frente dos quadris e deixe as mãos viajarem em direção aos pés sem forçar o alcance.",
+    "Mantenha o movimento controlado ao longo do alcance.",
+    "Segure-se brevemente em uma profundidade confortável e depois levante-se estendendo os quadris."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

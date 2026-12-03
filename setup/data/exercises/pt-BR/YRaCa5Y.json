@@ -1,0 +1,37 @@
+{
+  "id": "YRaCa5Y",
+  "name": "Maltês completo",
+  "originalName": "full maltese",
+  "gifUrl": "https://static.exercisedb.dev/media/YRaCa5Y.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece com os pés afastados na largura dos ombros e os braços estendidos para os lados.",
+    "Com controle incline-se para frente, mantendo os braços retos, até que sua parte superior seja paralela ao chão.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

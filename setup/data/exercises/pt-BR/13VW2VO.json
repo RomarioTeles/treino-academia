@@ -1,0 +1,38 @@
+{
+  "id": "13VW2VO",
+  "name": "Afundo com alongamento e peso",
+  "originalName": "weighted stretch lunge",
+  "gifUrl": "https://static.exercisedb.dev/media/13VW2VO.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros.",
+    "Aproxime-se com o pé direito, com a coluna firme.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

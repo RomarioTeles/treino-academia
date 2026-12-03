@@ -1,0 +1,37 @@
+{
+  "id": "4U7iLb5",
+  "name": "Pullover na máquina",
+  "originalName": "Machine Pullover",
+  "gifUrl": "https://static.exercisedb.dev/media/4U7iLb5.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione o assento e puxadores da máquina de alavanca para uma posição confortável.",
+    "Sente-se na máquina com as costas contra o apoio e segure os puxadores com as palmas viradas para baixo.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

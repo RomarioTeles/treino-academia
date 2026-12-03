@@ -1,0 +1,36 @@
+{
+  "id": "LCtQPn8",
+  "name": "Rosca bíceps interna inclinada com halteres",
+  "originalName": "dumbbell incline inner biceps curl",
+  "gifUrl": "https://static.exercisedb.dev/media/LCtQPn8.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com um halter em cada mão, palmas viradas para o outro.",
+    "Coloque os braços no banco, deixando os cotovelos para baixo e as mãos para frente.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "x306lCW",
+  "name": "dumbbell upright shoulder external rotation",
+  "originalName": "dumbbell upright shoulder external rotation",
+  "gifUrl": "https://static.exercisedb.dev/media/x306lCW.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "MANGUITO_ROTADOR",
+      "TRAPEZIO"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em cada mão com as palmas viradas para o corpo.",
+    "Levante os braços para os lados até ficarem paralelos ao chão, mantendo os cotovelos levemente flexionados.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

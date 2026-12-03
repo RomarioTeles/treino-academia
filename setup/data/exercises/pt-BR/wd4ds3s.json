@@ -1,0 +1,37 @@
+{
+  "id": "wd4ds3s",
+  "name": "Remada em pé",
+  "originalName": "bodyweight standing row",
+  "gifUrl": "https://static.exercisedb.dev/media/wd4ds3s.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Segure uma barra ou puxadores com as palmas viradas para baixo.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

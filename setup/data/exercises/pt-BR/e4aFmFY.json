@@ -1,0 +1,37 @@
+{
+  "id": "e4aFmFY",
+  "name": "Elevação frontal com carga",
+  "originalName": "weighted front raise",
+  "gifUrl": "https://static.exercisedb.dev/media/e4aFmFY.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas das mãos viradas para as coxas.",
+    "Com os braços retos, expire e levante os halteres à sua frente até que estejam na altura dos ombros.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços à frente até aproximadamente a altura dos ombros, mantendo as costelas baixas e o tronco imóvel.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

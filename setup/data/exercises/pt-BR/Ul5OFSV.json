@@ -1,0 +1,36 @@
+{
+  "id": "Ul5OFSV",
+  "name": "Cadeira extensora com elástico",
+  "originalName": "Band Leg Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/Ul5OFSV.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte a faixa elástica a um ponto de ancoragem resistente e prenda-o ao redor do tornozelo.",
+    "Fique de frente para o ponto de ancoragem em uma base estável, com os pés afastados na largura dos ombros.",
+    "Coloque o apoio logo acima dos tornozelos e mantenha as coxas contra o assento.",
+    "Endireite os joelhos para levantar o apoio, mantendo os quadris contra o assento.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

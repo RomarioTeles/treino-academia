@@ -1,0 +1,37 @@
+{
+  "id": "VBAWRPG",
+  "name": "Prancha frontal com peso",
+  "originalName": "weighted front plank",
+  "gifUrl": "https://static.exercisedb.dev/media/VBAWRPG.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Comece deitado no chão.",
+    "Coloque os antebraços no chão, com os cotovelos diretamente sob os ombros.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

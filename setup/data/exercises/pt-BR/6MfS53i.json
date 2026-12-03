@@ -1,0 +1,36 @@
+{
+  "id": "6MfS53i",
+  "name": "Extensão unilateral com halter deitado",
+  "originalName": "dumbbell lying single extension",
+  "gifUrl": "https://static.exercisedb.dev/media/6MfS53i.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se em um banco com um halter em uma mão e o braço sobre o peito.",
+    "Abaixe o halter de forma controlada em direção à testa, mantendo o braço parado.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

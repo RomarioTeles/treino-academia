@@ -1,0 +1,37 @@
+{
+  "id": "zkgRrbK",
+  "name": "Hiperextensão lombar no banco",
+  "originalName": "hyperextension (on bench)",
+  "gifUrl": "https://static.exercisedb.dev/media/zkgRrbK.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione o banco de hiperextensão para que os quadris descansem confortavelmente no apoio e os pés estejam seguros.",
+    "Dobre os braços sobre o peito ou coloque as mãos atrás da cabeça.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Termine em linha reta, antes que a lombar overarches.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

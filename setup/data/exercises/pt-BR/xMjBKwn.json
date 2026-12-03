@@ -1,0 +1,39 @@
+{
+  "id": "xMjBKwn",
+  "name": "dumbbell lateral to front raise",
+  "originalName": "dumbbell lateral to front raise",
+  "gifUrl": "https://static.exercisedb.dev/media/xMjBKwn.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas voltadas para o corpo.",
+    "Mantenha a coluna em uma posição neutra confortável e contraia o tronco.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços à frente até aproximadamente a altura dos ombros, mantendo as costelas baixas e o tronco imóvel.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

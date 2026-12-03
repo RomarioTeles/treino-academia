@@ -1,0 +1,36 @@
+{
+  "id": "HEJ6DIX",
+  "name": "Tríceps coice na polia",
+  "originalName": "cable kickback",
+  "gifUrl": "https://static.exercisedb.dev/media/HEJ6DIX.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique de frente para a polia em uma base estável, com os pés afastados na largura dos ombros.",
+    "Segure o puxador com a mão direita e volte para criar tensão na polia.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha o braço junto ao tronco e estenda o cotovelo para trás.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

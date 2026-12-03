@@ -1,0 +1,39 @@
+{
+  "id": "yRYyfdA",
+  "name": "exercise ball seated hamstring stretch",
+  "originalName": "exercise ball seated hamstring stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/yRYyfdA.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se na bola suíça com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Com controle rolar a bola para frente, andando os pés para fora até que sua parte superior das costas está descansando na bola e as pernas são estendidas diretamente à sua frente.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

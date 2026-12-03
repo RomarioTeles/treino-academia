@@ -1,0 +1,38 @@
+{
+  "id": "weoDEpH",
+  "name": "Captains Chair Straight-Leg Raise",
+  "originalName": "Captains Chair Straight-Leg Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/weoDEpH.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se na cadeira do capitão com as costas contra o encosto e os antebraços descansando no braço apoios.",
+    "Mantenha o tronco estável e as costas retas.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

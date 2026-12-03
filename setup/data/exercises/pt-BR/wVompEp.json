@@ -1,0 +1,38 @@
+{
+  "id": "wVompEp",
+  "name": "Flexão de braço no bosu",
+  "originalName": "push up on bosu ball",
+  "gifUrl": "https://static.exercisedb.dev/media/wVompEp.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "BOSU"
+  ],
+  "instructions": [
+    "Posicione a bola bosu no chão com o lado plano virado para cima.",
+    "Coloque-se em uma posição de flexão com as mãos nas bordas externas da bola bosu.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "UNAB8ak",
+  "name": "Rosca bíceps unilateral acima da cabeça com elástico",
+  "originalName": "Band Single-Arm Overhead Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/UNAB8ak.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e coloque uma extremidade da faixa elástica sob o pé.",
+    "Segure a outra ponta da faixa elástica com o braço reto, de frente.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

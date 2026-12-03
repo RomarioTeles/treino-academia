@@ -1,0 +1,39 @@
+{
+  "id": "v3vLFW0",
+  "name": "close-grip push-up (on knees)",
+  "originalName": "close-grip push-up (on knees)",
+  "gifUrl": "https://static.exercisedb.dev/media/v3vLFW0.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece colocando as mãos e joelhos, com as mãos afastadas na largura dos ombros e os joelhos afastados na largura do quadril.",
+    "Abaixe o corpo em direção ao chão flexionando os cotovelos, mantendo-os junto ao corpo.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

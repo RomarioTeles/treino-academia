@@ -1,0 +1,37 @@
+{
+  "id": "woLo1QN",
+  "name": "Flexão de braço inclinada no caixote",
+  "originalName": "incline push-up (on box)",
+  "gifUrl": "https://static.exercisedb.dev/media/woLo1QN.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque as mãos na borda de uma caixa ou superfície elevada, logo além da largura dos ombros.",
+    "Estenda as pernas atrás de você, descansando na ponta dos pés, criando uma linha reta da cabeça para os calcanhares.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

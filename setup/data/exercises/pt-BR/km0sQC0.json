@@ -1,0 +1,37 @@
+{
+  "id": "km0sQC0",
+  "name": "Remada baixa unilateral em pé com faixa elástica",
+  "originalName": "Band Single-Arm Standing Low Row",
+  "gifUrl": "https://static.exercisedb.dev/media/km0sQC0.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte a faixa elástica a um ponto de ancoragem estável na altura da cintura.",
+    "Fique de frente para o ponto de ancoragem em uma base estável, com os pés afastados na largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

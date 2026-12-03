@@ -1,0 +1,37 @@
+{
+  "id": "JzQbv7J",
+  "name": "Elevação lateral com halter sentado e braço flexionado",
+  "originalName": "dumbbell seated bent arm lateral raise",
+  "gifUrl": "https://static.exercisedb.dev/media/JzQbv7J.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue um halter em cada mão com as palmas voltadas para o corpo e os braços dobrados em um ângulo de 90 graus.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

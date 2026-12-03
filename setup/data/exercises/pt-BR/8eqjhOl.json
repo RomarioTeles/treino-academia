@@ -1,0 +1,37 @@
+{
+  "id": "8eqjhOl",
+  "name": "Supino inclinado com halteres e pegada neutra",
+  "originalName": "dumbbell palms in incline bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/8eqjhOl.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Sente-se no banco com as costas contra o encosto e pés apoiados no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

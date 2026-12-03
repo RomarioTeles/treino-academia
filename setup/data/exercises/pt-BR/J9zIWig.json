@@ -1,0 +1,39 @@
+{
+  "id": "J9zIWig",
+  "name": "Afundo com caminhada e joelhos altos",
+  "originalName": "walking high knees lunge",
+  "gifUrl": "https://static.exercisedb.dev/media/J9zIWig.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés.",
+    "Levante o joelho direito para o peito o mais alto que puder enquanto equilibra na perna esquerda.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Dê o passo e flexione os dois joelhos, mantendo o pé da frente apoiado no chão.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

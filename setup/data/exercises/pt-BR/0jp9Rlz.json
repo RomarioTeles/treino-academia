@@ -1,0 +1,37 @@
+{
+  "id": "0jp9Rlz",
+  "name": "Elevação de panturrilha unilateral no chão",
+  "originalName": "Single-Leg Floor Calf Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/0jp9Rlz.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "TORNOZELOS",
+      "PES"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura do quadril e coloque as mãos em uma parede ou objeto resistente para equilíbrio.",
+    "Antes de se mover, levante um pé do chão e balance no outro pé.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

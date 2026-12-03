@@ -1,0 +1,36 @@
+{
+  "id": "ae9UoXQ",
+  "name": "Rosca inclinada com halteres",
+  "originalName": "dumbbell incline curl",
+  "gifUrl": "https://static.exercisedb.dev/media/ae9UoXQ.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Pendure um banco inclinado para um ângulo de 45 graus e sente nele com um halter em cada mão, palmas voltadas para frente.",
+    "Posicione os braços no banco inclino e deixe os cotovelos pendurados, endireitar os braços.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

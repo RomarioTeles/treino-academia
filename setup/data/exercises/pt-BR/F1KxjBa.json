@@ -1,0 +1,36 @@
+{
+  "id": "F1KxjBa",
+  "name": "Rosca martelo com halteres no banco Scott",
+  "originalName": "dumbbell preacher hammer curl",
+  "gifUrl": "https://static.exercisedb.dev/media/F1KxjBa.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com o corpo ereto e um halter em cada mão, palmas voltadas para o tronco.",
+    "Mantenha os cotovelos perto do tronco e gire as palmas das mãos até que estejam virados para frente.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

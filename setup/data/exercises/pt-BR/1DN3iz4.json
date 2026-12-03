@@ -1,0 +1,37 @@
+{
+  "id": "1DN3iz4",
+  "name": "Remada alta no Smith",
+  "originalName": "smith upright row",
+  "gifUrl": "https://static.exercisedb.dev/media/1DN3iz4.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, de frente para a máquina Smith.",
+    "Segure a barra com as palmas viradas para baixo, mãos além da largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

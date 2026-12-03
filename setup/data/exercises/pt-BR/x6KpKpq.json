@@ -1,0 +1,37 @@
+{
+  "id": "x6KpKpq",
+  "name": "Flexão de braço fechada",
+  "originalName": "close-grip push-up",
+  "gifUrl": "https://static.exercisedb.dev/media/x6KpKpq.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em uma posição de prancha com as mãos juntas, diretamente sob os ombros.",
+    "Contraia o tronco e abaixe o corpo para o chão, mantendo os cotovelos junto ao corpo.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "xDh0lJr",
+  "name": "standing behind neck press",
+  "originalName": "standing behind neck press",
+  "gifUrl": "https://static.exercisedb.dev/media/xDh0lJr.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure a barra atrás do pescoço com as palmas viradas para baixo.",
+    "Mantenha a coluna em uma posição neutra confortável e os músculos abdominais contraídos.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "znLogoF",
+  "name": "barbell pullover to press",
+  "originalName": "barbell pullover to press",
+  "gifUrl": "https://static.exercisedb.dev/media/znLogoF.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Deite-se em um banco com a cabeça em uma ponta e os pés no chão.",
+    "Pegue a barra com uma pegada pronada (palmas se afastam de você) e estenda os braços sobre o peito.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

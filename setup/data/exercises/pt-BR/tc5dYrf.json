@@ -1,0 +1,40 @@
+{
+  "id": "tc5dYrf",
+  "name": "band standing rear delt row",
+  "originalName": "band standing rear delt row",
+  "gifUrl": "https://static.exercisedb.dev/media/tc5dYrf.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e posicione o elástico sob os pés.",
+    "Segure a faixa elástica puxadores com as palmas viradas e os braços estendidos à sua frente.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

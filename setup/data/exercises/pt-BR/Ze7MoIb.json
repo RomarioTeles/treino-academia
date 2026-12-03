@@ -1,0 +1,37 @@
+{
+  "id": "Ze7MoIb",
+  "name": "Desenvolvimento com halter unilateral e pegada invertida",
+  "originalName": "Dumbbell Single-Arm Reverse-Grip Press",
+  "gifUrl": "https://static.exercisedb.dev/media/Ze7MoIb.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco reto com um halter em uma mão, com a palma da mão virada para o corpo.",
+    "Coloque os pés apoiados no chão e mantenha a coluna em uma posição neutra confortável.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bjqbauy",
+  "name": "Aperto de mãos em pé com peso",
+  "originalName": "weighted standing hand squeeze",
+  "gifUrl": "https://static.exercisedb.dev/media/bjqbauy.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um peso em cada mão.",
+    "Encoste os braços à sua frente, palmas viradas uma para a outra.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

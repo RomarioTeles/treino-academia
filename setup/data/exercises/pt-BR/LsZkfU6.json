@@ -1,0 +1,37 @@
+{
+  "id": "LsZkfU6",
+  "name": "Rosca de punho inversa com barra",
+  "originalName": "barbell reverse wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/LsZkfU6.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "BRAQUIAL"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, segure uma barra com as palmas viradas para baixo.",
+    "Coloque os antebraços nas coxas, deixando os punhos pendurados na borda.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

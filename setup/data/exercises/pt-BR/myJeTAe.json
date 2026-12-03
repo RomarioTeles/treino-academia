@@ -1,0 +1,37 @@
+{
+  "id": "myJeTAe",
+  "name": "Elevação lateral unilateral na polia",
+  "originalName": "Cable Single-Arm Lateral Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/myJeTAe.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, de frente para a polia.",
+    "Segure o puxador com uma mão, palma virada para baixo, e fique longe o suficiente da máquina para que haja tensão na polia.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

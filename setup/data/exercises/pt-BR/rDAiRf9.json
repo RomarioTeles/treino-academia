@@ -1,0 +1,39 @@
+{
+  "id": "rDAiRf9",
+  "name": "Dumbbell Incline Single-Arm Press",
+  "originalName": "Dumbbell Incline Single-Arm Press",
+  "gifUrl": "https://static.exercisedb.dev/media/rDAiRf9.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com um halter na mão, descansando na coxa.",
+    "Recline-se no banco e posicione o halter na altura dos ombros, palma voltada para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

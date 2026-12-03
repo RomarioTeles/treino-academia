@@ -1,0 +1,37 @@
+{
+  "id": "WU9BLIs",
+  "name": "Russian twist com peso (pernas para cima)",
+  "originalName": "weighted russian twist (legs up)",
+  "gifUrl": "https://static.exercisedb.dev/media/WU9BLIs.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Sente-se no chão com os joelhos flexionados e os pés levantados do chão, mantendo as pernas juntas.",
+    "Segure o peso com as duas mãos à frente do peito, mantendo os cotovelos levemente flexionados.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "Z5YStHW",
+  "name": "Alongamento de tríceps acima da cabeça",
+  "originalName": "overhead triceps stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/Z5YStHW.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Levante-se ou sente-se de pé com os pés.",
+    "Estenda um braço acima, flexionando o cotovelo para que a mão chegue até o ombro oposto.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "C8Crfa4",
+  "name": "Supino fechado no Smith",
+  "originalName": "smith close-grip bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/C8Crfa4.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Segure a barra com uma pegada fechada, ligeiramente mais estreito que a largura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

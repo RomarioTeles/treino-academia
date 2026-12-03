@@ -1,0 +1,37 @@
+{
+  "id": "b9kqlBy",
+  "name": "Remada renegade alternada com kettlebell",
+  "originalName": "kettlebell alternating renegade row",
+  "gifUrl": "https://static.exercisedb.dev/media/b9kqlBy.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "CORE",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Comece em uma posição de prancha alta com as mãos segurando os kettlebells e os pés afastados na largura do quadril.",
+    "Contraia o tronco e mantenha o corpo em linha reta da cabeça até calcanhares.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

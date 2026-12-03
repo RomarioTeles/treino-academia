@@ -1,0 +1,36 @@
+{
+  "id": "syUwUKY",
+  "name": "Extensão de tríceps com halteres e pegada pronada",
+  "originalName": "dumbbell pronate-grip triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/syUwUKY.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco ou cadeira com as costas retas e pés apoiados no chão.",
+    "Pegue um halter com as duas mãos, palmas viradas para baixo, e estenda os braços para cima.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

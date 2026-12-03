@@ -1,0 +1,38 @@
+{
+  "id": "PkCN2lv",
+  "name": "Alavanca dianteira",
+  "originalName": "front lever",
+  "gifUrl": "https://static.exercisedb.dev/media/PkCN2lv.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "LATISSIMO_DO_DORSO",
+      "DELTOIDE",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece pendurado em uma barra fixa com palmas viradas para baixo, mãos com largura de ombro.",
+    "Contraia o tronco e puxe as omoplatas para baixo e para trás.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

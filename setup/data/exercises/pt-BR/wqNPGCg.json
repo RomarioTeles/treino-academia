@@ -1,0 +1,40 @@
+{
+  "id": "wqNPGCg",
+  "name": "cable rear delt row (with rope)",
+  "originalName": "cable rear delt row (with rope)",
+  "gifUrl": "https://static.exercisedb.dev/media/wqNPGCg.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma corda puxador a uma polia baixa.",
+    "Fique de frente para a máquina em uma base estável, com os pés afastados na largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

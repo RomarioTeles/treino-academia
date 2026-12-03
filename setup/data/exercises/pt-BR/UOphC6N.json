@@ -1,0 +1,36 @@
+{
+  "id": "UOphC6N",
+  "name": "Flexão lateral de tronco na polia",
+  "originalName": "cable side bend",
+  "gifUrl": "https://static.exercisedb.dev/media/UOphC6N.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés. E segurem o puxador com uma mão.",
+    "Mantenha a coluna em uma posição neutra confortável e os músculos abdominais contraídos.",
+    "Fique em pé ou sentado com a coluna ereta e a pelve voltada para a frente.",
+    "Incline o tronco lateralmente pela cintura sem girar nem deslocar o quadril.",
+    "Deixe o lado do tronco trabalhar, não torça ou mude os quadris.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

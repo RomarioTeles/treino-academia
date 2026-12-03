@@ -1,0 +1,37 @@
+{
+  "id": "GOJKFfO",
+  "name": "Chute diagonal unilateral e flexão de isquiotibiais na bola suíça",
+  "originalName": "Exercise Ball Single-Legged Diagonal Kick Hamstring Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/GOJKFfO.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Comece deitado de costas com as pernas estendidas e os calcanhares descansando em cima da bola suíça.",
+    "Posicione os braços ao lado para a estabilidade.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

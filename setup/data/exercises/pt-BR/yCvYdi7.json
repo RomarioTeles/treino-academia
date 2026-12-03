@@ -1,0 +1,39 @@
+{
+  "id": "yCvYdi7",
+  "name": "Kettlebell Single-Arm Military Press To The Side",
+  "originalName": "Kettlebell Single-Arm Military Press To The Side",
+  "gifUrl": "https://static.exercisedb.dev/media/yCvYdi7.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um kettlebell em uma mão na altura dos ombros.",
+    "Contraia o tronco e mantenha a coluna em uma posição neutra confortável.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

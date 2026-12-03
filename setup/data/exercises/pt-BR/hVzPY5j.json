@@ -1,0 +1,37 @@
+{
+  "id": "hVzPY5j",
+  "name": "Cordas de batalha",
+  "originalName": "Battling Ropes",
+  "gifUrl": "https://static.exercisedb.dev/media/hVzPY5j.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "CORDA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Mantenha uma ponta da corda em cada mão, com as palmas viradas uma para a outra.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Mova-se em um ritmo constante, mantendo o movimento suave e a respiração estável.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

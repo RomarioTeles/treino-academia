@@ -1,0 +1,37 @@
+{
+  "id": "hMEptv0",
+  "name": "Pullover com barra declinado com braços flexionados",
+  "originalName": "barbell decline bent arm pullover",
+  "gifUrl": "https://static.exercisedb.dev/media/hMEptv0.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Vá para um banco declinado com a cabeça mais baixa que os quadris e os pés seguros.",
+    "Pegue uma barra com uma pegada pronada (palmas viradas para longe de você) e estenda os braços sobre o peito.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

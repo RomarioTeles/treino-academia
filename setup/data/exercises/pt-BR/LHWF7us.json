@@ -1,0 +1,38 @@
+{
+  "id": "LHWF7us",
+  "name": "Levantamento olímpico com kettlebell",
+  "originalName": "kettlebell hang clean",
+  "gifUrl": "https://static.exercisedb.dev/media/LHWF7us.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um kettlebell à frente das coxas.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

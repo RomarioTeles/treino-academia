@@ -1,0 +1,37 @@
+{
+  "id": "S93zLTG",
+  "name": "Desenvolvimento sentado com elástico",
+  "originalName": "Band Seated Shoulder Press",
+  "gifUrl": "https://static.exercisedb.dev/media/S93zLTG.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em uma cadeira ou banco com as costas retas e os pés apoiados no chão.",
+    "Segure a faixa elástica com as duas mãos, palmas voltadas para frente, e leve-a na altura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

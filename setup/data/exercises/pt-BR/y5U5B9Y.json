@@ -1,0 +1,38 @@
+{
+  "id": "y5U5B9Y",
+  "name": "dumbbell zottman preacher curl",
+  "originalName": "dumbbell zottman preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/y5U5B9Y.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott com um halter em cada mão, palmas viradas para cima e cotovelos descansando no apoio.",
+    "Levante os halteres em direção aos ombros, com os braços parados e as palmas viradas para cima.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Levante as palmas das mãos, vire as palmas para baixo no topo, e abaixe com a pegada pronada.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

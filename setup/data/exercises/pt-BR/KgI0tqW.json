@@ -1,0 +1,38 @@
+{
+  "id": "KgI0tqW",
+  "name": "Levantamento terra sumô com barra",
+  "originalName": "barbell sumo deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/KgI0tqW.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés mais largos que a largura dos ombros, dedos apontando para fora.",
+    "Coloque uma barra no chão à sua frente, centrada entre os pés.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás mantendo a carga próxima ao corpo e a coluna estável.",
+    "Mantenha o peso próximo às pernas e pare antes que as costas comecem a arredondar.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

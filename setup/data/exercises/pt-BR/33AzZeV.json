@@ -1,0 +1,37 @@
+{
+  "id": "33AzZeV",
+  "name": "Elevação frontal com barra e pullover",
+  "originalName": "barbell front raise and pullover",
+  "gifUrl": "https://static.exercisedb.dev/media/33AzZeV.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma barra com as palmas viradas para baixo.",
+    "Mantenha os braços retos e levante a barra à sua frente até atingir a altura dos ombros.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,31 @@
+# Build
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Credenciais: NUNCA versionar Service Accounts ou chaves
+*service-account*.json
+*serviceAccount*.json
+*-credentials.json
+*credentials*.json
+*firebase-adminsdk*.json
+credentials/
+secrets/
+.env
+.env.*
+
+# Relatórios gerados a cada execução
+data/exercises/reports/firestore-import/*.json
+
+# Firebase Emulator / CLI
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebase/

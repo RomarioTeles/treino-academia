@@ -1,0 +1,37 @@
+{
+  "id": "X6ytgYZ",
+  "name": "Prancha lateral com halter e crucifixo inverso",
+  "originalName": "dumbbell side plank with rear fly",
+  "gifUrl": "https://static.exercisedb.dev/media/X6ytgYZ.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Comece deitado do lado com as pernas estendidas e sobrepostas.",
+    "Posicione o antebraço no chão diretamente abaixo do ombro, mantendo o cotovelo flexionado em um ângulo de 90 graus.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

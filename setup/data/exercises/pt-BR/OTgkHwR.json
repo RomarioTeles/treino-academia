@@ -1,0 +1,36 @@
+{
+  "id": "OTgkHwR",
+  "name": "Extensão de tríceps declinada com halteres",
+  "originalName": "dumbbell decline triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/OTgkHwR.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se em um banco com a cabeça mais baixa que os pés e segure um halter em cada mão, palmas viradas uma para a outra.",
+    "Estenda os braços completamente, mantendo os cotovelos perto da cabeça.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

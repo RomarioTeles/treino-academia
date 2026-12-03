@@ -1,0 +1,37 @@
+{
+  "id": "1jXLYEw",
+  "name": "Alongamento lateral em pé",
+  "originalName": "standing lateral stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/1jXLYEw.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Estenda os braços para os lados, paralelos ao chão.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

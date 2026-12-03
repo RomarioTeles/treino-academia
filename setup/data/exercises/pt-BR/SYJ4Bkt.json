@@ -1,0 +1,36 @@
+{
+  "id": "SYJ4Bkt",
+  "name": "Rosca Scott deitado com barra",
+  "originalName": "barbell lying preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/SYJ4Bkt.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott com o peito contra o apoio e os braços estendidos sobre a borda, segurando uma barra com palmas viradas para cima.",
+    "Com os braços imóveis, expire e flexione os cotovelos para subir os pesos, contraindo os bíceps.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

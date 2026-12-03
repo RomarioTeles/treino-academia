@@ -1,0 +1,37 @@
+{
+  "id": "7RWNjiB",
+  "name": "Pronação deitado no chão com halter",
+  "originalName": "dumbbell lying pronation on floor",
+  "gifUrl": "https://static.exercisedb.dev/media/7RWNjiB.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se no chão com o rosto para baixo e os braços estendidos bem à sua frente, segurando um halter em cada mão.",
+    "Gire as palmas para que estejam viradas para o chão.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

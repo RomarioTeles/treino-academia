@@ -1,0 +1,36 @@
+{
+  "id": "o8aOcrz",
+  "name": "Extensão de tríceps inclinada no Smith",
+  "originalName": "Smith Machine Incline Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/o8aOcrz.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione o assento da máquina Smith para que a barra esteja na altura dos ombros.",
+    "Sente-se no banco com as costas contra o apoio e os pés apoiados no chão.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

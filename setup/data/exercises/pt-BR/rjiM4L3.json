@@ -1,0 +1,40 @@
+{
+  "id": "rjiM4L3",
+  "name": "walking on incline treadmill",
+  "originalName": "walking on incline treadmill",
+  "gifUrl": "https://static.exercisedb.dev/media/rjiM4L3.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione o nível de inclinação na esteira para sua intensidade desejada.",
+    "Pise na esteira com os pés de largura.",
+    "Fique em pé com o corpo ereto, a carga bem segura e os ombros nivelados.",
+    "Caminhe em ritmo controlado, mantendo os ombros nivelados e os passos regulares.",
+    "Mantenha os passos regulares e evite inclinar o corpo para o lado oposto à carga.",
+    "Pare antes que a postura se perca, apoie a carga no chão com segurança e prepare-se para a próxima caminhada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Kyd9Rz5",
+  "name": "Desenvolvimento militar em pé com barra e pegada aberta",
+  "originalName": "barbell standing wide military press",
+  "gifUrl": "https://static.exercisedb.dev/media/Kyd9Rz5.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure a barra com as palmas viradas para baixo, ligeiramente mais larga que a largura dos ombros.",
+    "Antes de se mover, levante a barra para a altura dos ombros, mantendo os cotovelos ligeiramente na frente da barra.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

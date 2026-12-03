@@ -1,0 +1,37 @@
+{
+  "id": "1qrWgZ2",
+  "name": "Supino martelo declinado com halteres",
+  "originalName": "dumbbell decline hammer press",
+  "gifUrl": "https://static.exercisedb.dev/media/1qrWgZ2.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Segure os pés em um banco declinado, mantendo a cabeça abaixo dos quadris.",
+    "Pegue um halter em cada mão com as palmas viradas e os braços estendidos acima do peito.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

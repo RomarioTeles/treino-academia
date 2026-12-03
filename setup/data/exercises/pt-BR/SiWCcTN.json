@@ -1,0 +1,40 @@
+{
+  "id": "SiWCcTN",
+  "name": "power clean",
+  "originalName": "power clean",
+  "gifUrl": "https://static.exercisedb.dev/media/SiWCcTN.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Comece com a barra no chão à sua frente, com os pés com largura de ombro.",
+    "Abaixe-se e segure a barra com as palmas viradas para baixo, logo além da largura dos ombros.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

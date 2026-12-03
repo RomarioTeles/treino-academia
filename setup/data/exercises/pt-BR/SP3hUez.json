@@ -1,0 +1,38 @@
+{
+  "id": "SP3hUez",
+  "name": "2. Nadando ou Swimming",
+  "originalName": "Swimmer Kicks",
+  "gifUrl": "https://static.exercisedb.dev/media/SP3hUez.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um tapete com os braços estendidos.",
+    "Contraia o tronco e levante o peito e pernas do chão simultaneamente.",
+    "Contraia levemente o tronco antes de mover um braço ou uma perna.",
+    "Mexa o braço ou a perna enquanto mantém o tronco estável e a respiração uniforme.",
+    "Não deixe a pelve balançar enquanto o braço ou a perna se move.",
+    "Reajuste a postura antes de trocar de lado ou iniciar a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "HPlPoQA",
+  "name": "Rosca martelo na polia com corda",
+  "originalName": "cable hammer curl (with rope)",
+  "gifUrl": "https://static.exercisedb.dev/media/HPlPoQA.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e uma leve flexão dos joelhos.",
+    "Segure a corda de polia com palmas viradas para cima, palmas viradas uma para a outra e os braços retos.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

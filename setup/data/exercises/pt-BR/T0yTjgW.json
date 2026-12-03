@@ -1,0 +1,37 @@
+{
+  "id": "T0yTjgW",
+  "name": "Supino na máquina",
+  "originalName": "Machine Chest Press",
+  "gifUrl": "https://static.exercisedb.dev/media/T0yTjgW.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Segure os puxadores com as palmas viradas para baixo e posicione os cotovelos em um ângulo de 90 graus.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

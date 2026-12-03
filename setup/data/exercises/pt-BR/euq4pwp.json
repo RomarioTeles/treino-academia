@@ -1,0 +1,36 @@
+{
+  "id": "euq4pwp",
+  "name": "Abdominal em pé com rotação com elástico",
+  "originalName": "band standing twisting crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/euq4pwp.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e coloque a faixa elástica ao redor das costas, cruzando-a à frente do peito.",
+    "Segure as extremidades do elástico com as mãos, mantendo os cotovelos flexionados e junto ao corpo.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

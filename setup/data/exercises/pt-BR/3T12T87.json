@@ -1,0 +1,37 @@
+{
+  "id": "3T12T87",
+  "name": "Extensão de tríceps em pé curvado com halteres",
+  "originalName": "Dumbbell Standing Bent Over Two-Arm Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/3T12T87.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e segure um halter em cada mão.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e os joelhos levemente flexionados.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

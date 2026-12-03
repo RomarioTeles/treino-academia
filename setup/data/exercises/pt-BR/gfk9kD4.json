@@ -1,0 +1,39 @@
+{
+  "id": "gfk9kD4",
+  "name": "Agachamento overhead com barra",
+  "originalName": "barbell overhead squat",
+  "gifUrl": "https://static.exercisedb.dev/media/gfk9kD4.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e as pontas dos pés levemente voltadas para fora.",
+    "Segure a barra com uma pegada aberta, posicionando-a em cima com os braços retos.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

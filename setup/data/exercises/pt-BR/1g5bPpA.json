@@ -1,0 +1,37 @@
+{
+  "id": "1g5bPpA",
+  "name": "Salto com pernas afastadas",
+  "originalName": "Jack Jump",
+  "gifUrl": "https://static.exercisedb.dev/media/1g5bPpA.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés juntos e os braços ao lado.",
+    "Antes de se mover, pule, espalhe os pés e levante os braços acima da cabeça.",
+    "Flexione levemente os quadris e os joelhos para preparar o salto.",
+    "Prepare as pernas com uma leve flexão, impulsione o corpo contra o chão e aterrisse suavemente.",
+    "Aterrisse com os quadris e os joelhos flexionados e deixe os pés absorverem o impacto.",
+    "Amorteça a aterrissagem com os quadris e os joelhos antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

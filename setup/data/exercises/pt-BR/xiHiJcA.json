@@ -1,0 +1,37 @@
+{
+  "id": "xiHiJcA",
+  "name": "Crucifixo inverso sentado na máquina com pegada neutra",
+  "originalName": "Machine Seated Reverse Fly (Parallel Grip)",
+  "gifUrl": "https://static.exercisedb.dev/media/xiHiJcA.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Segure os puxadores com uma pegada neutra, palmas viradas uma para a outra, e mantenha os braços levemente flexionados.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Abra os braços para fora e para trás com uma leve curva no cotovelo, desenhando as omoplatas juntas.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

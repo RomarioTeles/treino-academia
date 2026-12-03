@@ -1,0 +1,38 @@
+{
+  "id": "2NImIAG",
+  "name": "Rosca bíceps com halteres na bola suíça com perna levantada",
+  "originalName": "Dumbbell Biceps Curl On Exercise Ball With Leg Raised",
+  "gifUrl": "https://static.exercisedb.dev/media/2NImIAG.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter em cada mão com as palmas voltadas para frente e os braços retos.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

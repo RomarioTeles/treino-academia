@@ -1,0 +1,38 @@
+{
+  "id": "Kxquu2E",
+  "name": "Step-up com barra",
+  "originalName": "barbell step-up",
+  "gifUrl": "https://static.exercisedb.dev/media/Kxquu2E.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Posicione-se em frente a um banco ou passo com uma barra descansando nas costas superiores.",
+    "Coloque um pé no banco ou degrau, garantindo que todo o pé esteja em contato com a superfície.",
+    "Coloque o pé da frente totalmente na plataforma antes de colocar seu peso nela.",
+    "Entre na plataforma e dirija pelo pé da frente para ficar em pé nela.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

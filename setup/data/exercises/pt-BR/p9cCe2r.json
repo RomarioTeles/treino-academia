@@ -1,0 +1,39 @@
+{
+  "id": "p9cCe2r",
+  "name": "spell caster",
+  "originalName": "spell caster",
+  "gifUrl": "https://static.exercisedb.dev/media/p9cCe2r.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em uma mão.",
+    "Flexione os joelhos ligeiramente e incline o tronco à frente a partir do quadril, com a coluna firme.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

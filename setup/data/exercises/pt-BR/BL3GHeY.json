@@ -1,0 +1,38 @@
+{
+  "id": "BL3GHeY",
+  "name": "Plancha com pernas abertas",
+  "originalName": "straddle planche",
+  "gifUrl": "https://static.exercisedb.dev/media/BL3GHeY.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em uma posição de flexão com as mãos afastadas na largura dos ombros e os pés espalhados.",
+    "Contraia o tronco e com controle mude seu peso para frente, colocando os ombros sobre as mãos.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

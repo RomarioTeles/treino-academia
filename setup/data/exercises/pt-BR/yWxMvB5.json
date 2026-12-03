@@ -1,0 +1,38 @@
+{
+  "id": "yWxMvB5",
+  "name": "Thruster com kettlebell",
+  "originalName": "kettlebell thruster",
+  "gifUrl": "https://static.exercisedb.dev/media/yWxMvB5.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEOS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Comece por ficar de pé com os pés afastados na largura dos ombros, segurando um kettlebell à frente do peito com as duas mãos, com as palmas viradas uma para a outra.",
+    "Antes de se mover, abaixe em uma posição de agachamento flexionando os joelhos e empurrando os quadris para trás, mantendo o peito para cima e as costas retas.",
+    "Coloque o peso com segurança e contraia antes de cair no agachamento.",
+    "Afaste-se do agachamento e use o pen drive para pressionar o peso.",
+    "Deixe a perna dirigir iniciar a imprensa enquanto as costelas não queimam.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

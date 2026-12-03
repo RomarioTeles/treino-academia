@@ -1,0 +1,39 @@
+{
+  "id": "j9Q5crt",
+  "name": "Caminhando em um simulador de escada",
+  "originalName": "walking on stepmill",
+  "gifUrl": "https://static.exercisedb.dev/media/j9Q5crt.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "MAQUINA_STEPMILL"
+  ],
+  "instructions": [
+    "Posicione a máquina para um nível confortável.",
+    "Entre na máquina e coloque as mãos nos corrimãos para apoio.",
+    "Fique em pé com o corpo ereto, a carga bem segura e os ombros nivelados.",
+    "Caminhe em ritmo controlado, mantendo os ombros nivelados e os passos regulares.",
+    "Mantenha os passos regulares e evite inclinar o corpo para o lado oposto à carga.",
+    "Pare antes que a postura se perca, apoie a carga no chão com segurança e prepare-se para a próxima caminhada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

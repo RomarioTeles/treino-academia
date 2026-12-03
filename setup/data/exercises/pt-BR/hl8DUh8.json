@@ -1,0 +1,37 @@
+{
+  "id": "hl8DUh8",
+  "name": "Supino declinado com barra e pegada aberta",
+  "originalName": "barbell decline wide-grip press",
+  "gifUrl": "https://static.exercisedb.dev/media/hl8DUh8.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Segure os pés em um banco declinado, mantendo a cabeça abaixo dos quadris.",
+    "Segure a barra com uma pegada aberta, logo além da largura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

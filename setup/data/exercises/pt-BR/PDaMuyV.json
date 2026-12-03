@@ -1,0 +1,37 @@
+{
+  "id": "PDaMuyV",
+  "name": "Supino inclinado unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Incline Chest Press",
+  "gifUrl": "https://static.exercisedb.dev/media/PDaMuyV.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione o banco inclinado para um ângulo de 45 graus.",
+    "Sente-se no banco com as costas contra o apoio e pés apoiados no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "i11JWU7",
+  "name": "Tríceps francês unilateral em pé na polia com pegada invertida",
+  "originalName": "Cable Standing Reverse-Grip Single-Arm Overhead Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/i11JWU7.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique de frente para a distância da polia de uma posição estável com os pés afastados na largura dos ombros.",
+    "Segure o puxador com as palmas viradas para cima e estenda o braço acima, mantendo o cotovelo perto da cabeça.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços apontados para cima e estenda os cotovelos sem abrir as costelas.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

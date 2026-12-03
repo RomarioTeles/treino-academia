@@ -1,0 +1,37 @@
+{
+  "id": "BJ0Hz5L",
+  "name": "Remada curvada com halteres",
+  "originalName": "dumbbell bent over row",
+  "gifUrl": "https://static.exercisedb.dev/media/BJ0Hz5L.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés, ombros, joelhos levemente flexionados, e segure um halter em cada mão com as palmas voltadas para o corpo.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e os músculos abdominais contraídos.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

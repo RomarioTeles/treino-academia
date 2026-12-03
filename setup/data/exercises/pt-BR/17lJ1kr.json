@@ -1,0 +1,36 @@
+{
+  "id": "17lJ1kr",
+  "name": "Mesa flexora na máquina",
+  "originalName": "Machine Lying Leg Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/17lJ1kr.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para caber no corpo e selecione o peso desejado.",
+    "Coloque-se de frente para baixo na máquina com as pernas retas e os calcanhares contra a alavanca almofadada.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

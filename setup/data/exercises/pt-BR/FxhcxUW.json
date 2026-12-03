@@ -1,0 +1,37 @@
+{
+  "id": "FxhcxUW",
+  "name": "Elevação de panturrilha sentado unilateral com halter - pegada martelo",
+  "originalName": "Dumbbell Seated Single-Leg Calf Raise - Hammer Grip",
+  "gifUrl": "https://static.exercisedb.dev/media/FxhcxUW.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco ou cadeira com os pés apoiados no chão e um halter descansando nas coxas.",
+    "Posição um pé em uma superfície elevada, como um passo ou bloco, com o calcanhar pendurado na borda.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

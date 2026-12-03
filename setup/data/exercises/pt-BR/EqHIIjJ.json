@@ -1,0 +1,36 @@
+{
+  "id": "EqHIIjJ",
+  "name": "Rosca Scott inversa com barra",
+  "originalName": "barbell reverse preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/EqHIIjJ.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott com o peito contra o apoio e os braços estendidos para baixo, segurando uma barra com palmas viradas para baixo.",
+    "Com os braços parados, expire e levante a barra enquanto contrai os bíceps.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

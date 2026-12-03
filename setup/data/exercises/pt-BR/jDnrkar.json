@@ -1,0 +1,38 @@
+{
+  "id": "jDnrkar",
+  "name": "Supino inclinado com halter, um braço de cada vez, estilo martelo, sobre bola suíça",
+  "originalName": "Dumbbell Incline Single-Arm Hammer Press On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/jDnrkar.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com um halter na mão.",
+    "Passo os pés para frente e rolar o corpo para baixo até que a cabeça, pescoço e parte superior de trás sejam apoiadas na bola.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

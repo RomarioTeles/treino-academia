@@ -1,0 +1,37 @@
+{
+  "id": "4GqRrAk",
+  "name": "Flexão superman",
+  "originalName": "superman push-up",
+  "gifUrl": "https://static.exercisedb.dev/media/4GqRrAk.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "CORE",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em uma posição de prancha alta com as mãos apenas além da largura dos ombros e os pés juntos.",
+    "Contraia o tronco e abaixe o corpo para o chão, mantendo os cotovelos junto ao corpo.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

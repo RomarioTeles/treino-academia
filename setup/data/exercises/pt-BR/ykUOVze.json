@@ -1,0 +1,37 @@
+{
+  "id": "ykUOVze",
+  "name": "Elevação de panturrilha em pé na máquina",
+  "originalName": "Machine Standing Calf Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/ykUOVze.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "SOLEO",
+      "ESTABILIZADORES_DO_TORNOZELO"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina à sua altura e fique de pé com a largura dos ombros dos pés.",
+    "Coloque os ombros sob os apoios e segure os puxadores para a estabilidade.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

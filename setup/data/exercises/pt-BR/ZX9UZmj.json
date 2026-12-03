@@ -1,0 +1,37 @@
+{
+  "id": "ZX9UZmj",
+  "name": "Remada curvada no Smith",
+  "originalName": "smith bent over row",
+  "gifUrl": "https://static.exercisedb.dev/media/ZX9UZmj.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Prepare a máquina Smith com a barra na altura do quadril.",
+    "Fique de frente para a barra de uma posição estável com os pés afastados na largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

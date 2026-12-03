@@ -1,0 +1,37 @@
+{
+  "id": "53Ttlck",
+  "name": "Crucifixo inverso deitado com halteres",
+  "originalName": "dumbbell lying rear lateral raise",
+  "gifUrl": "https://static.exercisedb.dev/media/53Ttlck.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se de bruços em um banco reto com um halter em cada mão, palmas viradas uma para a outra.",
+    "Estenda os braços direto para o chão, mantendo uma leve flexão dos cotovelos.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

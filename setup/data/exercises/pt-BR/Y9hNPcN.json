@@ -1,0 +1,36 @@
+{
+  "id": "Y9hNPcN",
+  "name": "Abdominal oblíquo sentado na parede",
+  "originalName": "seated side crunch (wall)",
+  "gifUrl": "https://static.exercisedb.dev/media/Y9hNPcN.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se no chão com as costas contra uma parede e as pernas estendidas à sua frente.",
+    "Flexione os joelhos e coloque os pés apoiados no chão, largura do quadril.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

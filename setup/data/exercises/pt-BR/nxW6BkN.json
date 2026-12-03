@@ -1,0 +1,37 @@
+{
+  "id": "nxW6BkN",
+  "name": "Elevação de perna inclinada com halteres",
+  "originalName": "dumbbell incline raise",
+  "gifUrl": "https://static.exercisedb.dev/media/nxW6BkN.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com um halter em cada mão, descansando nas coxas.",
+    "Recline-se no banco e levante os halteres para a altura dos ombros, palmas voltadas para frente.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Afaste os pesos do tronco elevando-os até aproximadamente a altura dos ombros, com os cotovelos levemente flexionados.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

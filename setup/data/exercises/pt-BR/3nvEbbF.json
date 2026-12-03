@@ -1,0 +1,37 @@
+{
+  "id": "3nvEbbF",
+  "name": "Puxador de torção na polia",
+  "originalName": "cable twisting pull",
+  "gifUrl": "https://static.exercisedb.dev/media/3nvEbbF.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue um puxador a uma polia baixa e fique de frente para a máquina.",
+    "Segure o puxador com a mão esquerda e afaste-se da máquina, estendendo o braço completamente.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

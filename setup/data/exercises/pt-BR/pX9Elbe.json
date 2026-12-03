@@ -1,0 +1,40 @@
+{
+  "id": "pX9Elbe",
+  "name": "medicine ball chest push with run release",
+  "originalName": "medicine ball chest push with run release",
+  "gifUrl": "https://static.exercisedb.dev/media/pX9Elbe.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MEDICINE_BALL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando uma medicine ball ao nível do peito.",
+    "Siga em frente com o pé direito e, simultaneamente, empurre a medicine ball para frente, estendendo os braços completamente.",
+    "Adote uma base firme e deixe espaço livre suficiente para a trajetória da bola.",
+    "Lance a bola com força, usando os braços e o tronco em conjunto; pegue-a ou recolha-a antes de se reposicionar.",
+    "Siga com todo o corpo enquanto mantém o controle da aterrissagem ou captura.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

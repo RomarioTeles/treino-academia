@@ -1,0 +1,36 @@
+{
+  "id": "8gQo5Ss",
+  "name": "Abdominal em pé na polia com corda",
+  "originalName": "cable standing crunch (with rope attachment)",
+  "gifUrl": "https://static.exercisedb.dev/media/8gQo5Ss.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Prenda uma corda a uma polia na altura do peito.",
+    "Fique de costas para a máquina em uma base estável, com os pés afastados na largura dos ombros.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

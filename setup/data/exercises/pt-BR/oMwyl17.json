@@ -1,0 +1,37 @@
+{
+  "id": "oMwyl17",
+  "name": "Stiff com barra",
+  "originalName": "Barbell Straight-Leg Deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/oMwyl17.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e as pontas dos pés voltadas para a frente.",
+    "Segure a barra com as palmas viradas para baixo, mãos além da largura dos ombros.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás com os joelhos levemente flexionados, descendo a carga próxima às pernas até sentir o alongamento dos posteriores de coxa.",
+    "Mantenha o peso próximo às pernas e pare antes que as costas comecem a arredondar.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

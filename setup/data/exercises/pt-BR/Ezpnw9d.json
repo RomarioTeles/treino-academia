@@ -1,0 +1,36 @@
+{
+  "id": "Ezpnw9d",
+  "name": "Rosca de punho inversa com elástico",
+  "originalName": "band reverse wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/Ezpnw9d.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em um banco ou cadeira com os pés apoiados no chão.",
+    "Segure a faixa elástica com as palmas viradas para baixo, e enrole em volta dos dedos.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

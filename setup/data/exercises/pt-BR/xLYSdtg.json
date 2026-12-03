@@ -1,0 +1,39 @@
+{
+  "id": "xLYSdtg",
+  "name": "cable middle fly",
+  "originalName": "cable middle fly",
+  "gifUrl": "https://static.exercisedb.dev/media/xLYSdtg.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte polias aos dois lados de uma polia na altura do peito.",
+    "Posicione-se no centro da máquina com um pé ligeiramente na frente do outro.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bQy2Eni",
+  "name": "Tríceps coice unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Kickback",
+  "gifUrl": "https://static.exercisedb.dev/media/bQy2Eni.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter na mão direita.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha o braço junto ao tronco e estenda o cotovelo para trás.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

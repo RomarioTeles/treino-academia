@@ -1,0 +1,38 @@
+{
+  "id": "X3TCNEU",
+  "name": "Queda abdominal suspensa",
+  "originalName": "suspended abdominal fallout",
+  "gifUrl": "https://static.exercisedb.dev/media/X3TCNEU.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL",
+    "FITAS_DE_SUSPENSAO"
+  ],
+  "instructions": [
+    "Ligue fitas de suspensão a um ponto de ancoragem alto e ajuste as alças à altura da cintura.",
+    "Vire-se para longe do ponto de ancoragem e segure os puxadores com os braços estendidos à sua frente.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "WFucoe6",
+  "name": "Elevação de quadril com perna torcida suspensa reta",
+  "originalName": "hanging straight twisting leg hip raise",
+  "gifUrl": "https://static.exercisedb.dev/media/WFucoe6.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com os braços retos e as pernas retas.",
+    "Contraia o tronco e levante as pernas em direção ao peito, mantendo-as retas.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

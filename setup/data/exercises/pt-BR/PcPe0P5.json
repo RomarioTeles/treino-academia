@@ -1,0 +1,36 @@
+{
+  "id": "PcPe0P5",
+  "name": "Rosca scott na polia de corda e martelo",
+  "originalName": "cable rope hammer preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/PcPe0P5.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte uma corda a uma polia baixa.",
+    "Fique de frente para a máquina em uma base estável, com os pés afastados na largura dos ombros.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

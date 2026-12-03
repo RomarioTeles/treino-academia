@@ -1,0 +1,38 @@
+{
+  "id": "W31mMjd",
+  "name": "Agachamento dividido com barra",
+  "originalName": "barbell side split squat",
+  "gifUrl": "https://static.exercisedb.dev/media/W31mMjd.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés mais largos que a largura dos ombros, dedos dos pés apontando ligeiramente para fora.",
+    "Pegue uma barra nas costas, colocando-a sobre o trapézio.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

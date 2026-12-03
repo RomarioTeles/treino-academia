@@ -1,0 +1,38 @@
+{
+  "id": "epOSYUZ",
+  "name": "Flexão hindu modificada",
+  "originalName": "Modified Hindu Push-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/epOSYUZ.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em posição de flexão de braço, com as mãos um pouco além da largura dos ombros e os pés afastados na largura do quadril.",
+    "Abaixe o corpo em direção ao chão, flexionando os cotovelos e mantendo os músculos abdominais contraídos.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

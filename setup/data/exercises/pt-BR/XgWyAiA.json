@@ -1,0 +1,37 @@
+{
+  "id": "XgWyAiA",
+  "name": "Dip de peito (na barra de dip e barra fixa)",
+  "originalName": "chest dip (on dip-pull-up cage)",
+  "gifUrl": "https://static.exercisedb.dev/media/XgWyAiA.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione as barras de mergulho a uma altura que permita que você as segure confortavelmente.",
+    "Fique entre as barras e coloque as mãos em cada barra, apenas além da largura dos ombros.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

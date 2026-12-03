@@ -1,0 +1,37 @@
+{
+  "id": "gEyURal",
+  "name": "Levantamento terra unilateral com barra",
+  "originalName": "barbell single leg deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/gEyURal.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura do quadril, segurando uma barra à frente das coxas com as palmas viradas para baixo.",
+    "Transfira seu peso para o pé esquerdo e levante o pé direito ligeiramente do chão.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás mantendo a carga próxima ao corpo e a coluna estável.",
+    "Mantenha o peso próximo às pernas e pare antes que as costas comecem a arredondar.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

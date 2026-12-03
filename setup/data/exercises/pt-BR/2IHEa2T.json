@@ -1,0 +1,36 @@
+{
+  "id": "2IHEa2T",
+  "name": "Elevação de panturrilha com barra no chão",
+  "originalName": "barbell floor calf raise",
+  "gifUrl": "https://static.exercisedb.dev/media/2IHEa2T.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Coloque uma barra no chão à sua frente.",
+    "Fique em pé e posicione a ponta dos pés na borda da barra, com os calcanhares pendurados.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

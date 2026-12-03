@@ -1,0 +1,37 @@
+{
+  "id": "PsVS1QP",
+  "name": "Pegar e lançar a medicine ball por cima da cabeça",
+  "originalName": "medicine ball catch and overhead throw",
+  "gifUrl": "https://static.exercisedb.dev/media/PsVS1QP.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MEDICINE_BALL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando uma medicine ball em ambas as mãos ao nível do peito.",
+    "Flexione levemente os joelhos e contraia o tronco.",
+    "Contraia e se estabelecer em uma posição de partida estável.",
+    "Mova-se pelo caminho pretendido com controle, mantendo as juntas alinhadas com a resistência.",
+    "Mantenha o movimento controlado ao longo do alcance.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

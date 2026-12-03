@@ -1,0 +1,36 @@
+{
+  "id": "Dsfz0Id",
+  "name": "Rosca concentrada sentado com barra EZ e pegada fechada",
+  "originalName": "EZ-Bar Seated Close-Grip Concentration Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/Dsfz0Id.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_EZ"
+  ],
+  "instructions": [
+    "Apoie os dois pés enquanto sentado em um banco; segure uma barra EZ com as palmas viradas para cima.",
+    "Coloque o cotovelo no interior da coxa, logo acima do joelho.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

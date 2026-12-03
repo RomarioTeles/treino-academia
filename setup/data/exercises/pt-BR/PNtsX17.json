@@ -1,0 +1,37 @@
+{
+  "id": "PNtsX17",
+  "name": "Remada alta sentada na polia, pegada invertida e costas retas",
+  "originalName": "cable reverse-grip straight back seated high row",
+  "gifUrl": "https://static.exercisedb.dev/media/PNtsX17.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se no banco de frente para a polia com os pés apoiados no chão.",
+    "Segure a polia com as palmas viradas para cima, e as mãos afastadas na largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

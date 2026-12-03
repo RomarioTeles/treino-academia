@@ -1,0 +1,37 @@
+{
+  "id": "9fCHfSc",
+  "name": "Remada com rotação da palma das mãos na polia",
+  "originalName": "cable palm rotational row",
+  "gifUrl": "https://static.exercisedb.dev/media/9fCHfSc.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue um puxador a uma polia na altura da cintura.",
+    "Fique de frente para a máquina em uma base estável, com os pés afastados na largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

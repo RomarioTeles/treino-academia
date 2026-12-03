@@ -1,0 +1,39 @@
+{
+  "id": "u5ESqzH",
+  "name": "donkey calf raise",
+  "originalName": "donkey calf raise",
+  "gifUrl": "https://static.exercisedb.dev/media/u5ESqzH.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os dedos em uma superfície elevada, como um degrau ou bloqueio.",
+    "Coloque as mãos em um suporte estável, como uma parede ou grade, para equilíbrio.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

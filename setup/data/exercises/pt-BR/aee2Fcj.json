@@ -1,0 +1,36 @@
+{
+  "id": "aee2Fcj",
+  "name": "Rosca direta com barra (com suporte para braços)",
+  "originalName": "barbell biceps curl (with arm blaster)",
+  "gifUrl": "https://static.exercisedb.dev/media/aee2Fcj.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e segure uma barra com as palmas viradas para cima.",
+    "Coloque os braços contra o braço, mantendo os cotovelos perto do tronco.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

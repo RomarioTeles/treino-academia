@@ -1,0 +1,38 @@
+{
+  "id": "6t00BsF",
+  "name": "Supino inclinado unilateral na polia sobre bola suíça",
+  "originalName": "Cable Single-Arm Incline Press On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/6t00BsF.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas descansando contra um banco inclinado.",
+    "Pegue um puxador em uma mão e posicione o braço em um ângulo de 90 graus com o cotovelo flexionado.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

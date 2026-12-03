@@ -1,0 +1,38 @@
+{
+  "id": "0Yz8WdV",
+  "name": "Andar de urso",
+  "originalName": "bear crawl",
+  "gifUrl": "https://static.exercisedb.dev/media/0Yz8WdV.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "CORE",
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque as mãos e joelhos com as mãos diretamente sob os ombros e os joelhos diretamente sob os quadris.",
+    "Antes de se mover, levante os joelhos do chão, mantendo as costas planas e os músculos abdominais contraídos.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Mova-se em um ritmo constante, mantendo o movimento suave e a respiração estável.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "8K0w2yA",
+  "name": "Elevação de joelho suspensa assistida com abaixamento",
+  "originalName": "assisted hanging knee raise with throw down",
+  "gifUrl": "https://static.exercisedb.dev/media/8K0w2yA.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com os braços estendidos e as palmas das mãos voltadas para a frente.",
+    "Contraia o tronco e levante os joelhos em direção ao peito, mantendo as pernas juntas.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

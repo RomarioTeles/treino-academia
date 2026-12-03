@@ -1,0 +1,37 @@
+{
+  "id": "UGhRD1A",
+  "name": "Limpadores de para-brisa horizontais",
+  "originalName": "Lying Windshield Wipers",
+  "gifUrl": "https://static.exercisedb.dev/media/UGhRD1A.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Deite-se de costas com as pernas estendidas e os braços ao lado do corpo.",
+    "Coloque as mãos sob os glúteos para apoio.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Levante as duas pernas e depois abaixe-as juntas para um lado sem deixar os ombros rolarem do chão.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Traga as pernas de volta através do centro, em seguida, baixe-as para o outro lado com o mesmo controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

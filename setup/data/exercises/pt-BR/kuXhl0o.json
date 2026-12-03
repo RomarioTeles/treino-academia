@@ -1,0 +1,37 @@
+{
+  "id": "kuXhl0o",
+  "name": "Desenvolvimento unilateral com kettlebell",
+  "originalName": "Single-Arm Kettlebell Overhead Press",
+  "gifUrl": "https://static.exercisedb.dev/media/kuXhl0o.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando uma kettlebell em uma mão.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Traga o kettlebell para a posição do rack e depois pressione-o acima com o punho alinhado acima do ombro.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

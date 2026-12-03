@@ -1,0 +1,37 @@
+{
+  "id": "05Cf2v8",
+  "name": "Molhos impossíveis",
+  "originalName": "impossible dips",
+  "gifUrl": "https://static.exercisedb.dev/media/05Cf2v8.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione-se entre duas barras paralelas com os braços retos e o corpo suspenso no ar.",
+    "Antes de se mexer, flexione os joelhos e cruze os tornozelos.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

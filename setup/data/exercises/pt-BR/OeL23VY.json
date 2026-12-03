@@ -1,0 +1,36 @@
+{
+  "id": "OeL23VY",
+  "name": "Rosca bíceps sentado com halteres e desenvolvimento de ombros",
+  "originalName": "dumbbell seated biceps curl to shoulder press",
+  "gifUrl": "https://static.exercisedb.dev/media/OeL23VY.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue um halter em cada mão com as palmas voltadas para frente e braços retos.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

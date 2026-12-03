@@ -1,0 +1,38 @@
+{
+  "id": "9vz4JlC",
+  "name": "Afundo com peso e balanço",
+  "originalName": "weighted lunge with swing",
+  "gifUrl": "https://static.exercisedb.dev/media/9vz4JlC.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um peso em cada mão.",
+    "Dê um passo à frente com o pé direito, descendo o corpo até a posição de afundo.",
+    "Posicione os ombros e deixe o peso se mover para trás entre as pernas enquanto os quadris se dobram para frente.",
+    "Dobre-se para trás e depois dirija os quadris para frente para enviar o peso para cima; deixe os braços guiá-lo.",
+    "Deixe os quadris, não os ombros, fornecer o poder.",
+    "Deixe o peso cair naturalmente e dobre para frente novamente para o próximo balanço."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

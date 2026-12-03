@@ -1,0 +1,37 @@
+{
+  "id": "TFA88iB",
+  "name": "Elevação frontal com elástico",
+  "originalName": "band front raise",
+  "gifUrl": "https://static.exercisedb.dev/media/TFA88iB.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure a faixa elástica à frente das coxas com as palmas viradas para baixo.",
+    "Mantenha os braços retos e com controle levante-os para frente até que estejam paralelos ao chão.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços à frente até aproximadamente a altura dos ombros, mantendo as costelas baixas e o tronco imóvel.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

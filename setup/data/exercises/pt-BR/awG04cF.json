@@ -1,0 +1,37 @@
+{
+  "id": "awG04cF",
+  "name": "Flexão dos dedos",
+  "originalName": "finger curls",
+  "gifUrl": "https://static.exercisedb.dev/media/awG04cF.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_PUNHO",
+      "MUSCULOS_DA_PEGADA"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, segure uma barra com as palmas viradas para cima.",
+    "Coloque os antebraços nas coxas, deixando os punhos pendurados na borda.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Deixe a barra rolar em direção aos dedos, e então feche os dedos firmemente ao redor dela.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

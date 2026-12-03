@@ -1,0 +1,37 @@
+{
+  "id": "B6dAO1t",
+  "name": "Rosca de punho sentado no Smith",
+  "originalName": "smith seated wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/B6dAO1t.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "BRAQUIAL"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Sente-se em um banco na frente de uma máquina Smith com os pés apoiados no chão.",
+    "Segure a barra com as palmas viradas para cima, mãos afastadas na largura dos ombros.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

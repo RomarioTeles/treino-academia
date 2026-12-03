@@ -1,0 +1,37 @@
+{
+  "id": "hvHhCv8",
+  "name": "Elevação frontal na polia",
+  "originalName": "cable forward raise",
+  "gifUrl": "https://static.exercisedb.dev/media/hvHhCv8.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Segure o puxador com as palmas viradas para baixo, e os braços bem à sua frente.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços à frente até aproximadamente a altura dos ombros, mantendo as costelas baixas e o tronco imóvel.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

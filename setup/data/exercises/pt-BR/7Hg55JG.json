@@ -1,0 +1,38 @@
+{
+  "id": "7Hg55JG",
+  "name": "Levantamento olímpico com halteres",
+  "originalName": "dumbbell clean",
+  "gifUrl": "https://static.exercisedb.dev/media/7Hg55JG.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas voltadas para baixo.",
+    "Flexione os joelhos e abaixe os quadris para uma posição de agachamento, com a coluna firme e peito para cima.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "kont8Ut",
+  "name": "Extensão de tríceps sentado com halteres",
+  "originalName": "dumbbell seated triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/kont8Ut.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue um halter com as duas mãos e estenda os braços para cima.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "G7PXMlT",
+  "name": "Pressão pallof vertical com elástico",
+  "originalName": "band vertical pallof press",
+  "gifUrl": "https://static.exercisedb.dev/media/G7PXMlT.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e enrole a faixa elástica em torno de um objeto robusto na altura do peito.",
+    "Segure a faixa elástica com as duas mãos e afaste-se do ponto de ancoragem, criando tensão na faixa elástica.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

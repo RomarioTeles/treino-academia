@@ -1,0 +1,36 @@
+{
+  "id": "wyaqzOS",
+  "name": "Extensão de tríceps unilateral deitado com halter e pegada pronada",
+  "originalName": "Dumbbell Lying Single-Arm Pronated Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/wyaqzOS.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se em um banco com as costas e cabeça apoiada, e os pés apoiados no chão.",
+    "Pegue um halter em uma mão com a palma da mão virada para baixo, e estenda o braço para cima acima do ombro.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

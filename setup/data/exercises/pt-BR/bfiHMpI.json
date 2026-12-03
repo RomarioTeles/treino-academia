@@ -1,0 +1,38 @@
+{
+  "id": "bfiHMpI",
+  "name": "Supino inclinado com halteres na bola suíça",
+  "originalName": "dumbbell incline press on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/bfiHMpI.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com um halter em cada mão, palmas voltadas para frente.",
+    "Com controle, caminhe os pés para frente, rolando o corpo pela bola até que a cabeça, pescoço e parte superior das costas sejam apoiados na bola.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

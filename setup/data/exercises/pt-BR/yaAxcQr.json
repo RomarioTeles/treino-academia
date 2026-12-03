@@ -1,0 +1,40 @@
+{
+  "id": "yaAxcQr",
+  "name": "rope climb",
+  "originalName": "rope climb",
+  "gifUrl": "https://static.exercisedb.dev/media/yaAxcQr.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "CORDA"
+  ],
+  "instructions": [
+    "Fique de frente para a corda de uma posição estável com os pés afastados na largura dos ombros.",
+    "Segure a corda com as duas mãos, palmas voltadas para você.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "qU8bYp7",
+  "name": "Extensão de tríceps unilateral em pé na polia",
+  "originalName": "Cable Standing Single-Arm Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/qU8bYp7.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, de frente para a polia.",
+    "Segure o puxador com a mão direita, palma virada para baixo, e posicione o braço para que seja reto e paralelo ao chão.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

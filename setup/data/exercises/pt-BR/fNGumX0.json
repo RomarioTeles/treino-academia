@@ -1,0 +1,39 @@
+{
+  "id": "fNGumX0",
+  "name": "Vai e volta",
+  "originalName": "back and forth step",
+  "gifUrl": "https://static.exercisedb.dev/media/fNGumX0.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros.",
+    "Siga em frente com o pé direito, flexionando o joelho e baixando o corpo em uma posição de afundo.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Mova-se em um ritmo constante, mantendo o movimento suave e a respiração estável.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "NZ5Qqkz",
+  "name": "Mergulho com pegada invertida",
+  "originalName": "reverse dip",
+  "gifUrl": "https://static.exercisedb.dev/media/NZ5Qqkz.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione-se entre duas barras paralelas com os braços retos e o corpo reto.",
+    "Antes de se mover, abaixe o corpo flexionando os cotovelos até os braços ficarem paralelos ao chão.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

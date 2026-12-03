@@ -1,0 +1,38 @@
+{
+  "id": "P5p0j8B",
+  "name": "Crucifixo inverso alto na polia em pé",
+  "originalName": "Cable Standing Crossover High Reverse Fly",
+  "gifUrl": "https://static.exercisedb.dev/media/P5p0j8B.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um D-puxador a cada lado de uma polia na altura dos ombros.",
+    "Posicione-se no meio da polia com os pés afastados na largura dos ombros.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Leve os puxadores à frente do peito em um arco amplo, mantendo os cotovelos levemente flexionados.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

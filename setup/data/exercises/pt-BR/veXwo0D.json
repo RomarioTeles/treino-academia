@@ -1,0 +1,37 @@
+{
+  "id": "veXwo0D",
+  "name": "Remada sentada na polia no chão com pegada aberta",
+  "originalName": "cable floor seated wide-grip row",
+  "gifUrl": "https://static.exercisedb.dev/media/veXwo0D.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se no chão com as pernas estendidas e as costas retas.",
+    "Ligue um puxador a uma polia baixa e posicione a polia atrás de você.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

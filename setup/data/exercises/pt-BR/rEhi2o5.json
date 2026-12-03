@@ -1,0 +1,39 @@
+{
+  "id": "rEhi2o5",
+  "name": "dumbbell lying supination on floor",
+  "originalName": "dumbbell lying supination on floor",
+  "gifUrl": "https://static.exercisedb.dev/media/rEhi2o5.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se de costas no chão com as pernas estendidas e os braços ao lado, segurando um halter em cada mão.",
+    "Antes de se mover, gire as palmas para cima, mantendo os cotovelos junto ao corpo.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

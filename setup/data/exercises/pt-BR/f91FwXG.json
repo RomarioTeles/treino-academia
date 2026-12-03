@@ -1,0 +1,37 @@
+{
+  "id": "f91FwXG",
+  "name": "Blusa sem mangas com acabamento na máquina",
+  "originalName": "Machine Gripless Shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/f91FwXG.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Segure os puxadores com as palmas voltadas para dentro e os braços retos.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Suba e desça na vertical, sem girar os ombros.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

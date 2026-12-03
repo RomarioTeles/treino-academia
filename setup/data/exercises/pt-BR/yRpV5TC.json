@@ -1,0 +1,39 @@
+{
+  "id": "yRpV5TC",
+  "name": "shoulder tap",
+  "originalName": "shoulder tap",
+  "gifUrl": "https://static.exercisedb.dev/media/yRpV5TC.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em posição de prancha alta, com as mãos logo abaixo dos ombros e o corpo em linha reta.",
+    "Contraia o tronco e levante a mão direita do chão, alcançando o ombro esquerdo.",
+    "Contraia levemente o tronco antes de mover um braço ou uma perna.",
+    "Mexa o braço ou a perna enquanto mantém o tronco estável e a respiração uniforme.",
+    "Não deixe a pelve balançar enquanto o braço ou a perna se move.",
+    "Reajuste a postura antes de trocar de lado ou iniciar a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "rZ80Gbp",
+  "name": "Rosca concentrada unilateral sentado na polia",
+  "originalName": "Cable Seated Single-Arm Concentration Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/rZ80Gbp.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, as costas retas.",
+    "Pegue um puxador com uma mão e coloque o cotovelo no interior da coxa, logo acima do joelho.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

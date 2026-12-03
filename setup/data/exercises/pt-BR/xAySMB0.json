@@ -1,0 +1,40 @@
+{
+  "id": "xAySMB0",
+  "name": "balance board",
+  "originalName": "balance board",
+  "gifUrl": "https://static.exercisedb.dev/media/xAySMB0.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "PANTURRILHAS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione o balanço em uma superfície plana.",
+    "Vá para o balanço com um pé, garantindo que esteja centrado.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

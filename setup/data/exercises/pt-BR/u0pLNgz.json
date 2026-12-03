@@ -1,0 +1,37 @@
+{
+  "id": "u0pLNgz",
+  "name": "Desenvolvimento de panturrilha unilateral no leg press",
+  "originalName": "Sled Single-Leg Calf Press On Leg Press",
+  "gifUrl": "https://static.exercisedb.dev/media/u0pLNgz.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_TRENO"
+  ],
+  "instructions": [
+    "Posicione o assento da máquina de pressão para que os joelhos fiquem levemente flexionados quando os pés estiverem no trenó.",
+    "Sente-se na máquina com as costas contra o encosto e os pés no trenó, largura dos ombros.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

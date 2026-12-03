@@ -1,0 +1,36 @@
+{
+  "id": "BIb1tGo",
+  "name": "Rosca com halter em pé unilateral (sobre banco inclinado)",
+  "originalName": "Dumbbell Standing Single-Arm Curl (Over Incline Bench)",
+  "gifUrl": "https://static.exercisedb.dev/media/BIb1tGo.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em uma mão com a palma da mão virada para frente.",
+    "Coloque a outra mão em um banco inclinado para apoio.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

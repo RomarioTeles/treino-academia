@@ -1,0 +1,36 @@
+{
+  "id": "7B4F5nZ",
+  "name": "Extensão de panturrilha na máquina",
+  "originalName": "Machine Calf Press",
+  "gifUrl": "https://static.exercisedb.dev/media/7B4F5nZ.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione o assento da máquina de alavanca para que os ombros estejam alinhados com a alavanca apoio.",
+    "Coloque os dedos na alavanca apoio, com os calcanhares pendurados na borda.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

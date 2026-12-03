@@ -1,0 +1,39 @@
+{
+  "id": "vrhHa6D",
+  "name": "Assisted Parallel Close-Grip Pull-Up",
+  "originalName": "Assisted Parallel Close-Grip Pull-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/vrhHa6D.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina ao seu peso e altura desejados.",
+    "Coloque as mãos nas barras paralelas com uma pegada fechada, palmas voltadas uma para a outra.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

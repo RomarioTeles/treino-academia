@@ -1,0 +1,36 @@
+{
+  "id": "5uFK1xr",
+  "name": "Tríceps francês sentado com barra",
+  "originalName": "barbell seated overhead triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/5uFK1xr.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue uma barra com palmas viradas para baixo, mãos com largura de ombro, e levante-o acima.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços apontados para cima e estenda os cotovelos sem abrir as costelas.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

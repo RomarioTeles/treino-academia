@@ -1,0 +1,39 @@
+{
+  "id": "vM5YS2g",
+  "name": "reverse hyper extension (on stability ball)",
+  "originalName": "reverse hyper extension (on stability ball)",
+  "gifUrl": "https://static.exercisedb.dev/media/vM5YS2g.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Posicione-se de bruços em uma bola suíça com os quadris descansando na bola e as pernas estendidas para trás.",
+    "Coloque as mãos no chão à sua frente para a estabilidade.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

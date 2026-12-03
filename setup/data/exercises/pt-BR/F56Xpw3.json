@@ -1,0 +1,37 @@
+{
+  "id": "F56Xpw3",
+  "name": "Flexão na barra reta com peso",
+  "originalName": "weighted straight bar dip",
+  "gifUrl": "https://static.exercisedb.dev/media/F56Xpw3.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Posicione-se entre barras paralelas com os braços retos e o corpo reto.",
+    "Antes de se mover, abaixe o corpo flexionando os cotovelos até os braços ficarem paralelos ao chão.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

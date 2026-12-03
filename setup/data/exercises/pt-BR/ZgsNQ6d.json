@@ -1,0 +1,37 @@
+{
+  "id": "ZgsNQ6d",
+  "name": "Geometridae",
+  "originalName": "inchworm",
+  "gifUrl": "https://static.exercisedb.dev/media/ZgsNQ6d.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em pé com os pés afastados na largura do quadril.",
+    "Antes de se mover, incline o tronco à frente a partir do quadril e coloque as mãos no chão à sua frente.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

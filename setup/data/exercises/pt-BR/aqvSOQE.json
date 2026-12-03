@@ -1,0 +1,37 @@
+{
+  "id": "aqvSOQE",
+  "name": "Crucifixo inverso na polia cruzado",
+  "originalName": "Cable Crossover Reverse Fly",
+  "gifUrl": "https://static.exercisedb.dev/media/aqvSOQE.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "ROMBOIDES",
+      "TRAPEZIO"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um D-puxador a cada polia de polia baixa e fique no meio da máquina crossover de polia.",
+    "Segure os puxadores com uma pegada pronada (palmas viradas para baixo) e dê um passo à frente, posicionando os pés afastados na largura dos ombros.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Leve os puxadores à frente do peito em um arco amplo, mantendo os cotovelos levemente flexionados.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

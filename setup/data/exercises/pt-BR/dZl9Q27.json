@@ -1,0 +1,36 @@
+{
+  "id": "dZl9Q27",
+  "name": "Tríceps francês em pé com barra",
+  "originalName": "barbell standing overhead triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/dZl9Q27.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma barra com as palmas viradas para baixo.",
+    "Levante a barra acima, endireite os braços.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços apontados para cima e estenda os cotovelos sem abrir as costelas.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

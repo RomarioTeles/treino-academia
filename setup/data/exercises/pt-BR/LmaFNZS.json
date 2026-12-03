@@ -1,0 +1,37 @@
+{
+  "id": "LmaFNZS",
+  "name": "Elevação de panturrilha com peso no lombo",
+  "originalName": "weighted donkey calf raise",
+  "gifUrl": "https://static.exercisedb.dev/media/LmaFNZS.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Pise em uma plataforma levantada com os dedos na borda e os calcanhares pendurados.",
+    "Use um objeto estável para apoio.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "hwygydB",
+  "name": "Rosca scott com halteres sobre bola suíça",
+  "originalName": "dumbbell preacher curl over exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/hwygydB.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter de uma mão com as palmas viradas para cima, descansando o cotovelo na bola suíça.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

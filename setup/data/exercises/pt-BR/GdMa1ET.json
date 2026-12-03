@@ -1,0 +1,37 @@
+{
+  "id": "GdMa1ET",
+  "name": "Flexão de braço inclinada com movimento da escápula",
+  "originalName": "incline scapula push up",
+  "gifUrl": "https://static.exercisedb.dev/media/GdMa1ET.gif",
+  "muscles": {
+    "primary": [
+      "SERRATIL_ANTERIOR"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Coloque as mãos no banco para além da largura dos ombros.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "gSw59a4",
+  "name": "Elevação lateral de deltóide posterior unilateral deitado com halter",
+  "originalName": "Dumbbell Lying Single-Arm Deltoid Rear",
+  "gifUrl": "https://static.exercisedb.dev/media/gSw59a4.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um banco reto com um halter em uma mão, com a palma da mão virada para dentro.",
+    "Estenda o braço direto para o chão, mantendo-o perto do corpo.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Afaste os pesos do tronco elevando-os até aproximadamente a altura dos ombros, com os cotovelos levemente flexionados.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

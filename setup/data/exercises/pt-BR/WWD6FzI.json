@@ -1,0 +1,38 @@
+{
+  "id": "WWD6FzI",
+  "name": "Leg press 45 graus em trenó unilateral",
+  "originalName": "Sled 45 Degrees Single-Leg Press",
+  "gifUrl": "https://static.exercisedb.dev/media/WWD6FzI.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_TRENO"
+  ],
+  "instructions": [
+    "Posicione a máquina de trenó para um ângulo de 45 graus.",
+    "Sente-se na máquina de trenó com as costas contra o apoio e os pés na placa.",
+    "Apoie bem os pés na plataforma e mantenha o quadril encostado no assento.",
+    "Flexione os joelhos para trazer a plataforma em sua direção e depois empurre-a com os pés.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Retorne devagar à posição inicial antes de repetir; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

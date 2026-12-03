@@ -1,0 +1,37 @@
+{
+  "id": "DptumMx",
+  "name": "Puxada alta com elástico e pegada fechada",
+  "originalName": "band close-grip pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/DptumMx.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte a faixa elástica a um ponto de ancoragem alto, como uma barra fixa ou viga resistente.",
+    "Fique de frente para o ponto de ancoragem e agarre a faixa elástica com palmas viradas para cima, mãos com largura de ombro.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

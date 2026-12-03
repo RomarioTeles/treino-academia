@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ASSISTIDO",
+    "name": "Assistido",
+    "active": true
+  },
+  {
+    "id": "BARRA",
+    "name": "Barra",
+    "active": true
+  },
+  {
+    "id": "BARRA_EZ",
+    "name": "Barra EZ",
+    "active": true
+  },
+  {
+    "id": "BARRA_HEXAGONAL",
+    "name": "Barra hexagonal",
+    "active": true
+  },
+  {
+    "id": "BARRA_OLIMPICA",
+    "name": "Barra olímpica",
+    "active": true
+  },
+  {
+    "id": "BICICLETA_ERGOMETRICA",
+    "name": "Bicicleta ergométrica",
+    "active": true
+  },
+  {
+    "id": "BOLA_DE_TENIS",
+    "name": "Bola de tênis",
+    "active": true
+  },
+  {
+    "id": "BOLA_SUICA",
+    "name": "Bola suíça",
+    "active": true
+  },
+  {
+    "id": "BOSU",
+    "name": "Bosu",
+    "active": true
+  },
+  {
+    "id": "COM_CARGA",
+    "name": "Com carga",
+    "active": true
+  },
+  {
+    "id": "CORDA",
+    "name": "Corda",
+    "active": true
+  },
+  {
+    "id": "ELIPTICO",
+    "name": "Elíptico",
+    "active": true
+  },
+  {
+    "id": "ERGOMETRO_DE_ESQUI",
+    "name": "Ergômetro de esqui",
+    "active": true
+  },
+  {
+    "id": "ERGOMETRO_DE_MEMBROS_SUPERIORES",
+    "name": "Ergômetro de membros superiores",
+    "active": true
+  },
+  {
+    "id": "FAIXA_ELASTICA",
+    "name": "Faixa elástica",
+    "active": true
+  },
+  {
+    "id": "FITAS_DE_SUSPENSAO",
+    "name": "Fitas de suspensão",
+    "active": true
+  },
+  {
+    "id": "HALTER",
+    "name": "Halter",
+    "active": true
+  },
+  {
+    "id": "KETTLEBELL",
+    "name": "Kettlebell",
+    "active": true
+  },
+  {
+    "id": "MAQUINA_DE_ALAVANCA",
+    "name": "Máquina de alavanca",
+    "active": true
+  },
+  {
+    "id": "MAQUINA_DE_TRENO",
+    "name": "Máquina de trenó",
+    "active": true
+  },
+  {
+    "id": "MAQUINA_HAMMER",
+    "name": "Máquina Hammer",
+    "active": true
+  },
+  {
+    "id": "MAQUINA_SMITH",
+    "name": "Máquina Smith",
+    "active": true
+  },
+  {
+    "id": "MAQUINA_STEPMILL",
+    "name": "Máquina stepmill",
+    "active": true
+  },
+  {
+    "id": "MEDICINE_BALL",
+    "name": "Medicine ball",
+    "active": true
+  },
+  {
+    "id": "PESO_CORPORAL",
+    "name": "Peso corporal",
+    "active": true
+  },
+  {
+    "id": "PNEU",
+    "name": "Pneu",
+    "active": true
+  },
+  {
+    "id": "POLIA",
+    "name": "Polia",
+    "active": true
+  },
+  {
+    "id": "RODA_ABDOMINAL",
+    "name": "Roda abdominal",
+    "active": true
+  },
+  {
+    "id": "ROLO",
+    "name": "Rolo",
+    "active": true
+  },
+  {
+    "id": "TOALHA",
+    "name": "Toalha",
+    "active": true
+  }
+]

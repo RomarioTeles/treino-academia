@@ -1,0 +1,38 @@
+{
+  "id": "s34Y4LR",
+  "name": "Rotação de tronco sentado com carga na bola suíça",
+  "originalName": "weighted seated twist (on stability ball)",
+  "gifUrl": "https://static.exercisedb.dev/media/s34Y4LR.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "COM_CARGA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Pegue um peso ou halter com as duas mãos perto do peito.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

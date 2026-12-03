@@ -1,0 +1,37 @@
+{
+  "id": "EcaV7aL",
+  "name": "Supino reto com barra com pegada fechada",
+  "originalName": "barbell lying close-grip press",
+  "gifUrl": "https://static.exercisedb.dev/media/EcaV7aL.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Posicione-se no banco com os pés apoiados no chão e as costas encostadas no banco.",
+    "Segure a barra com uma pegada fechada, mãos afastadas na largura dos ombros, palmas voltadas para os pés.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

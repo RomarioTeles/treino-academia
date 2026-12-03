@@ -1,0 +1,36 @@
+{
+  "id": "225x2Vd",
+  "name": "Abdominal ajoelhado com rotação com elástico",
+  "originalName": "band kneeling twisting crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/225x2Vd.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte a faixa elástica a um ponto de âncora na altura da cintura.",
+    "Ajoelhe-se e afaste-se do ponto de ancoragem e segure a faixa elástica com as duas mãos, mantendo os cotovelos flexionados e junto ao corpo.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "zhF9lW4",
+  "name": "Band Assisted Wheel Rollout",
+  "originalName": "Band Assisted Wheel Rollout",
+  "gifUrl": "https://static.exercisedb.dev/media/zhF9lW4.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Deite-se no chão e segure os puxadores da faixa elástica com as duas mãos, palmas viradas para baixo.",
+    "Coloque a faixa elástica no chão à sua frente e posicione a largura dos ombros das mãos.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

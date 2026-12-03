@@ -1,0 +1,37 @@
+{
+  "id": "hBGWILP",
+  "name": "Adução de quadril na polia",
+  "originalName": "cable hip adduction",
+  "gifUrl": "https://static.exercisedb.dev/media/hBGWILP.gif",
+  "muscles": {
+    "primary": [
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue o punho do tornozelo ao tornozelo e fique de frente para a polia.",
+    "Posicione-se longe o suficiente da máquina para que haja tensão na polia.",
+    "Alinhe a pelve de frente antes de mover a perna que trabalha.",
+    "Atraia a perna para dentro contra a resistência sem se inclinar de lado.",
+    "Mova-se apenas até que a pelve possa permanecer estável.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

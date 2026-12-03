@@ -1,0 +1,40 @@
+{
+  "id": "sVQCCeG",
+  "name": "march sit (wall)",
+  "originalName": "march sit (wall)",
+  "gifUrl": "https://static.exercisedb.dev/media/sVQCCeG.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione as costas contra uma parede e os pés.",
+    "Com controle deslize as costas para baixo da parede até que os joelhos estejam dobrados em um ângulo de 90 graus.",
+    "Contraia levemente o tronco antes de mover um braço ou uma perna.",
+    "Levante um joelho de cada vez enquanto segura a parede e mantém as costas contra a parede.",
+    "Não deixe a pelve balançar enquanto o braço ou a perna se move.",
+    "Reajuste a postura antes de trocar de lado ou iniciar a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

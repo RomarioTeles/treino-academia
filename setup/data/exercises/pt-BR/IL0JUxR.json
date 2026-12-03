@@ -1,0 +1,38 @@
+{
+  "id": "IL0JUxR",
+  "name": "Barra fixa Gironda no esterno",
+  "originalName": "Gironda Sternum Chin-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/IL0JUxR.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique de frente para a barra alta de uma posição estável com os pés afastados na largura dos ombros.",
+    "Alcance-se para segurar a barra com as palmas viradas para baixo, logo além da largura dos ombros.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Incline-se para trás enquanto puxa, apontando o esterno para a barra e desenhando os cotovelos atrás de você.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

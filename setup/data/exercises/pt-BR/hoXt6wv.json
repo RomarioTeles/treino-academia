@@ -1,0 +1,38 @@
+{
+  "id": "hoXt6wv",
+  "name": "Gancho de esquerda (boxe)",
+  "originalName": "left hook (boxing)",
+  "gifUrl": "https://static.exercisedb.dev/media/hoXt6wv.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Mantenha a mão esquerda levantada para proteger seu rosto e a mão direita pelo queixo.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Pivô através dos quadris e pés enquanto o braço esquerdo se move em altura do peito.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

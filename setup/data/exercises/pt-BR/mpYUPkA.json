@@ -1,0 +1,36 @@
+{
+  "id": "mpYUPkA",
+  "name": "Elevação de perna e quadril deitado",
+  "originalName": "lying leg-hip raise",
+  "gifUrl": "https://static.exercisedb.dev/media/mpYUPkA.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com as pernas estendidas e os braços ao lado do corpo.",
+    "Coloque as mãos sob os glúteos para apoio.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

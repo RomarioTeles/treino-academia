@@ -1,0 +1,37 @@
+{
+  "id": "UHJlbu3",
+  "name": "Swing com kettlebell",
+  "originalName": "kettlebell swing",
+  "gifUrl": "https://static.exercisedb.dev/media/UHJlbu3.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, dedos apontados ligeiramente para fora.",
+    "Segure o kettlebell com as duas mãos à frente do corpo, braços estendidos.",
+    "Posicione os ombros e deixe o peso se mover para trás entre as pernas enquanto os quadris se dobram para frente.",
+    "Dobre-se para trás e depois dirija os quadris para frente para enviar o peso para cima; deixe os braços guiá-lo.",
+    "Deixe os quadris, não os ombros, fornecer o poder.",
+    "Deixe o peso cair naturalmente e dobre para frente novamente para o próximo balanço."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

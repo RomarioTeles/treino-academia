@@ -1,0 +1,36 @@
+{
+  "id": "OPqShYN",
+  "name": "Extensão de quadril na máquina",
+  "originalName": "Machine Hip Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/OPqShYN.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para caber no corpo e sente nela com as costas contra o encosto.",
+    "Coloque os pés nos apoios dos pés e segure os puxadores para estabilidade.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

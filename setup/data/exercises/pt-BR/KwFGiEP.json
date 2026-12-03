@@ -1,0 +1,37 @@
+{
+  "id": "KwFGiEP",
+  "name": "Crucifixo inverso unilateral deitado com halter",
+  "originalName": "Dumbbell Lying Single-Arm Rear Lateral Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/KwFGiEP.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um banco reto com um halter na mão, pendurado no chão.",
+    "Mantenha o braço reto e levante o halter para o lado, longe do corpo.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

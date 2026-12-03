@@ -1,0 +1,38 @@
+{
+  "id": "kk39rUy",
+  "name": "Flexão com prancha lateral",
+  "originalName": "push-up to side plank",
+  "gifUrl": "https://static.exercisedb.dev/media/kk39rUy.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "PEITORAL",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em posição de flexão com as mãos afastadas na largura dos ombros e o corpo em linha reta.",
+    "Abaixe o corpo em direção ao chão flexionando os cotovelos, mantendo os músculos abdominais contraídos.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

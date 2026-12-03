@@ -1,0 +1,38 @@
+{
+  "id": "W9pFVv1",
+  "name": "Agachamento com barra no banco",
+  "originalName": "barbell bench squat",
+  "gifUrl": "https://static.exercisedb.dev/media/W9pFVv1.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Prepare uma barra em uma prateleira de agachamento na altura do peito.",
+    "De frente para longe da prateleira, de uma posição estável com os pés afastados na largura dos ombros.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

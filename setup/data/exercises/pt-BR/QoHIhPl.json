@@ -1,0 +1,37 @@
+{
+  "id": "QoHIhPl",
+  "name": "Alongamento de peito com as mãos atrás da cabeça",
+  "originalName": "behind head chest stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/QoHIhPl.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés.",
+    "Coloque os dedos atrás da cabeça com os cotovelos apontando para fora.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

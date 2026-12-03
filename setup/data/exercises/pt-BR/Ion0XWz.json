@@ -1,0 +1,37 @@
+{
+  "id": "Ion0XWz",
+  "name": "Crucifixo inverso deitado com halteres no chão",
+  "originalName": "dumbbell lying on floor rear delt raise",
+  "gifUrl": "https://static.exercisedb.dev/media/Ion0XWz.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se de cara no chão com um halter em cada mão, palmas viradas uma para a outra.",
+    "Estenda os braços bem à sua frente, mantendo uma leve flexão dos cotovelos.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Levante os braços e volte com cotovelos levemente flexionados, deixando os ombros traseiros fazerem o trabalho.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "MgKwAAo",
+  "name": "Remada no banco inclinado na polia e corda de extensão",
+  "originalName": "cable rope extension incline bench row",
+  "gifUrl": "https://static.exercisedb.dev/media/MgKwAAo.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Prepare um banco inclinado em um ângulo de 45 graus e coloque uma polia na polia baixa.",
+    "Conecte uma corda puxador à polia e sente-se no banco inclinado voltado para a máquina.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

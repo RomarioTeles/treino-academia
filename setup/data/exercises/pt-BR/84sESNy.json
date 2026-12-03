@@ -1,0 +1,38 @@
+{
+  "id": "84sESNy",
+  "name": "Rosca bíceps unilateral sentado com halter na bola suíça com perna levantada",
+  "originalName": "Dumbbell Seated Single-Arm Biceps Curl On Exercise Ball With Leg Raised",
+  "gifUrl": "https://static.exercisedb.dev/media/84sESNy.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter em uma mão com sua palma virada para cima e o braço reto.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

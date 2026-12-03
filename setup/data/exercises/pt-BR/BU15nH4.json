@@ -1,0 +1,36 @@
+{
+  "id": "BU15nH4",
+  "name": "Rosca bíceps alternada com halteres",
+  "originalName": "dumbbell alternate biceps curl",
+  "gifUrl": "https://static.exercisedb.dev/media/BU15nH4.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com um halter em cada mão, palmas voltadas para frente e braços retos.",
+    "Com os braços imóveis, expire e flexione os cotovelos para subir os pesos, contraindo os bíceps.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

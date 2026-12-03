@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ABDOMINAIS",
+    "name": "Abdominais",
+    "active": true
+  },
+  {
+    "id": "ABDUTORES",
+    "name": "Abdutores",
+    "active": true
+  },
+  {
+    "id": "ADUTORES",
+    "name": "Adutores",
+    "active": true
+  },
+  {
+    "id": "ANTEBRACOS",
+    "name": "Antebraços",
+    "active": true
+  },
+  {
+    "id": "BICEPS",
+    "name": "Bíceps",
+    "active": true
+  },
+  {
+    "id": "BRAQUIAL",
+    "name": "Braquial",
+    "active": true
+  },
+  {
+    "id": "CORE",
+    "name": "Core",
+    "active": true
+  },
+  {
+    "id": "COSTAS",
+    "name": "Costas",
+    "active": true
+  },
+  {
+    "id": "DELTOIDE",
+    "name": "Deltoide",
+    "active": true
+  },
+  {
+    "id": "DELTOIDE_POSTERIOR",
+    "name": "Deltoide posterior",
+    "active": true
+  },
+  {
+    "id": "ELEVADOR_DA_ESCAPULA",
+    "name": "Elevador da escápula",
+    "active": true
+  },
+  {
+    "id": "ERETORES_DA_ESPINHA",
+    "name": "Eretores da espinha",
+    "active": true
+  },
+  {
+    "id": "ESTABILIZADORES_DO_TORNOZELO",
+    "name": "Estabilizadores do tornozelo",
+    "active": true
+  },
+  {
+    "id": "ESTERNOCLEIDOMASTOIDEO",
+    "name": "Esternocleidomastóideo",
+    "active": true
+  },
+  {
+    "id": "EXTENSORES_DO_PUNHO",
+    "name": "Extensores do punho",
+    "active": true
+  },
+  {
+    "id": "FLEXORES_DO_PUNHO",
+    "name": "Flexores do punho",
+    "active": true
+  },
+  {
+    "id": "FLEXORES_DO_QUADRIL",
+    "name": "Flexores do quadril",
+    "active": true
+  },
+  {
+    "id": "GLUTEOS",
+    "name": "Glúteos",
+    "active": true
+  },
+  {
+    "id": "LATISSIMO_DO_DORSO",
+    "name": "Latíssimo do dorso",
+    "active": true
+  },
+  {
+    "id": "MANGUITO_ROTADOR",
+    "name": "Manguito rotador",
+    "active": true
+  },
+  {
+    "id": "MAOS",
+    "name": "Mãos",
+    "active": true
+  },
+  {
+    "id": "MUSCULOS_DA_PEGADA",
+    "name": "Músculos da pegada",
+    "active": true
+  },
+  {
+    "id": "OBLIQUOS",
+    "name": "Oblíquos",
+    "active": true
+  },
+  {
+    "id": "PANTURRILHAS",
+    "name": "Panturrilhas",
+    "active": true
+  },
+  {
+    "id": "PARTE_SUPERIOR_DAS_COSTAS",
+    "name": "Parte superior das costas",
+    "active": true
+  },
+  {
+    "id": "PEITORAL",
+    "name": "Peitoral",
+    "active": true
+  },
+  {
+    "id": "PES",
+    "name": "Pés",
+    "active": true
+  },
+  {
+    "id": "POSTERIOR_DE_COXA",
+    "name": "Posterior de coxa",
+    "active": true
+  },
+  {
+    "id": "PUNHOS",
+    "name": "Punhos",
+    "active": true
+  },
+  {
+    "id": "QUADRICEPS",
+    "name": "Quadríceps",
+    "active": true
+  },
+  {
+    "id": "ROMBOIDES",
+    "name": "Romboides",
+    "active": true
+  },
+  {
+    "id": "SERRATIL_ANTERIOR",
+    "name": "Serrátil anterior",
+    "active": true
+  },
+  {
+    "id": "SISTEMA_CARDIOVASCULAR",
+    "name": "Sistema cardiovascular",
+    "active": true
+  },
+  {
+    "id": "SOLEO",
+    "name": "Sóleo",
+    "active": true
+  },
+  {
+    "id": "TIBIAL_ANTERIOR",
+    "name": "Tibial anterior",
+    "active": true
+  },
+  {
+    "id": "TORNOZELOS",
+    "name": "Tornozelos",
+    "active": true
+  },
+  {
+    "id": "TRAPEZIO",
+    "name": "Trapézio",
+    "active": true
+  },
+  {
+    "id": "TRICEPS",
+    "name": "Tríceps",
+    "active": true
+  }
+]

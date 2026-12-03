@@ -1,0 +1,37 @@
+{
+  "id": "U6G2gk9",
+  "name": "Carcaça Levantada",
+  "originalName": "body-up",
+  "gifUrl": "https://static.exercisedb.dev/media/U6G2gk9.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece colocando as mãos em uma superfície elevada, como um banco ou barras paralelas, com as palmas viradas para baixo e dedos apontando para frente.",
+    "Estique as pernas à sua frente, mantendo os calcanhares no chão e o corpo reto.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "uTBt1HV",
+  "name": "scapular pull-up",
+  "originalName": "scapular pull-up",
+  "gifUrl": "https://static.exercisedb.dev/media/uTBt1HV.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece pendurado em uma barra fixa com as palmas viradas para longe de você e os braços retos.",
+    "Retirem as omoplatas puxando-as para baixo e para trás.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

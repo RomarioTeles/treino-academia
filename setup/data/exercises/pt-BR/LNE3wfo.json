@@ -1,0 +1,37 @@
+{
+  "id": "LNE3wfo",
+  "name": "Sandália de dedo com plataforma",
+  "originalName": "single leg platform slide",
+  "gifUrl": "https://static.exercisedb.dev/media/LNE3wfo.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece ficando com um pé em uma plataforma ou placa de deslizamento.",
+    "Antes de se mover, flexione o joelho e deslize o pé para trás, estendendo a perna.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Dê o passo e flexione os dois joelhos, mantendo o pé da frente apoiado no chão.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

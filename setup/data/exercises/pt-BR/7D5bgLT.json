@@ -1,0 +1,36 @@
+{
+  "id": "7D5bgLT",
+  "name": "Rosca Scott sentado com halteres",
+  "originalName": "dumbbell seated preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/7D5bgLT.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott com os pés apoiados no chão.",
+    "Pegue um halter de uma mão com as palmas viradas para cima, descansando o braço contra o apoio do banco Scott.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

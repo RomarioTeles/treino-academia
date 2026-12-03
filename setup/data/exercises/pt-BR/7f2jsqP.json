@@ -1,0 +1,37 @@
+{
+  "id": "7f2jsqP",
+  "name": "Rotação unilateral sentado com halter",
+  "originalName": "Dumbbell Seated Single-Arm Rotate",
+  "gifUrl": "https://static.exercisedb.dev/media/7f2jsqP.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e segure um halter em uma mão, colocando-o na coxa.",
+    "Antes de se mover, levante o halter até a altura dos ombros, mantendo o cotovelo perto do corpo.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

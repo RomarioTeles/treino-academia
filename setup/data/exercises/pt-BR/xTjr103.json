@@ -1,0 +1,38 @@
+{
+  "id": "xTjr103",
+  "name": "standing hamstring and calf stretch with strap",
+  "originalName": "standing hamstring and calf stretch with strap",
+  "gifUrl": "https://static.exercisedb.dev/media/xTjr103.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "CORDA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés de largura.",
+    "Segure a alça com as duas mãos e coloque em torno de ponta dos pés.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Aliviem o calcanhar e mudem até que a panturrilha se estenda; mantenham o pé apontado para frente.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

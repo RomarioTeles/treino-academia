@@ -1,0 +1,37 @@
+{
+  "id": "VLYXo8S",
+  "name": "Braço giratório com peso",
+  "originalName": "weighted round arm",
+  "gifUrl": "https://static.exercisedb.dev/media/VLYXo8S.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e segure um halter em cada mão.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Afaste os pesos do tronco elevando-os até aproximadamente a altura dos ombros, com os cotovelos levemente flexionados.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

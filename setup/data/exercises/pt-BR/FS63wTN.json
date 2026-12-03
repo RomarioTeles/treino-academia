@@ -1,0 +1,37 @@
+{
+  "id": "FS63wTN",
+  "name": "Push press com halteres",
+  "originalName": "dumbbell push press",
+  "gifUrl": "https://static.exercisedb.dev/media/FS63wTN.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão na altura dos ombros.",
+    "Antes de se mover, flexione os joelhos um pouco e mergulhe o corpo para baixo, então, explosivamente, estenda as pernas e pressione os halteres acima.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

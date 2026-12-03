@@ -1,0 +1,36 @@
+{
+  "id": "L68dTQj",
+  "name": "Rotação de tronco sentado com elástico",
+  "originalName": "band seated twist",
+  "gifUrl": "https://static.exercisedb.dev/media/L68dTQj.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se no chão com as pernas estendidas à sua frente e as costas retas.",
+    "Aperte a faixa elástica ao redor da cintura e segure as extremidades com as duas mãos.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

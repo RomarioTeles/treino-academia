@@ -1,0 +1,38 @@
+{
+  "id": "RoV1Rfa",
+  "name": "Alongamento do peitoral maior sentado com assistência e bola suíça",
+  "originalName": "assisted seated pectoralis major stretch with stability ball",
+  "gifUrl": "https://static.exercisedb.dev/media/RoV1Rfa.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "ASSISTIDO",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue uma bola suíça com as duas mãos e estenda os braços bem à sua frente.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

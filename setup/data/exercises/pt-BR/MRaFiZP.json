@@ -1,0 +1,37 @@
+{
+  "id": "MRaFiZP",
+  "name": "Desenvolvimento sentado no Smith",
+  "originalName": "smith seated shoulder press",
+  "gifUrl": "https://static.exercisedb.dev/media/MRaFiZP.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione a altura do assento para que os puxadores estejam na altura dos ombros.",
+    "Sente-se na máquina com as costas contra o apoio e os pés apoiados no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

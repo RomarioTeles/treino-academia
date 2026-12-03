@@ -1,0 +1,37 @@
+{
+  "id": "i4JkUaL",
+  "name": "Flexão lateral com barra",
+  "originalName": "barbell side bent",
+  "gifUrl": "https://static.exercisedb.dev/media/i4JkUaL.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma barra com as duas mãos, palmas viradas para baixo.",
+    "Mantenha a coluna em uma posição neutra confortável e os músculos abdominais contraídos durante todo o exercício.",
+    "Fique em pé ou sentado com a coluna ereta e a pelve voltada para a frente.",
+    "Incline o tronco lateralmente pela cintura sem girar nem deslocar o quadril.",
+    "Deixe o lado do tronco trabalhar, não torça ou mude os quadris.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

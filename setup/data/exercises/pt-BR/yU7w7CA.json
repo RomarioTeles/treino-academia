@@ -1,0 +1,39 @@
+{
+  "id": "yU7w7CA",
+  "name": "exercise ball lower back stretch (pyramid)",
+  "originalName": "exercise ball lower back stretch (pyramid)",
+  "gifUrl": "https://static.exercisedb.dev/media/yU7w7CA.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se na bola suíça com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Com controle, caminhe os pés para frente, rolando a bola pelas costas até as costas estarem descansando na bola.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

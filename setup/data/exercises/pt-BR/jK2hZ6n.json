@@ -1,0 +1,36 @@
+{
+  "id": "jK2hZ6n",
+  "name": "Rosca martelo unilateral sentado com halter",
+  "originalName": "Dumbbell Single-Arm Seated Hammer Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/jK2hZ6n.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue um halter em uma mão com uma pegada neutra (palmas viradas uma para a outra).",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

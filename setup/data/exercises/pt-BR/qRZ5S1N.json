@@ -1,0 +1,36 @@
+{
+  "id": "qRZ5S1N",
+  "name": "Tríceps pulley unilateral",
+  "originalName": "Cable Single-Arm Triceps Pushdown",
+  "gifUrl": "https://static.exercisedb.dev/media/qRZ5S1N.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique de frente para uma polia com uma barra reta na altura do peito.",
+    "Segure a barra com as palmas viradas para baixo e volte para criar tensão na polia.",
+    "Afaste-se o suficiente da pilha de pesos para manter o cabo tensionado.",
+    "Mantenha os cotovelos próximos às costelas e estenda os braços contra a resistência do cabo.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne pela mesma trajetória em ritmo controlado; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

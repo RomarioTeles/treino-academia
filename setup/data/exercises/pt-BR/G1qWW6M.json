@@ -1,0 +1,37 @@
+{
+  "id": "G1qWW6M",
+  "name": "Barra fixa com uma mão com peso",
+  "originalName": "Weighted One Hand Pull-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/G1qWW6M.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Segure a barra fixa com as palmas viradas para baixo, bem além da largura dos ombros.",
+    "Pendure-se em barra com o braço reto e o corpo reto.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

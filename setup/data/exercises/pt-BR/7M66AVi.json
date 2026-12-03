@@ -1,0 +1,36 @@
+{
+  "id": "7M66AVi",
+  "name": "Rollout com barra",
+  "originalName": "Barbell Rollout",
+  "gifUrl": "https://static.exercisedb.dev/media/7M66AVi.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Deite no chão e segure uma barra com as duas mãos afastadas na largura dos ombros.",
+    "Conduza a barra para frente, estenda os braços e mantenha os músculos abdominais contraídos.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

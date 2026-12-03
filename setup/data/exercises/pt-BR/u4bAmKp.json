@@ -1,0 +1,37 @@
+{
+  "id": "u4bAmKp",
+  "name": "Desenvolvimento com rotação com elástico",
+  "originalName": "band twisting overhead press",
+  "gifUrl": "https://static.exercisedb.dev/media/u4bAmKp.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e posicione o elástico sob os pés.",
+    "Segure a faixa elástica puxadores na altura dos ombros com as palmas voltadas para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Pressione os pesos enquanto gira as palmas para dentro, inverta a curva enquanto você baixa.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

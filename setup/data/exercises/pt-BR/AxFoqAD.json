@@ -1,0 +1,37 @@
+{
+  "id": "AxFoqAD",
+  "name": "Single leg calf raise",
+  "originalName": "Hack Single-Leg Calf Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/AxFoqAD.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_TRENO"
+  ],
+  "instructions": [
+    "Posicione a máquina de trenó para um peso apropriado.",
+    "Entre na máquina de trenó com um pé, mantendo o outro pé fora do chão.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

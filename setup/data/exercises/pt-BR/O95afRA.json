@@ -1,0 +1,38 @@
+{
+  "id": "O95afRA",
+  "name": "Caminhada de monstro",
+  "originalName": "monster walk",
+  "gifUrl": "https://static.exercisedb.dev/media/O95afRA.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL",
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Coloque uma faixa elástica ao redor dos tornozelos.",
+    "Fique em pé com os pés afastados na largura dos ombros e flexione levemente os joelhos.",
+    "Fique em pé com o corpo ereto, a carga bem segura e os ombros nivelados.",
+    "Caminhe em ritmo controlado, mantendo os ombros nivelados e os passos regulares.",
+    "Mantenha os passos regulares e evite inclinar o corpo para o lado oposto à carga.",
+    "Pare antes que a postura se perca, apoie a carga no chão com segurança e prepare-se para a próxima caminhada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

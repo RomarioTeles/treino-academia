@@ -1,0 +1,37 @@
+{
+  "id": "rUXfn3R",
+  "name": "Extensão lombar na máquina",
+  "originalName": "Machine Back Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/rUXfn3R.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para caber no corpo e amplitude de movimento.",
+    "Sente-se na máquina com as costas contra o apoio e os pés seguros.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Termine em linha reta, antes que a lombar overarches.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

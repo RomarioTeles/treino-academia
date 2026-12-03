@@ -1,0 +1,37 @@
+{
+  "id": "vYk8lqw",
+  "name": "Crucifixo inverso inclinado com halteres",
+  "originalName": "dumbbell incline rear lateral raise",
+  "gifUrl": "https://static.exercisedb.dev/media/vYk8lqw.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Sente-se no banco com o peito contra o encosto e segure um halter em cada mão.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

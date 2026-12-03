@@ -1,0 +1,37 @@
+{
+  "id": "9gbyYKk",
+  "name": "Rotação interna do quadril sentado com faixa elástica",
+  "originalName": "band seated hip internal rotation",
+  "gifUrl": "https://static.exercisedb.dev/media/9gbyYKk.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em uma cadeira ou banco com as costas retas e os pés apoiados no chão.",
+    "Coloque uma faixa elástica em volta das coxas, logo acima dos joelhos.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

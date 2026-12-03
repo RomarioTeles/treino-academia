@@ -1,0 +1,39 @@
+{
+  "id": "pFuK3by",
+  "name": "Elíptico cross trainer",
+  "originalName": "walk elliptical cross trainer",
+  "gifUrl": "https://static.exercisedb.dev/media/pFuK3by.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "ELIPTICO"
+  ],
+  "instructions": [
+    "Posicione o nível de resistência e incline a máquina elíptica para suas configurações desejadas.",
+    "Suba nos pedais da máquina e segure levemente os puxadores.",
+    "Fique em pé com o corpo ereto, a carga bem segura e os ombros nivelados.",
+    "Caminhe em ritmo controlado, mantendo os ombros nivelados e os passos regulares.",
+    "Mantenha os passos regulares e evite inclinar o corpo para o lado oposto à carga.",
+    "Pare antes que a postura se perca, apoie a carga no chão com segurança e prepare-se para a próxima caminhada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

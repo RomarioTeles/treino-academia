@@ -1,0 +1,41 @@
+{
+  "id": "zfNHMN9",
+  "name": "skater hops",
+  "originalName": "skater hops",
+  "gifUrl": "https://static.exercisedb.dev/media/zfNHMN9.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros.",
+    "Antes de se mover, flexione os joelhos ligeiramente e pule para a direita, pousando no pé direito.",
+    "Flexione levemente os quadris e os joelhos para preparar o salto.",
+    "Prepare as pernas com uma leve flexão, impulsione o corpo contra o chão e aterrisse suavemente.",
+    "Aterrisse com os quadris e os joelhos flexionados e deixe os pés absorverem o impacto.",
+    "Amorteça a aterrissagem com os quadris e os joelhos antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

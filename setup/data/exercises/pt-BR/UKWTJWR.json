@@ -1,0 +1,37 @@
+{
+  "id": "UKWTJWR",
+  "name": "Crossover em pé na polia",
+  "originalName": "cable standing up straight crossovers",
+  "gifUrl": "https://static.exercisedb.dev/media/UKWTJWR.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione-se no meio de uma polia com os pés afastados na largura dos ombros.",
+    "Segure os puxadores das polias com as palmas viradas para baixo e os braços estendidos para os lados.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Leve os puxadores à frente do peito em um arco amplo, mantendo os cotovelos levemente flexionados.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

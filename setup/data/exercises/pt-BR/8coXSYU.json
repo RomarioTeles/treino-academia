@@ -1,0 +1,37 @@
+{
+  "id": "8coXSYU",
+  "name": "Flexão e retração de ombros sentado com rolo",
+  "originalName": "Seated Roller Shoulder Flexion And Retraction",
+  "gifUrl": "https://static.exercisedb.dev/media/8coXSYU.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "ROLO"
+  ],
+  "instructions": [
+    "Sente-se em uma superfície plana com as pernas estendidas à sua frente.",
+    "Segure o rolo com as duas mãos, palmas viradas para baixo, e coloque nas coxas.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Role o rolo para longe ao longo das pernas enquanto os braços se estendem para frente, em seguida, desenhe-o de volta para as coxas.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

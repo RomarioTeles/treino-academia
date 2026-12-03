@@ -1,0 +1,36 @@
+{
+  "id": "vvNjDJS",
+  "name": "Tríceps coice na polia",
+  "originalName": "Cable Two-Arm Triceps Kickback",
+  "gifUrl": "https://static.exercisedb.dev/media/vvNjDJS.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Segure o puxador em cada mão com as palmas voltadas para dentro e os braços dobrados em um ângulo de 90 graus.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha o braço junto ao tronco e estenda o cotovelo para trás.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

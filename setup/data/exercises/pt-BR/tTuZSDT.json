@@ -1,0 +1,40 @@
+{
+  "id": "tTuZSDT",
+  "name": "Machine Single-Arm Lateral Wide Pulldown",
+  "originalName": "Machine Single-Arm Lateral Wide Pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/tTuZSDT.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Segure o puxador com as palmas viradas para baixo e estenda completamente o braço, mantendo uma leve dobra no cotovelo.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

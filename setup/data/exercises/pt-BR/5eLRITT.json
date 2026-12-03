@@ -1,0 +1,37 @@
+{
+  "id": "5eLRITT",
+  "name": "Stiff com halteres",
+  "originalName": "dumbbell stiff leg deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/5eLRITT.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas voltadas para baixo.",
+    "Com as costas retas e os músculos abdominais contraídos, incline o tronco à frente a partir do quadril e abaixe os halteres em direção ao chão, deixando uma leve flexão dos joelhos.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás mantendo a carga próxima ao corpo e a coluna estável.",
+    "Mantenha o peso próximo às pernas e pare antes que as costas comecem a arredondar.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

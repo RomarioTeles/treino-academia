@@ -1,0 +1,38 @@
+{
+  "id": "QjE2DcA",
+  "name": "Agachamento dividido com subida no degrau com halteres",
+  "originalName": "dumbbell step-up split squat",
+  "gifUrl": "https://static.exercisedb.dev/media/QjE2DcA.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se na frente de um banco ou passo com um halter em cada mão, palmas voltadas para o corpo.",
+    "Coloque o pé direito no banco ou degrau, garantindo que todo o pé esteja em contato com a superfície.",
+    "Coloque o pé da frente totalmente na plataforma antes de colocar seu peso nela.",
+    "Entre na plataforma e dirija pelo pé da frente para ficar em pé nela.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

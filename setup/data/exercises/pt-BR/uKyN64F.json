@@ -1,0 +1,38 @@
+{
+  "id": "uKyN64F",
+  "name": "Agachamento unilateral com barra",
+  "originalName": "Barbell Single-Leg Squat",
+  "gifUrl": "https://static.exercisedb.dev/media/uKyN64F.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma barra nas costas.",
+    "Antes de se mover, levante um pé do chão e estenda-o para frente, mantendo-o paralelo ao chão.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

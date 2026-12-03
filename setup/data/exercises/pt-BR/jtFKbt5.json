@@ -1,0 +1,36 @@
+{
+  "id": "jtFKbt5",
+  "name": "Rosca sentado com barra EZ",
+  "originalName": "EZ-Bar Seated Curls",
+  "gifUrl": "https://static.exercisedb.dev/media/jtFKbt5.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_EZ"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, as costas retas.",
+    "Segure a barra EZ com as palmas viradas para cima, e as mãos afastadas na largura dos ombros.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

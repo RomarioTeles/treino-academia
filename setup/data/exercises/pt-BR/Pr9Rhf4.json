@@ -1,0 +1,37 @@
+{
+  "id": "Pr9Rhf4",
+  "name": "Crucifixo em pé na polia",
+  "originalName": "cable standing fly",
+  "gifUrl": "https://static.exercisedb.dev/media/Pr9Rhf4.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue os puxadores às polias na altura do peito.",
+    "Fique em pé e posicione os pés afastados na largura dos ombros, e se afastem da polia.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

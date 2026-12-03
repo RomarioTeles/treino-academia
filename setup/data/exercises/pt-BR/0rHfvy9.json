@@ -1,0 +1,38 @@
+{
+  "id": "0rHfvy9",
+  "name": "Flexão inversa de pernas (na máquina de puxada na polia)",
+  "originalName": "inverse leg curl (on pull-up cable machine)",
+  "gifUrl": "https://static.exercisedb.dev/media/0rHfvy9.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL",
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione a polia para que as alças do tornozelo estejam na posição mais baixa.",
+    "Posicione-se de bruços no banco com as pernas estendidas e os tornozelos presos aos pés.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

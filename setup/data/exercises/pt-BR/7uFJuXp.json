@@ -1,0 +1,37 @@
+{
+  "id": "7uFJuXp",
+  "name": "Passo ajoelhado com peso e balanço",
+  "originalName": "weighted kneeling step with swing",
+  "gifUrl": "https://static.exercisedb.dev/media/7uFJuXp.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Comece em uma posição de joelhos com os joelhos afastados na largura do quadril e as costas retas.",
+    "Pegue um peso em cada mão, com os braços estendidos à sua frente.",
+    "Posicione os ombros e deixe o peso se mover para trás entre as pernas enquanto os quadris se dobram para frente.",
+    "Dobre-se para trás e depois dirija os quadris para frente para enviar o peso para cima; deixe os braços guiá-lo.",
+    "Deixe os quadris, não os ombros, fornecer o poder.",
+    "Deixe o peso cair naturalmente e dobre para frente novamente para o próximo balanço."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

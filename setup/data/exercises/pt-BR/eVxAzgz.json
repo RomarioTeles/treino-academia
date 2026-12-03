@@ -1,0 +1,36 @@
+{
+  "id": "eVxAzgz",
+  "name": "Elevação de quadril com perna inclinada (perna estendida)",
+  "originalName": "incline leg hip raise (leg straight)",
+  "gifUrl": "https://static.exercisedb.dev/media/eVxAzgz.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione-se em um banco inclinado com as costas planas contra o banco e as pernas estendidas à sua frente.",
+    "Coloque as mãos nos lados do banco para apoio.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

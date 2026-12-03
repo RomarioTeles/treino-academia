@@ -1,0 +1,36 @@
+{
+  "id": "OVIKwsd",
+  "name": "Extensão de tríceps inclinada com halteres",
+  "originalName": "dumbbell incline triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/OVIKwsd.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com um halter em cada mão, palmas viradas para dentro.",
+    "Estenda os braços, mantendo os cotovelos perto da cabeça.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

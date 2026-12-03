@@ -1,0 +1,37 @@
+{
+  "id": "Qj0HRAZ",
+  "name": "Abdução de quadril sentado com elástico",
+  "originalName": "Band Seated Hip Abduction",
+  "gifUrl": "https://static.exercisedb.dev/media/Qj0HRAZ.gif",
+  "muscles": {
+    "primary": [
+      "ABDUTORES"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em uma cadeira ou banco com as costas retas e os pés apoiados no chão.",
+    "Coloque o elástico em volta das coxas, logo acima dos joelhos.",
+    "Alinhe a pelve de frente antes de mover a perna que trabalha.",
+    "Abra os joelhos ou pernas contra a resistência sem mexer o tronco.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

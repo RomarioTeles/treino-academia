@@ -1,0 +1,36 @@
+{
+  "id": "ZXnjcOQ",
+  "name": "Rosca Scott inversa unilateral na polia",
+  "originalName": "Cable Single-Arm Reverse Preacher Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/ZXnjcOQ.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Mova a polia para sua configuração mais baixa.",
+    "Fique de frente para a polia em uma base estável, com os pés afastados na largura dos ombros.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

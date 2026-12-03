@@ -1,0 +1,37 @@
+{
+  "id": "A2upspL",
+  "name": "Elevação de panturrilha de burrinho unilateral",
+  "originalName": "Single-Leg Donkey Calf Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/A2upspL.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e as pontas dos pés voltadas para a frente.",
+    "Coloque as mãos em uma superfície estável para suporte, como uma parede ou uma barra.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

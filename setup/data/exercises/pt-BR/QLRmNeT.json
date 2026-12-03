@@ -1,0 +1,37 @@
+{
+  "id": "QLRmNeT",
+  "name": "Rosca martelo alternada sentado com halteres na bola suíça",
+  "originalName": "dumbbell seated alternate hammer curl on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/QLRmNeT.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter em cada mão com as palmas voltadas para o corpo e os braços retos.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

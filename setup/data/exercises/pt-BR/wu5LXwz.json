@@ -1,0 +1,36 @@
+{
+  "id": "wu5LXwz",
+  "name": "Extensão de tríceps com barra olímpica",
+  "originalName": "olympic barbell triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/wu5LXwz.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_OLIMPICA"
+  ],
+  "instructions": [
+    "Comece por ficar de pé com os pés afastados na largura dos ombros e segurando a barra com as palmas viradas para baixo.",
+    "Levante a barra acima da cabeça, endireite os braços.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

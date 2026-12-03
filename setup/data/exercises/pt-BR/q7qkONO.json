@@ -1,0 +1,37 @@
+{
+  "id": "q7qkONO",
+  "name": "Desenvolvimento alternado sentado com halteres",
+  "originalName": "Alternating Seated Dumbbell Shoulder Press",
+  "gifUrl": "https://static.exercisedb.dev/media/q7qkONO.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue um halter em cada mão, palmas voltadas para dentro, e eleve-os à altura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

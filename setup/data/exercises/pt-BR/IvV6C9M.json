@@ -1,0 +1,36 @@
+{
+  "id": "IvV6C9M",
+  "name": "Rosca de punho neutra unilateral com halter sobre o banco",
+  "originalName": "Dumbbell Over Bench Single-Arm Neutral Wrist Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/IvV6C9M.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com um halter em uma mão e o braço estendido sobre o banco, palma virada para cima.",
+    "Mantenha o braço parado e levante o halter em direção ao ombro, mantendo o punho em posição neutra.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

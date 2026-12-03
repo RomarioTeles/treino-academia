@@ -1,0 +1,36 @@
+{
+  "id": "G7xoEzr",
+  "name": "Elevação de pernas alternada sentado com barra",
+  "originalName": "Barbell Seated Alternate Leg Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/G7xoEzr.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e segure uma barra nas coxas.",
+    "Com as pernas retas, levante uma perna o mais alto possível enquanto mantém a outra perna no chão.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

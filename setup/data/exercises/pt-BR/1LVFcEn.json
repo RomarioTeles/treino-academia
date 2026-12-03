@@ -1,0 +1,36 @@
+{
+  "id": "1LVFcEn",
+  "name": "Alongamento de panturrilha com corda",
+  "originalName": "calf stretch with rope",
+  "gifUrl": "https://static.exercisedb.dev/media/1LVFcEn.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "CORDA"
+  ],
+  "instructions": [
+    "Fique de frente para uma parede ou objeto robusto com os pés de largura.",
+    "Segure as extremidades da corda em cada mão e coloque o meio da corda ao redor da bola do pé direito.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Aliviem o calcanhar e mudem até que a panturrilha se estenda; mantenham o pé apontado para frente.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

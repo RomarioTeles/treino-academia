@@ -1,0 +1,37 @@
+{
+  "id": "N3EirIW",
+  "name": "Barra fixa assistida na máquina",
+  "originalName": "Machine Assisted Pull-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/N3EirIW.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina de alavanca ao nível de resistência desejado.",
+    "Entre na plataforma dos pés e segure os puxadores com as palmas voltadas para baixo, logo além da largura dos ombros.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

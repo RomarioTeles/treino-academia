@@ -1,0 +1,37 @@
+{
+  "id": "v1qBec9",
+  "name": "Crucifixo inverso com halteres",
+  "originalName": "dumbbell rear lateral raise",
+  "gifUrl": "https://static.exercisedb.dev/media/v1qBec9.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em cada mão, palmas voltadas para o corpo.",
+    "Flexione os joelhos um pouco e incline o tronco à frente a partir do quadril, com a coluna firme e os músculos abdominais contraídos.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "v7p5bYl",
+  "name": "kick out sit",
+  "originalName": "kick out sit",
+  "gifUrl": "https://static.exercisedb.dev/media/v7p5bYl.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se na borda de um banco ou cadeira com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Recline-se ligeiramente e coloque as mãos na borda do banco ou cadeira para apoio.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

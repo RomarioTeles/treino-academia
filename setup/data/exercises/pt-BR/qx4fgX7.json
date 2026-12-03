@@ -1,0 +1,38 @@
+{
+  "id": "qx4fgX7",
+  "name": "Afundo estático unilateral com halteres",
+  "originalName": "dumbbell single leg split squat",
+  "gifUrl": "https://static.exercisedb.dev/media/qx4fgX7.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros, segurando um halter em cada mão.",
+    "Dê um passo à frente com um pé e posicione os pés para que o pé da frente seja plano no chão e o pé traseiro seja elevado em um banco ou degrau.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

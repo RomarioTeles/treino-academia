@@ -1,0 +1,36 @@
+{
+  "id": "kmVVAfu",
+  "name": "Rosca concentrada com elástico",
+  "originalName": "band concentration curl",
+  "gifUrl": "https://static.exercisedb.dev/media/kmVVAfu.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em um banco ou cadeira com as pernas abertas e os pés apoiados no chão.",
+    "Mantenha uma ponta do elástico na mão e pise na outra ponta com o pé do mesmo lado.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

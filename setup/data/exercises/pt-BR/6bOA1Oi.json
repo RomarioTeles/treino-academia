@@ -1,0 +1,38 @@
+{
+  "id": "6bOA1Oi",
+  "name": "Flexão lateral de tronco com carga na bola suíça",
+  "originalName": "weighted side bend (on stability ball)",
+  "gifUrl": "https://static.exercisedb.dev/media/6bOA1Oi.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "COM_CARGA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés afastados na largura dos ombros e plano no chão.",
+    "Pegue um peso em uma mão e coloque a outra mão no quadril.",
+    "Fique em pé ou sentado com a coluna ereta e a pelve voltada para a frente.",
+    "Incline o tronco lateralmente pela cintura sem girar nem deslocar o quadril.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

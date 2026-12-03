@@ -1,0 +1,37 @@
+{
+  "id": "ZSJNetl",
+  "name": "Remada alta na polia (ajoelhado)",
+  "originalName": "cable high row (kneeling)",
+  "gifUrl": "https://static.exercisedb.dev/media/ZSJNetl.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Coloque uma barra reta na polia ao nível do peito.",
+    "Ajoelhe-se na frente da polia e agarre a barra com palmas viradas para baixo, mãos com largura de ombro.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

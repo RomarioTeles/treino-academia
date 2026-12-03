@@ -1,0 +1,37 @@
+{
+  "id": "sTfvVsG",
+  "name": "Crucifixo inverso com elástico",
+  "originalName": "band reverse fly",
+  "gifUrl": "https://static.exercisedb.dev/media/sTfvVsG.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "PARTE_SUPERIOR_DAS_COSTAS",
+      "TRAPEZIO"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte a faixa elástica a um objeto estacionário na altura do peito.",
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure a faixa elástica com as duas mãos à sua frente.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Abra os braços para fora e para trás com uma leve curva no cotovelo, desenhando as omoplatas juntas.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

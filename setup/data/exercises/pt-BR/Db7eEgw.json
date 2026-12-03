@@ -1,0 +1,36 @@
+{
+  "id": "Db7eEgw",
+  "name": "Extensão de concentração na polia (no joelho)",
+  "originalName": "cable concentration extension (on knee)",
+  "gifUrl": "https://static.exercisedb.dev/media/Db7eEgw.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em um banco ou cadeira com os joelhos flexionados e pés apoiados no chão.",
+    "Segure o puxador com a mão direita e coloque o cotovelo no joelho direito.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

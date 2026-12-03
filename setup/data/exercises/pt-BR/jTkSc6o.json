@@ -1,0 +1,37 @@
+{
+  "id": "jTkSc6o",
+  "name": "Giro lateral (nas barras paralelas)",
+  "originalName": "side hip (on parallel bars)",
+  "gifUrl": "https://static.exercisedb.dev/media/jTkSc6o.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique entre duas barras paralelas com os pés afastados na largura dos ombros.",
+    "Coloque as mãos nas barras e levante o corpo do chão, apoiando seu peso nos braços.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

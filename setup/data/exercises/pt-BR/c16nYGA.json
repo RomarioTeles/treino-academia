@@ -1,0 +1,37 @@
+{
+  "id": "c16nYGA",
+  "name": "Supino unilateral com rotação com elástico",
+  "originalName": "Band Single-Arm Twisting Chest Press",
+  "gifUrl": "https://static.exercisedb.dev/media/c16nYGA.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte a faixa elástica a um ponto de âncora resistente na altura do peito.",
+    "Fique em pé e posicione o lado voltado para o ponto de âncora e agarre a faixa elástica com uma mão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Pressione os pesos enquanto gira as palmas para dentro, inverta a curva enquanto você baixa.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

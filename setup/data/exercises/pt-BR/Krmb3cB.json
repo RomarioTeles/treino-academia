@@ -1,0 +1,37 @@
+{
+  "id": "Krmb3cB",
+  "name": "Hiperextensão reversa na máquina",
+  "originalName": "Machine Reverse Hyperextension",
+  "gifUrl": "https://static.exercisedb.dev/media/Krmb3cB.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina de alavanca para caber no corpo e coloque os pés no pé apoios.",
+    "Coloque-se de frente para baixo na máquina com sua parte superior do corpo pendurado na borda e os quadris descansando no apoio.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Termine em linha reta, antes que a lombar overarches.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

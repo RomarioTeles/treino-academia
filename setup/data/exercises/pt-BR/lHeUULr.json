@@ -1,0 +1,37 @@
+{
+  "id": "lHeUULr",
+  "name": "Levantamento terra com pernas rígidas e costas retas com elástico",
+  "originalName": "band straight back stiff leg deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/lHeUULr.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e coloque a faixa elástica ao redor das pernas superiores.",
+    "Segure o elástico com as duas mãos à frente das coxas, palmas voltadas para o corpo.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás mantendo a carga próxima ao corpo e a coluna estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

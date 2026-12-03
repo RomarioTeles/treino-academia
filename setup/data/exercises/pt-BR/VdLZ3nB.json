@@ -1,0 +1,36 @@
+{
+  "id": "VdLZ3nB",
+  "name": "Rosca spider inversa unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Reverse Spider Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/VdLZ3nB.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com um halter em uma mão, palma virada para baixo e braço reto.",
+    "Com o braço parado, levante o halter em direção ao ombro, flexionando o cotovelo.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para subir o peso com as palmas voltadas para baixo, mantendo os cotovelos próximos ao corpo e o tronco imóvel.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

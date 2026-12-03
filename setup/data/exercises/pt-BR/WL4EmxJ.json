@@ -1,0 +1,37 @@
+{
+  "id": "WL4EmxJ",
+  "name": "Abdução de quadril em ponte lateral",
+  "originalName": "side bridge hip abduction",
+  "gifUrl": "https://static.exercisedb.dev/media/WL4EmxJ.gif",
+  "muscles": {
+    "primary": [
+      "ABDUTORES"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque-se do lado com as pernas estendidas e sobrepostas.",
+    "Apoie-se no antebraço, mantendo o cotovelo bem abaixo do ombro.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Segure a linha prancha lateral e levante a perna superior sem deixar os quadris rolarem para trás.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Abaixe a perna sem cair os quadris e depois repita antes de mudar de lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

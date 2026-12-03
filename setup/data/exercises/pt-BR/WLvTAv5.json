@@ -1,0 +1,36 @@
+{
+  "id": "WLvTAv5",
+  "name": "Rosca inclinada deitado de bruços com barra",
+  "originalName": "barbell prone incline curl",
+  "gifUrl": "https://static.exercisedb.dev/media/WLvTAv5.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Coloque-se de bruços no banco com o peito e estômago descansando contra ele.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

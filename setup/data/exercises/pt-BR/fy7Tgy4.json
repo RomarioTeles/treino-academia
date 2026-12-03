@@ -1,0 +1,36 @@
+{
+  "id": "fy7Tgy4",
+  "name": "Rosca martelo alternada com halter no banco Scott",
+  "originalName": "dumbbell alternate hammer preacher curl",
+  "gifUrl": "https://static.exercisedb.dev/media/fy7Tgy4.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott com um halter em cada mão, palmas viradas para o tronco e braços retos.",
+    "Deixe os cotovelos moverem-se enquanto os braços superiores ficam quietos e respirem e levantem os pesos enquanto contraem os bíceps.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

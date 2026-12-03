@@ -1,0 +1,39 @@
+{
+  "id": "ErqK3UL",
+  "name": "Passo para trás com alcance acima da cabeça",
+  "originalName": "posterior step to overhead reach",
+  "gifUrl": "https://static.exercisedb.dev/media/ErqK3UL.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés e braços ao lado.",
+    "Volte com o pé direito, pousando na ponta dos pés.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Volte para um afundo enquanto alcança os dois braços acima e depois dirija para frente para ficar de pé.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

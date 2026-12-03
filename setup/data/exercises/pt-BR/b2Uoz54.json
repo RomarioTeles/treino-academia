@@ -1,0 +1,37 @@
+{
+  "id": "b2Uoz54",
+  "name": "Elevação frontal com barra",
+  "originalName": "barbell front raise",
+  "gifUrl": "https://static.exercisedb.dev/media/b2Uoz54.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma barra na frente das coxas com as palmas viradas para baixo.",
+    "Mantenha os braços retos e levante a barra para frente e para cima até atingir o nível do ombro.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços à frente até aproximadamente a altura dos ombros, mantendo as costelas baixas e o tronco imóvel.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

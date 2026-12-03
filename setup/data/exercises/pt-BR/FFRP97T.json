@@ -1,0 +1,36 @@
+{
+  "id": "FFRP97T",
+  "name": "Abdominal em posição de sapo",
+  "originalName": "frog crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/FFRP97T.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão.",
+    "Coloque as mãos atrás da cabeça com os cotovelos apontados para fora.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Junte as solas dos pés, deixe os joelhos abertos, e levante as costelas em direção à pelve.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

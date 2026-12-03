@@ -1,0 +1,40 @@
+{
+  "id": "pwt0pnM",
+  "name": "cable seated high row (v-bar)",
+  "originalName": "cable seated high row (v-bar)",
+  "gifUrl": "https://static.exercisedb.dev/media/pwt0pnM.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se na máquina com os pés apoiados no chão e os joelhos levemente flexionados.",
+    "Segure a barra V com palmas viradas para baixo, palmas viradas uma para a outra, e as mãos com largura de ombro.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

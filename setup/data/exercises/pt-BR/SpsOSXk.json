@@ -1,0 +1,38 @@
+{
+  "id": "SpsOSXk",
+  "name": "Puxada traseira na polia",
+  "originalName": "cable rear pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/SpsOSXk.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione a polia para que a polia esteja na posição mais alta.",
+    "Sente-se de frente para a máquina com os pés apoiados no chão e os joelhos levemente flexionados.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Puxe com os cotovelos em vez de inclinar muito o tronco para trás para mover o puxador.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

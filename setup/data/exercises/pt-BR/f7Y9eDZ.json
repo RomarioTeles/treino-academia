@@ -1,0 +1,39 @@
+{
+  "id": "f7Y9eDZ",
+  "name": "Thruster com barra",
+  "originalName": "barbell thruster",
+  "gifUrl": "https://static.exercisedb.dev/media/f7Y9eDZ.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Comece por ficar de pé com os pés afastados na largura dos ombros, segurando uma barra na altura dos ombros com as palmas viradas para baixo.",
+    "Antes de se mover, abaixe em uma posição de agachamento flexionando os joelhos e empurrando os quadris para trás.",
+    "Coloque o peso com segurança e contraia antes de cair no agachamento.",
+    "Afaste-se do agachamento e use o pen drive para pressionar o peso.",
+    "Deixe a perna dirigir iniciar a imprensa enquanto as costelas não queimam.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

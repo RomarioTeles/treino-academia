@@ -1,0 +1,38 @@
+{
+  "id": "76vfTdU",
+  "name": "Subida no degrau com halteres, equilíbrio em uma perna e rosca bíceps",
+  "originalName": "Dumbbell Step Up Single Leg Balance With Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/76vfTdU.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se na frente de um degrau ou plataforma com um halter em cada mão, palmas voltadas para o corpo.",
+    "Coloque o pé direito no degrau, garantindo que todo o pé esteja em contato com a superfície.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

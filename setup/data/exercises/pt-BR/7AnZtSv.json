@@ -1,0 +1,37 @@
+{
+  "id": "7AnZtSv",
+  "name": "Rosca de punho unilateral com halter sobre o banco",
+  "originalName": "Dumbbell Over Bench Single-Arm Wrist Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/7AnZtSv.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, segure um halter com uma mão, com a palma da mão virada para baixo.",
+    "Coloque o antebraço no banco com o punho pendurado na borda.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "5v7KYld",
+  "name": "Supino inclinado no Smith",
+  "originalName": "smith incline bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/5v7KYld.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione o banco para uma inclinação de 30-45 graus.",
+    "Sente-se no banco com as costas planas contra o apoio e pés firmes no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

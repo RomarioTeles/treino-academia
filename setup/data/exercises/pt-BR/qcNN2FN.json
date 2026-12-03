@@ -1,0 +1,39 @@
+{
+  "id": "qcNN2FN",
+  "name": "butt-ups",
+  "originalName": "butt-ups",
+  "gifUrl": "https://static.exercisedb.dev/media/qcNN2FN.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão.",
+    "Coloque as mãos ao lado, palmas viradas para baixo.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

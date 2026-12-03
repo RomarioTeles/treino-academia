@@ -1,0 +1,40 @@
+{
+  "id": "tFToB7l",
+  "name": "reverse plank with leg lift",
+  "originalName": "reverse plank with leg lift",
+  "gifUrl": "https://static.exercisedb.dev/media/tFToB7l.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se no chão com as pernas estendidas à sua frente e as mãos descansando no chão atrás de você, dedos apontando para os pés.",
+    "Antes de se mover, pressione através das mãos e levante os quadris do chão, entrando em uma posição de prancha reversa.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

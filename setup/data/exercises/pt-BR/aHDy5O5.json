@@ -1,0 +1,37 @@
+{
+  "id": "aHDy5O5",
+  "name": "Elevação em Y com faixa elástica",
+  "originalName": "band y-raise",
+  "gifUrl": "https://static.exercisedb.dev/media/aHDy5O5.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure a faixa elástica à frente das coxas com as palmas viradas para dentro.",
+    "Mantenha os braços retos e levante-os para os lados, formando uma forma \"Y\" com o corpo.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Levante os braços diagonalmente em forma de Y enquanto mantém os ombros longe de suas orelhas.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

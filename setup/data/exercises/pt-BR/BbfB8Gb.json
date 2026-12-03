@@ -1,0 +1,37 @@
+{
+  "id": "BbfB8Gb",
+  "name": "Tocar os dedos dos pés em pé",
+  "originalName": "Standing Toe Touch",
+  "gifUrl": "https://static.exercisedb.dev/media/BbfB8Gb.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os braços ao lado do corpo.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e os joelhos levemente flexionados.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Flexione para frente dos quadris e deixe as mãos viajarem em direção aos pés sem forçar o alcance.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Segure-se brevemente em uma profundidade confortável e depois levante-se estendendo os quadris."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

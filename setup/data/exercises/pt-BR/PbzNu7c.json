@@ -1,0 +1,37 @@
+{
+  "id": "PbzNu7c",
+  "name": "Elevação em Y com halteres no banco inclinado",
+  "originalName": "dumbbell incline y-raise",
+  "gifUrl": "https://static.exercisedb.dev/media/PbzNu7c.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Ajuste um banco inclinado para um ângulo de 45 graus e sentar nele com um halter em cada mão, palmas voltadas para dentro.",
+    "Incline um pouco para a frente e deixe os braços pendurados para baixo, mantendo uma leve flexão dos cotovelos.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Levante os braços diagonalmente em forma de Y enquanto mantém os ombros longe de suas orelhas.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

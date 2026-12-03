@@ -1,0 +1,39 @@
+{
+  "id": "zHEpuuc",
+  "name": "cable assisted inverse leg curl",
+  "originalName": "cable assisted inverse leg curl",
+  "gifUrl": "https://static.exercisedb.dev/media/zHEpuuc.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione a polia para que a fixação do tornozelo esteja na posição mais baixa.",
+    "Coloque-se de cara no banco com as pernas retas e o tornozelo preso nos tornozelos.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

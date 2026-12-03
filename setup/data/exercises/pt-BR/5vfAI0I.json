@@ -1,0 +1,37 @@
+{
+  "id": "5vfAI0I",
+  "name": "Supino scott com halteres",
+  "originalName": "dumbbell scott press",
+  "gifUrl": "https://static.exercisedb.dev/media/5vfAI0I.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com um halter em cada mão, palmas voltadas para frente.",
+    "Antes de se mover, levante os halteres para a altura dos ombros, com os cotovelos flexionados e as palmas para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

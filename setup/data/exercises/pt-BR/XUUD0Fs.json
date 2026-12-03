@@ -1,0 +1,37 @@
+{
+  "id": "XUUD0Fs",
+  "name": "Remada para deltóide posterior deitado com halteres",
+  "originalName": "dumbbell lying rear delt row",
+  "gifUrl": "https://static.exercisedb.dev/media/XUUD0Fs.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um banco reto com um halter em cada mão, palmas viradas para dentro.",
+    "Estenda os braços direto para o chão, mantendo uma leve flexão dos cotovelos.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

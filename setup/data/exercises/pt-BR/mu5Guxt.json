@@ -1,0 +1,37 @@
+{
+  "id": "mu5Guxt",
+  "name": "Crucifixo inverso com halteres",
+  "originalName": "dumbbell rear delt raise",
+  "gifUrl": "https://static.exercisedb.dev/media/mu5Guxt.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em cada mão, palmas voltadas para o corpo.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Levante os braços e volte com cotovelos levemente flexionados, deixando os ombros traseiros fazerem o trabalho.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

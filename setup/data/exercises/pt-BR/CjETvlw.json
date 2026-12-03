@@ -1,0 +1,37 @@
+{
+  "id": "CjETvlw",
+  "name": "Retrator depressor flexor do ombro unilateral sentado sobre um rolo",
+  "originalName": "Roller Seated Single Leg Shoulder Flexor Depressor Retractor",
+  "gifUrl": "https://static.exercisedb.dev/media/CjETvlw.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "ROLO"
+  ],
+  "instructions": [
+    "Sente-se em uma superfície plana com as pernas estendidas à sua frente.",
+    "Segure o rolo com as duas mãos, palmas viradas para baixo, e coloque nas coxas.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

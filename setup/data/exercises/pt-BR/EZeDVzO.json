@@ -1,0 +1,37 @@
+{
+  "id": "EZeDVzO",
+  "name": "Abdominal completo declinado com carga",
+  "originalName": "weighted decline sit-up",
+  "gifUrl": "https://static.exercisedb.dev/media/EZeDVzO.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Deite-se em um banco de declive com os pés sob os pés apoios.",
+    "Coloque as mãos atrás da cabeça ou no peito.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

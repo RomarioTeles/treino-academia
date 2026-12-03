@@ -1,0 +1,37 @@
+{
+  "id": "gx7s7uF",
+  "name": "Supino fechado inclinado com barra",
+  "originalName": "Barbell Incline Close-Grip Bench Press",
+  "gifUrl": "https://static.exercisedb.dev/media/gx7s7uF.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Vá para o banco com os pés apoiados no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

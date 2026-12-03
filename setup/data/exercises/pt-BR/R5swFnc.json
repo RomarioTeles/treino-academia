@@ -1,0 +1,37 @@
+{
+  "id": "R5swFnc",
+  "name": "Remada com barra curvada deitado",
+  "originalName": "cambered bar lying row",
+  "gifUrl": "https://static.exercisedb.dev/media/R5swFnc.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Prepare uma barra no chão e posicione-se de bruços em um banco com o peito fora da borda.",
+    "Aproxime-se e pegue a barra com as palmas viradas para baixo, logo além da largura dos ombros.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

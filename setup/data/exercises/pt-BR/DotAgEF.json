@@ -1,0 +1,37 @@
+{
+  "id": "DotAgEF",
+  "name": "Supino declinado com barra e pegada invertida",
+  "originalName": "Barbell Reverse-Grip Decline Bench Press",
+  "gifUrl": "https://static.exercisedb.dev/media/DotAgEF.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Segure os pés em um banco declinado, mantendo a cabeça abaixo dos quadris.",
+    "Segure a barra com uma pegada invertida, logo além da largura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

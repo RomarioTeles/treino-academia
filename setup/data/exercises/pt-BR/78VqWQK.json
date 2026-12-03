@@ -1,0 +1,37 @@
+{
+  "id": "78VqWQK",
+  "name": "Supino inclinado com pegada invertida no Smith",
+  "originalName": "smith incline reverse-grip press",
+  "gifUrl": "https://static.exercisedb.dev/media/78VqWQK.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione o assento da máquina Smith para um ângulo inclinado confortável.",
+    "Sente-se na máquina com as costas contra o apoio e os pés apoiados no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

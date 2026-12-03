@@ -1,0 +1,37 @@
+{
+  "id": "PskORrA",
+  "name": "Tríceps corda (braço estendido)",
+  "originalName": "cable pushdown (straight arm)",
+  "gifUrl": "https://static.exercisedb.dev/media/PskORrA.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte uma barra reta a uma polia alta.",
+    "Fique de frente para a máquina com os pés afastados na largura dos ombros e uma leve flexão dos joelhos.",
+    "Afaste-se o suficiente da pilha de pesos para manter o cabo tensionado.",
+    "Mantenha os cotovelos próximos às costelas e estenda os braços contra a resistência do cabo.",
+    "Mantenha os cotovelos próximos ao corpo, sem deixar os ombros balançarem.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

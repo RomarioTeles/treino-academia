@@ -1,0 +1,36 @@
+{
+  "id": "trmte8s",
+  "name": "Encolhimento de ombros com elástico",
+  "originalName": "band shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/trmte8s.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés. E coloque a faixa elástica sob os pés, segurando as extremidades com as mãos.",
+    "Mantenha os braços retos e relaxado, e deixe a faixa elástica pendurada na frente das coxas.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

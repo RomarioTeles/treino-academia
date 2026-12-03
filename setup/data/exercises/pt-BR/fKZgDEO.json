@@ -1,0 +1,37 @@
+{
+  "id": "fKZgDEO",
+  "name": "Elevação de panturrilha unilateral (sobre um halter)",
+  "originalName": "single leg calf raise (on a dumbbell)",
+  "gifUrl": "https://static.exercisedb.dev/media/fKZgDEO.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "TORNOZELOS",
+      "PES"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés e segure um halter em uma mão.",
+    "Antes de se mover, levante um pé do chão e balance no outro pé.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

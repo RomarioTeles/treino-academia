@@ -1,0 +1,38 @@
+{
+  "id": "OQ1otBN",
+  "name": "Puxada lateral no crossover na polia",
+  "originalName": "Cable Crossover Lateral Pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/OQ1otBN.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um puxador a cada lado de uma polia na altura dos ombros.",
+    "Assuma seu lugar no meio da máquina com os pés largos.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Leve os puxadores à frente do peito em um arco amplo, mantendo os cotovelos levemente flexionados.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

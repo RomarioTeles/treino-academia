@@ -1,0 +1,36 @@
+{
+  "id": "jpgqxiS",
+  "name": "Abdominal em pé na polia",
+  "originalName": "cable standing crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/jpgqxiS.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um puxador a uma polia alta e fique longe da máquina.",
+    "Pegue o puxador com as duas mãos e coloque atrás da cabeça, mantendo os cotovelos flexionados.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

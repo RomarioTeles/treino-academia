@@ -1,0 +1,36 @@
+{
+  "id": "bWxq4op",
+  "name": "Rosca Scott inversa unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Reverse Preacher Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/bWxq4op.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott com o peito contra o apoio e o braço estendido sobre a borda do banco, segurando um halter com palmas viradas para cima.",
+    "Abaixe o halter com controle até o braço ficar reto.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

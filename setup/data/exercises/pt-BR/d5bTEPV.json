@@ -1,0 +1,38 @@
+{
+  "id": "d5bTEPV",
+  "name": "Step-up com elástico",
+  "originalName": "band step-up",
+  "gifUrl": "https://static.exercisedb.dev/media/d5bTEPV.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Coloque uma faixa elástica em volta das coxas, logo acima dos joelhos.",
+    "Fique de frente para um degrau ou plataforma com os pés de largura.",
+    "Coloque o pé da frente totalmente na plataforma antes de colocar seu peso nela.",
+    "Entre na plataforma e dirija pelo pé da frente para ficar em pé nela.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

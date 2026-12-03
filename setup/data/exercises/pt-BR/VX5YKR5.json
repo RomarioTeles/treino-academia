@@ -1,0 +1,37 @@
+{
+  "id": "VX5YKR5",
+  "name": "Elevação de perna deitada assistida com abaixamento rápido",
+  "originalName": "assisted lying leg raise with throw down",
+  "gifUrl": "https://static.exercisedb.dev/media/VX5YKR5.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Deite-se de costas com as pernas estendidas e os braços ao lado do corpo.",
+    "Coloque as mãos sob os glúteos para apoio.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "8urJS9b",
+  "name": "Hiperextensão lombar com carga na bola suíça",
+  "originalName": "weighted hyperextension (on stability ball)",
+  "gifUrl": "https://static.exercisedb.dev/media/8urJS9b.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "COM_CARGA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Posicione-se de frente para baixo em uma bola suíça com os quadris descansando na bola e os pés contra uma parede para a estabilidade.",
+    "Coloque as mãos atrás da cabeça ou cruze-as sobre o peito.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

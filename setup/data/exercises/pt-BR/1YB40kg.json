@@ -1,0 +1,37 @@
+{
+  "id": "1YB40kg",
+  "name": "Flexão de braço fechada inclinada",
+  "originalName": "incline close-grip push-up",
+  "gifUrl": "https://static.exercisedb.dev/media/1YB40kg.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque as mãos juntas em uma superfície estável e depois caminhe de volta para uma prancha Z.",
+    "Estenda as pernas atrás de você, descansando na ponta dos pés, com o corpo formando uma linha reta da cabeça para calcanhares.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

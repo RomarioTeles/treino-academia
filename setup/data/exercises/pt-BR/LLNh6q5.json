@@ -1,0 +1,37 @@
+{
+  "id": "LLNh6q5",
+  "name": "Crucifixo inclinado unilateral com halter na bola suíça",
+  "originalName": "Dumbbell Incline Single-Arm Fly On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/LLNh6q5.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com um halter na mão.",
+    "Passo os pés para frente e rolar o corpo para baixo até que a cabeça, pescoço e parte superior de trás sejam apoiadas na bola.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

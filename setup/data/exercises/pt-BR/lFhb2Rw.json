@@ -1,0 +1,39 @@
+{
+  "id": "lFhb2Rw",
+  "name": "Agachamento frontal no Smith (pegada de arranque)",
+  "originalName": "smith front squat (clean grip)",
+  "gifUrl": "https://static.exercisedb.dev/media/lFhb2Rw.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Prepare a máquina Smith com a barra na altura dos ombros.",
+    "Fique de frente para a barra de uma posição estável com os pés afastados na largura dos ombros.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "vqsbmL0",
+  "name": "Desenvolvimento na máquina",
+  "originalName": "Machine Shoulder Press",
+  "gifUrl": "https://static.exercisedb.dev/media/vqsbmL0.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a altura do assento e o encosto da máquina de alavanca para uma posição confortável.",
+    "Sente-se na máquina com as costas contra o encosto e os pés apoiados no chão.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

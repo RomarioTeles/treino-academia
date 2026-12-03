@@ -1,0 +1,36 @@
+{
+  "id": "OxJk1fg",
+  "name": "Tríceps pulley (barra V) (com suporte para braço)",
+  "originalName": "cable triceps pushdown (v-bar) (with arm blaster)",
+  "gifUrl": "https://static.exercisedb.dev/media/OxJk1fg.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte uma barra em V à polia na configuração mais alta.",
+    "Fique de frente para a polia em uma base estável, com os pés afastados na largura dos ombros.",
+    "Afaste-se o suficiente da pilha de pesos para manter o cabo tensionado.",
+    "Mantenha os cotovelos próximos às costelas e estenda os braços contra a resistência do cabo.",
+    "Mantenha os cotovelos próximos ao corpo, sem deixar os ombros balançarem.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "x825CZm",
+  "name": "Crucifixo inverso sentado na polia",
+  "originalName": "cable seated rear lateral raise",
+  "gifUrl": "https://static.exercisedb.dev/media/x825CZm.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em um banco de frente para a polia com os pés apoiados no chão.",
+    "Segure os puxadores com as palmas viradas para baixo e estenda os braços bem à sua frente.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

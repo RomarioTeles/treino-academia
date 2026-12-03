@@ -1,0 +1,37 @@
+{
+  "id": "GKEH6jj",
+  "name": "Supino inclinado unilateral na polia",
+  "originalName": "Cable Single-Arm Incline Press",
+  "gifUrl": "https://static.exercisedb.dev/media/GKEH6jj.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione a polia para uma posição baixa.",
+    "Sente-se em um banco inclinado virado para longe da polia.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

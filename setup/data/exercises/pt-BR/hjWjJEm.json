@@ -1,0 +1,37 @@
+{
+  "id": "hjWjJEm",
+  "name": "Alongamento dos flexores do quadril com bola suíça",
+  "originalName": "exercise ball hip flexor stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/hjWjJEm.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Posicione a bola suíça no chão e se ajoelhe na frente dela.",
+    "Coloque o pé direito em cima da bola suíça, com o joelho flexionado em um ângulo de 90 graus.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

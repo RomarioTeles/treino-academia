@@ -1,0 +1,37 @@
+{
+  "id": "pP8wP2P",
+  "name": "Supino com halteres e pegada neutra",
+  "originalName": "dumbbell neutral grip bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/pP8wP2P.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se no banco com os pés apoiados no chão e as costas encostadas no banco.",
+    "Pegue um halter em cada mão com uma pegada neutra (palmas viradas para o outro) e os braços estendidos para cima sobre o peito.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

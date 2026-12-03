@@ -1,0 +1,36 @@
+{
+  "id": "2Ryn564",
+  "name": "Alongamento do reto femoral em decúbito ventral assistido",
+  "originalName": "assisted prone rectus femoris stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/2Ryn564.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Deite-se de bruços no chão com as pernas estendidas.",
+    "Antes de se mover, flexione o joelho direito e volte com a mão direita para agarrar o pé direito ou tornozelo.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

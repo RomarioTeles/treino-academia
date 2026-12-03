@@ -1,0 +1,37 @@
+{
+  "id": "8d8qJQI",
+  "name": "Remada com barra no banco inclinado e pegada invertida",
+  "originalName": "Barbell Reverse-Grip Incline Bench Row",
+  "gifUrl": "https://static.exercisedb.dev/media/8d8qJQI.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Sente-se no banco de frente para o encosto com o peito contra ele.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

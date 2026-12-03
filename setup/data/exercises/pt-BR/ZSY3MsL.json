@@ -1,0 +1,37 @@
+{
+  "id": "ZSY3MsL",
+  "name": "Flexão inversa de pernas com assistência (no chão)",
+  "originalName": "self assisted inverse leg curl (on floor)",
+  "gifUrl": "https://static.exercisedb.dev/media/ZSY3MsL.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com as pernas estendidas e os braços ao lado do corpo.",
+    "Flexione os joelhos e coloque os pés apoiados no chão, largura do quadril.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

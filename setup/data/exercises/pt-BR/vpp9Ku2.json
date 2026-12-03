@@ -1,0 +1,37 @@
+{
+  "id": "vpp9Ku2",
+  "name": "Remada sentada alternada unilateral na polia",
+  "originalName": "Cable Seated Single-Arm Alternate Row",
+  "gifUrl": "https://static.exercisedb.dev/media/vpp9Ku2.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em um banco de frente para uma polia com os pés apoiados no chão e joelhos levemente flexionados.",
+    "Segure o puxador com uma mão e mantenha o braço à sua frente.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

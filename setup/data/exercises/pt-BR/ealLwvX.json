@@ -1,0 +1,39 @@
+{
+  "id": "ealLwvX",
+  "name": "Joelho alto contra a parede",
+  "originalName": "high knee against wall",
+  "gifUrl": "https://static.exercisedb.dev/media/ealLwvX.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique de frente para uma parede com os pés de largura.",
+    "Coloque as mãos na parede para apoio.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Mova-se em um ritmo constante, mantendo o movimento suave e a respiração estável.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

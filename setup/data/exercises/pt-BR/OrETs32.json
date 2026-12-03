@@ -1,0 +1,37 @@
+{
+  "id": "OrETs32",
+  "name": "Hiperextensão reversa no banco plano",
+  "originalName": "reverse hyper on flat bench",
+  "gifUrl": "https://static.exercisedb.dev/media/OrETs32.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um banco reto com os quadris na borda e as pernas penduradas no banco.",
+    "Use o banco para a estabilidade.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Termine em linha reta, antes que a lombar overarches.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

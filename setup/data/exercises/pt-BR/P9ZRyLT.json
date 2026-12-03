@@ -1,0 +1,36 @@
+{
+  "id": "P9ZRyLT",
+  "name": "Crucifixo com halteres em pé",
+  "originalName": "hyght dumbbell fly",
+  "gifUrl": "https://static.exercisedb.dev/media/P9ZRyLT.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deitado em um banco com um halter em cada mão, palmas viradas uma para a outra.",
+    "Levante os braços sobre o peito, com uma leve flexão dos cotovelos.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

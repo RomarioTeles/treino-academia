@@ -1,0 +1,36 @@
+{
+  "id": "BwSNDGt",
+  "name": "Rosca de punho inversa unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Reverse Wrist Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/BwSNDGt.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "EXTENSORES_DO_PUNHO"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco ou cadeira com os pés apoiados no chão.",
+    "Pegue um halter em uma mão com palmas viradas para baixo, palmas viradas para baixo.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

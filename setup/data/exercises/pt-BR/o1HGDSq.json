@@ -1,0 +1,37 @@
+{
+  "id": "o1HGDSq",
+  "name": "Extensão lombar com bola suíça e as mãos atrás da cabeça",
+  "originalName": "exercise ball back extension with hands behind head",
+  "gifUrl": "https://static.exercisedb.dev/media/o1HGDSq.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Posicione a bola suíça no chão e posicione-se em cima dela com os quadris descansando na bola.",
+    "Coloque os pés contra uma parede ou outra superfície estável para apoio.",
+    "Fixe o quadril e os pés no apoio antes de subir.",
+    "Eleve o tronco ou as pernas até ficarem alinhados com o corpo, sem arquear excessivamente a lombar.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

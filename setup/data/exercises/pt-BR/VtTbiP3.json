@@ -1,0 +1,37 @@
+{
+  "id": "VtTbiP3",
+  "name": "Pull through com faixa elástica",
+  "originalName": "band pull through",
+  "gifUrl": "https://static.exercisedb.dev/media/VtTbiP3.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Conecte uma faixa elástica a um ponto de ancoragem resistente ao nível do solo.",
+    "Fique de frente para a distância do ponto de ancoragem de uma posição estável com os pés afastados na largura dos ombros.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás mantendo a carga próxima ao corpo e a coluna estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

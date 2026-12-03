@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: exercise-catalog-importer
+  main:
+    # Ferramenta de linha de comando: sem servidor web, sem API REST.
+    web-application-type: none
+    banner-mode: off
+  batch:
+    job:
+      # A importação só roda quando habilitada explicitamente:
+      #   --spring.batch.job.enabled=true
+      enabled: false
+
+firebase:
+  # ID do projeto Firebase / Google Cloud. Se vazio, usa o projeto da Service Account.
+  project-id: ${FIREBASE_PROJECT_ID:}
+  # Caminho do JSON da Service Account (fora do repositório). Vazio = Application Default Credentials.
+  credentials-path: ${GOOGLE_APPLICATION_CREDENTIALS:}
+
+app:
+  exercise-import:
+    source-directory: ./data/exercises/pt-BR
+    report-directory: ./data/exercises/reports/firestore-import
+    collection: exercises
+    chunk-size: 100
+    # FULL | INCREMENTAL (também aceito como parâmetro de Job: mode=INCREMENTAL)
+    mode: FULL
+    max-retries: 3
+    retry-backoff: 500ms
+  # Catálogos auxiliares (coleções bodyParts, equipment e muscles). A pasta deve conter
+  # bodyParts.json, equipment.json e muscles.json (gerados por "npm run taxonomy" no projeto setup).
+  # Sem esta propriedade a etapa é ignorada; o script import-exercises.sh sempre a informa:
+  #   --app.taxonomy-import.source-directory=../setup/data/exercises/taxonomy
+  # taxonomy-import:
+  #   source-directory: ./data/exercises/taxonomy
+
+logging:
+  level:
+    root: INFO
+    io.grpc: WARN
+    io.netty: WARN

@@ -1,0 +1,38 @@
+{
+  "id": "sJElUUI",
+  "name": "Supino inclinado unilateral com halter na bola suíça",
+  "originalName": "Dumbbell Incline Single-Arm Press On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/sJElUUI.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com um halter em uma mão, pés apoiados no chão.",
+    "Com controle, caminhe os pés para frente, rolando a bola até que a cabeça, pescoço e parte superior das costas sejam apoiadas na bola.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

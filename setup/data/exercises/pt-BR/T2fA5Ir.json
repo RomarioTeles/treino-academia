@@ -1,0 +1,38 @@
+{
+  "id": "T2fA5Ir",
+  "name": "Agachamento no bosu",
+  "originalName": "squat on bosu ball",
+  "gifUrl": "https://static.exercisedb.dev/media/T2fA5Ir.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BOSU"
+  ],
+  "instructions": [
+    "Posicione a bola bosu no chão com o lado plano para cima.",
+    "Fique em pé com os pés afastados na largura dos ombros e posicione-se sobre o bosu.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

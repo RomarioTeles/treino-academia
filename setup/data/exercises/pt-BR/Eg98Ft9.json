@@ -1,0 +1,36 @@
+{
+  "id": "Eg98Ft9",
+  "name": "Encolhimento de ombros na polia",
+  "originalName": "cable shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/Eg98Ft9.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique de frente para a polia em uma base estável, com os pés afastados na largura dos ombros.",
+    "Segure os puxadores com as palmas viradas para baixo e deixe os braços pendurados à sua frente.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Suba e desça na vertical, sem girar os ombros.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

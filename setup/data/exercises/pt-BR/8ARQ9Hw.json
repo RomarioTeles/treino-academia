@@ -1,0 +1,38 @@
+{
+  "id": "8ARQ9Hw",
+  "name": "Puxada alta sumô com kettlebell",
+  "originalName": "kettlebell sumo high pull",
+  "gifUrl": "https://static.exercisedb.dev/media/8ARQ9Hw.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés mais largos que a largura dos ombros, dedos apontando para fora.",
+    "Pegue um kettlebell com as duas mãos à frente do corpo, braços estendidos para baixo.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Suba da posição larga e puxe o kettlebell em direção ao peito superior, levando com os cotovelos.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

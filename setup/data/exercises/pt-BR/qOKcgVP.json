@@ -1,0 +1,39 @@
+{
+  "id": "qOKcgVP",
+  "name": "standing calves calf stretch",
+  "originalName": "standing calves calf stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/qOKcgVP.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique de frente para uma parede ou objeto resistente, a cerca de um braço de distância.",
+    "Coloque as mãos na parede ou objeto na altura dos ombros.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Aliviem o calcanhar e mudem até que a panturrilha se estenda; mantenham o pé apontado para frente.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

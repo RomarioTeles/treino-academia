@@ -1,0 +1,37 @@
+{
+  "id": "Gu2ENkm",
+  "name": "Supino fechado declinado no Smith com pegada invertida",
+  "originalName": "Smith Machine Reverse Decline Close-Grip Bench Press",
+  "gifUrl": "https://static.exercisedb.dev/media/Gu2ENkm.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione a máquina Smith para uma posição de declínio.",
+    "Vá para o banco com os pés sob os pés apoios.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "qPEzJjA",
+  "name": "Caminhada do fazendeiro",
+  "originalName": "farmers walk",
+  "gifUrl": "https://static.exercisedb.dev/media/qPEzJjA.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "PANTURRILHAS",
+      "ANTEBRACOS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique de pé com um halter em cada mão, palmas voltadas para os lados.",
+    "Mantenha a coluna em uma posição neutra confortável e os ombros para trás.",
+    "Fique em pé com o corpo ereto, a carga bem segura e os ombros nivelados.",
+    "Caminhe em ritmo controlado, mantendo os ombros nivelados e os passos regulares.",
+    "Mantenha os passos regulares e evite inclinar o corpo para o lado oposto à carga.",
+    "Pare antes que a postura se perca, apoie a carga no chão com segurança e prepare-se para a próxima caminhada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

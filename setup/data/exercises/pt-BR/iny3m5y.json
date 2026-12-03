@@ -1,0 +1,39 @@
+{
+  "id": "iny3m5y",
+  "name": "dead bug",
+  "originalName": "dead bug",
+  "gifUrl": "https://static.exercisedb.dev/media/iny3m5y.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os braços estendidos para o teto.",
+    "Antes de se mover, flexione os joelhos e levante as pernas do chão, criando um ângulo de 90 graus nos quadris e joelhos.",
+    "Contraia levemente o tronco antes de mover um braço ou uma perna.",
+    "Mexa o braço ou a perna enquanto mantém o tronco estável e a respiração uniforme.",
+    "Não deixe a pelve balançar enquanto o braço ou a perna se move.",
+    "Reajuste a postura antes de trocar de lado ou iniciar a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

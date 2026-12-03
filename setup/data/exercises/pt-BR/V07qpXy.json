@@ -1,0 +1,37 @@
+{
+  "id": "V07qpXy",
+  "name": "Leg press alternado na máquina",
+  "originalName": "Machine Alternate Leg Press",
+  "gifUrl": "https://static.exercisedb.dev/media/V07qpXy.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione o banco e a plataforma do pé da máquina de alavanca para a posição desejada.",
+    "Sente-se na máquina com as costas contra o encosto e os pés na plataforma.",
+    "Apoie bem os pés na plataforma e mantenha o quadril encostado no assento.",
+    "Flexione os joelhos para trazer a plataforma em sua direção e depois empurre-a com os pés.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

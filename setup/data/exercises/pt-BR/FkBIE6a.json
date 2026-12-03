@@ -1,0 +1,35 @@
+{
+  "id": "FkBIE6a",
+  "name": "Flexão de pernas deitado com halteres",
+  "originalName": "Lying Dumbbell Leg Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/FkBIE6a.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se de bruços em um banco reto com os joelhos logo após sua borda.",
+    "Segure um halter leve entre os pés e mantenha os quadris no banco.",
+    "Contraia o tronco e mantenha as coxas no banco.",
+    "Flexione os joelhos para desenhar os calcanhares em direção aos glúteos sem levantar os quadris.",
+    "Abaixe o peso lentamente até que as pernas estejam quase retas e depois reajuste seu aperto antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

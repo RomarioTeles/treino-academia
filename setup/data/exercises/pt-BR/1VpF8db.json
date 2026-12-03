@@ -1,0 +1,37 @@
+{
+  "id": "1VpF8db",
+  "name": "Rosca bíceps com halteres e afundo com movimento de boliche",
+  "originalName": "Dumbbell Biceps Curl Lunge With Bowling Motion",
+  "gifUrl": "https://static.exercisedb.dev/media/1VpF8db.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas voltadas para frente.",
+    "Dê um passo à frente com o pé direito, flexionando o joelho direito e baixando o corpo em uma posição de afundo.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Dê o passo e flexione os dois joelhos, mantendo o pé da frente apoiado no chão.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

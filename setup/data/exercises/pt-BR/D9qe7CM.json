@@ -1,0 +1,37 @@
+{
+  "id": "D9qe7CM",
+  "name": "Inclinação pélvica na ponte",
+  "originalName": "pelvic tilt into bridge",
+  "gifUrl": "https://static.exercisedb.dev/media/D9qe7CM.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão.",
+    "Coloque os braços ao lado com as palmas viradas para baixo.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Coloque a pelve suavemente, depois empurre os pés para levantar os quadris em uma ponte.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

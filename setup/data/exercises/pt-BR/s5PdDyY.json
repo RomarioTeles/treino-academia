@@ -1,0 +1,38 @@
+{
+  "id": "s5PdDyY",
+  "name": "dumbbell tate press",
+  "originalName": "dumbbell tate press",
+  "gifUrl": "https://static.exercisedb.dev/media/s5PdDyY.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco reto com um halter em cada mão, palmas viradas uma para a outra.",
+    "Eleve os halteres para a altura dos ombros, depois gire os punhos para que as palmas sejam afastadas de você.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

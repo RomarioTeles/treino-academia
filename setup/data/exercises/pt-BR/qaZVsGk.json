@@ -1,0 +1,38 @@
+{
+  "id": "qaZVsGk",
+  "name": "alternate heel touchers",
+  "originalName": "alternate heel touchers",
+  "gifUrl": "https://static.exercisedb.dev/media/qaZVsGk.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão.",
+    "Estenda os braços para os lados, paralelos ao chão.",
+    "Fique em pé ou sentado com a coluna ereta e a pelve voltada para a frente.",
+    "Incline o tronco lateralmente pela cintura sem girar nem deslocar o quadril.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

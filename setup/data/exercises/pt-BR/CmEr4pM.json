@@ -1,0 +1,38 @@
+{
+  "id": "CmEr4pM",
+  "name": "Puxada Traseira com Pegada Aberta na polia por Trás do Pescoço",
+  "originalName": "Cable Wide-Grip Rear Pulldown Behind Neck",
+  "gifUrl": "https://static.exercisedb.dev/media/CmEr4pM.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Posicione a polia para que a barra de tração esteja em uma altura acima da cabeça.",
+    "Sente-se no banco e pegue a barra com um grande pegada pronada.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Puxe a barra para a parte de trás atrás da cabeça apenas até que os ombros permitam confortavelmente.",
+    "Puxe com os cotovelos em vez de inclinar muito o tronco para trás para mover o puxador.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

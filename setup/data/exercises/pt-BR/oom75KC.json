@@ -1,0 +1,37 @@
+{
+  "id": "oom75KC",
+  "name": "Stiff com halteres",
+  "originalName": "Dumbbell Straight-Leg Deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/oom75KC.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas voltadas para baixo.",
+    "Com as costas retas e os músculos abdominais contraídos, incline o tronco à frente a partir do quadril e abaixe os halteres em direção ao chão, deixando o tronco se inclinar para frente.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás com os joelhos levemente flexionados, descendo a carga próxima às pernas até sentir o alongamento dos posteriores de coxa.",
+    "Mantenha o peso próximo às pernas e pare antes que as costas comecem a arredondar.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "P14Dz9D",
+  "name": "Crucifixo inclinado unilateral na polia na bola suíça",
+  "originalName": "Cable Single-Arm Incline Fly On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/P14Dz9D.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas contra um banco inclinado.",
+    "Pegue um puxador em uma mão com o braço estendido e palma virada para dentro.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

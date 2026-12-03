@@ -1,0 +1,36 @@
+{
+  "id": "vNPJbDA",
+  "name": "Extensão de tríceps inclinada na polia com corda",
+  "originalName": "Cable Rope Incline Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/vNPJbDA.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma corda a uma polia alta e ajuste o banco incline para um ângulo confortável.",
+    "Fique de frente para a distância da polia de uma posição estável com os pés afastados na largura dos ombros.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

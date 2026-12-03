@@ -1,0 +1,36 @@
+{
+  "id": "4CBIBOM",
+  "name": "Extensão de tríceps sentado por trás da nuca com barra e pegada fechada",
+  "originalName": "Barbell Seated Close-Grip Behind Neck Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/4CBIBOM.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Segure a barra com uma pegada fechada atrás do pescoço, palmas voltadas para frente.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Am02iPd",
+  "name": "Crucifixo unilateral com halter na bola suíça",
+  "originalName": "Dumbbell Single-Arm Fly On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/Am02iPd.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com um halter na mão e os pés apoiados no chão.",
+    "Ponha os pés para a frente e abaixe o corpo até que sua parte superior esteja descansando na bola suíça.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

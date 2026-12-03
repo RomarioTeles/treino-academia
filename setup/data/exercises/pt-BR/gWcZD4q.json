@@ -1,0 +1,37 @@
+{
+  "id": "gWcZD4q",
+  "name": "Desenvolvimento alternado em pé com halteres",
+  "originalName": "dumbbell standing alternate overhead press",
+  "gifUrl": "https://static.exercisedb.dev/media/gWcZD4q.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão na altura dos ombros com as palmas voltadas para frente.",
+    "Antes de se mover, pressione um halter, estendendo o braço.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

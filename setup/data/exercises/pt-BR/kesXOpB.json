@@ -1,0 +1,37 @@
+{
+  "id": "kesXOpB",
+  "name": "Remada sentada declinada na polia com pegada aberta",
+  "originalName": "cable decline seated wide-grip row",
+  "gifUrl": "https://static.exercisedb.dev/media/kesXOpB.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se no banco declinado de frente para a polia com os pés firmemente colocados nos suportes dos pés.",
+    "Segure a polia com um grande pegada pronada, palmas viradas para baixo.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

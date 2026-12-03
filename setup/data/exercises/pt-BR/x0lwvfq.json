@@ -1,0 +1,37 @@
+{
+  "id": "x0lwvfq",
+  "name": "Tríceps coice alternado sentado curvado com halteres",
+  "originalName": "dumbbell seated bent over alternate kickback",
+  "gifUrl": "https://static.exercisedb.dev/media/x0lwvfq.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com um halter em cada mão, palmas voltadas para dentro.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e paralela ao chão.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha o braço junto ao tronco e estenda o cotovelo para trás.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

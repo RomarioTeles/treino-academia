@@ -1,0 +1,37 @@
+{
+  "id": "DwhEmmE",
+  "name": "Supino declinado com halteres",
+  "originalName": "dumbbell decline bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/DwhEmmE.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Vá para um banco declinado com os pés seguros e a cabeça mais baixa que os quadris.",
+    "Pegue um halter em cada mão e estenda os braços acima do peito, palmas para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

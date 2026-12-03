@@ -1,0 +1,17 @@
+{
+  "name": "academia-setup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Scripts de importação e tradução dos exercícios da ExerciseDB",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "download": "node scripts/download-exercises.js",
+    "translate": "node scripts/translate-exercises.js",
+    "review": "node scripts/review-exercises.js",
+    "review:preview": "node scripts/review-exercises.js --dry-run",
+    "taxonomy": "node scripts/generate-taxonomy.js"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "XalXcvM",
+  "name": "Extensão de tríceps com afundo para frente e halter",
+  "originalName": "dumbbell forward lunge triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/XalXcvM.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros, segurando um halter em cada mão.",
+    "Dê um passo à frente com o pé direito, descendo o corpo até a posição de afundo.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Dê o passo e flexione os dois joelhos, mantendo o pé da frente apoiado no chão.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "zK8Fu1W",
+  "name": "smith reverse-grip press",
+  "originalName": "smith reverse-grip press",
+  "gifUrl": "https://static.exercisedb.dev/media/zK8Fu1W.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione a altura da barra da máquina Smith para o nível do peito.",
+    "Fique de frente para a barra de uma posição estável com os pés afastados na largura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

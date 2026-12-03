@@ -1,0 +1,37 @@
+{
+  "id": "RSOsp5d",
+  "name": "Rosca com halteres em pé com rotação",
+  "originalName": "dumbbell standing around world",
+  "gifUrl": "https://static.exercisedb.dev/media/RSOsp5d.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e segure um halter em cada mão.",
+    "Estenda os braços direto para os lados na altura dos ombros, palmas viradas para baixo.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Conduza os pesos através de um arco circular largo sem inclinar ou balançar.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

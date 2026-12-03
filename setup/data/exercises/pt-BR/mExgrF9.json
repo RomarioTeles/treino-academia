@@ -1,0 +1,37 @@
+{
+  "id": "mExgrF9",
+  "name": "Barra fixa no banco",
+  "originalName": "bench pull-ups",
+  "gifUrl": "https://static.exercisedb.dev/media/mExgrF9.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque-se sob uma barra ou uma superfície horizontal resistente que está na altura do peito.",
+    "Segure a barra ou a superfície com as palmas viradas para baixo, logo além da largura dos ombros.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

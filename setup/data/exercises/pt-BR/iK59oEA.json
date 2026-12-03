@@ -1,0 +1,39 @@
+{
+  "id": "iK59oEA",
+  "name": "Pullover deitado com halteres na bola suíça",
+  "originalName": "dumbbell lying pullover on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/iK59oEA.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça e role para frente até que sua parte superior esteja descansando na bola.",
+    "Pegue um halter com as duas mãos e estenda os braços sobre o peito.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

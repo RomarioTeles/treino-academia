@@ -1,0 +1,36 @@
+{
+  "id": "0S75mYG",
+  "name": "Elevação de panturrilha unilateral sentado no Smith",
+  "originalName": "Smith Seated Single-Leg Calf Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/0S75mYG.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Sente-se na máquina com as costas contra o apoio e os pés no suporte do pé.",
+    "Coloque uma perna no pé e mantenha a outra fora do pé.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

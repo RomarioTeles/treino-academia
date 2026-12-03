@@ -1,0 +1,36 @@
+{
+  "id": "bbLR7fB",
+  "name": "Elevação de pernas estendidas deitado com faixa elástica",
+  "originalName": "Band Lying Straight-Leg Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/bbLR7fB.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Deite-se de costas com as pernas retas e os pés juntos.",
+    "Coloque a faixa elástica ao redor dos arcos dos pés e segure as extremidades da faixa elástica com as mãos.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nnmCTLN",
+  "name": "Flexão de pernas ajoelhado na máquina",
+  "originalName": "Machine Kneeling Leg Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/nnmCTLN.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para caber no corpo e selecione o peso desejado.",
+    "Abaixe-se na máquina virada para baixo, com os joelhos descansando no apoio e os pés presos sob os rodapés.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "XSCHmiI",
+  "name": "Bicicleta elíptica",
+  "originalName": "cycle cross trainer",
+  "gifUrl": "https://static.exercisedb.dev/media/XSCHmiI.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Coloque os pés nos pedais e segure o guidão.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Mova-se em um ritmo constante, mantendo o movimento suave e a respiração estável.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

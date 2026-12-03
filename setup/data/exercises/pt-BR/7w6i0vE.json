@@ -1,0 +1,37 @@
+{
+  "id": "7w6i0vE",
+  "name": "Supino alternado com kettlebell no chão",
+  "originalName": "kettlebell alternating press on floor",
+  "gifUrl": "https://static.exercisedb.dev/media/7w6i0vE.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Comece deitado no chão com os joelhos flexionados e os pés apoiados no chão.",
+    "Pegue um kettlebell em cada mão, com as palmas voltadas para os pés e os braços estendidos em direção ao teto.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

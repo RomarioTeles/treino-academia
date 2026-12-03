@@ -1,0 +1,36 @@
+{
+  "id": "Zg3XY7P",
+  "name": "Cadeira flexora na máquina",
+  "originalName": "Machine Seated Leg Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/Zg3XY7P.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para caber no corpo e sente nela com as costas contra o encosto.",
+    "Coloque as pernas embaixo da alavanca almofadada, logo acima dos tornozelos.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

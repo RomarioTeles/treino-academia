@@ -1,0 +1,38 @@
+{
+  "id": "sxY5Biu",
+  "name": "Dumbbell Single-Arm Zottman Preacher Curl",
+  "originalName": "Dumbbell Single-Arm Zottman Preacher Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/sxY5Biu.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott e segure um halter com as mãos viradas para cima.",
+    "Coloque o braço no banco Scott apoio, deixando o braço se estender completamente.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Levante as palmas das mãos, vire as palmas para baixo no topo, e abaixe com a pegada pronada.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

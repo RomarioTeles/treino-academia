@@ -1,0 +1,32 @@
+rules_version = '2';
+
+// Catálogo de exercícios: leitura apenas para usuários autenticados (Firebase Auth);
+// nenhuma escrita por clientes. O importador grava com o Admin SDK, que ignora estas regras
+// e é autorizado por IAM (Service Account com permissões mínimas). Não substituir por regras
+// permissivas.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /exercises/{exerciseId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Catálogos auxiliares (mesma política do catálogo de exercícios).
+    match /bodyParts/{bodyPartId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /equipment/{equipmentId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /muscles/{muscleId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "IGtBdNT",
+  "name": "Rosca martelo sentado com halteres",
+  "originalName": "dumbbell seated hammer curl",
+  "gifUrl": "https://static.exercisedb.dev/media/IGtBdNT.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com um halter em cada mão, palmas voltadas para o tronco e braços estendidos para baixo.",
+    "Com os braços imóveis, expire e flexione os cotovelos para subir os pesos, contraindo os bíceps.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

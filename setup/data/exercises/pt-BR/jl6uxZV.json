@@ -1,0 +1,37 @@
+{
+  "id": "jl6uxZV",
+  "name": "Elevação de panturrilha com as duas pernas com elástico – (elástico sob as duas pernas)",
+  "originalName": "Band Two-Leg Calf Raise - (Band Under Both Legs)",
+  "gifUrl": "https://static.exercisedb.dev/media/jl6uxZV.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "TORNOZELOS",
+      "PES"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e coloque uma faixa elástica sob ambos os pés.",
+    "Segure as extremidades do elástico com as mãos para a estabilidade.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "RtyAsy1",
+  "name": "Toque nos pés com braços abertos em movimento circular",
+  "originalName": "Arms Apart Circular Toe Touch",
+  "gifUrl": "https://static.exercisedb.dev/media/RtyAsy1.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e braços estendidos para os lados.",
+    "Com as pernas retas, incline o tronco à frente a partir do quadril e chegue até os dedos com a mão direita.",
+    "Suavize os joelhos e deixe os quadris começarem a dobra.",
+    "Flexione para frente dos quadris e deixe as mãos viajarem em direção aos pés sem forçar o alcance.",
+    "Mantenha o movimento controlado ao longo do alcance.",
+    "Segure-se brevemente em uma profundidade confortável e depois levante-se estendendo os quadris."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

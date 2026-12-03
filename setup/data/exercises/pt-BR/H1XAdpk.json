@@ -1,0 +1,37 @@
+{
+  "id": "H1XAdpk",
+  "name": "Rosca bíceps com halteres em posição de V sentado na bola bosu",
+  "originalName": "dumbbell biceps curl v sit on bosu ball",
+  "gifUrl": "https://static.exercisedb.dev/media/H1XAdpk.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em uma bola de bosu com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Pegue um halter em cada mão com as palmas voltadas para frente e os braços retos para baixo ao lado.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "U5INZY6",
+  "name": "Puxada alta unilateral na polia",
+  "originalName": "Cable Single-Arm Pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/U5INZY6.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue um único puxador a uma polia alta.",
+    "Fique de frente para a máquina em uma base estável, com os pés afastados na largura dos ombros.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "YqJw82s",
+  "name": "Supino fechado com barra e pegada invertida",
+  "originalName": "barbell reverse close-grip bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/YqJw82s.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Posicione-se no banco com os pés apoiados no chão e as costas encostadas no banco.",
+    "Segure a barra com uma pegada invertida, mãos largura ombro.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

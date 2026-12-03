@@ -1,0 +1,36 @@
+{
+  "id": "JWjujiY",
+  "name": "Rosca unilateral deitado de bruços com halter",
+  "originalName": "Dumbbell Single-Arm Prone Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/JWjujiY.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um banco reto com um halter em uma mão, com a palma da mão virada para baixo.",
+    "Estenda o braço completamente, deixando-o pendurado em direção ao chão.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

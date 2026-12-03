@@ -1,0 +1,37 @@
+{
+  "id": "w2oRpuH",
+  "name": "Remada sentada alternada na máquina com pegada fechada",
+  "originalName": "Machine Alternating Narrow Grip Seated Row",
+  "gifUrl": "https://static.exercisedb.dev/media/w2oRpuH.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a altura do assento e a posição da placa para garantir o alinhamento adequado.",
+    "Sente-se na máquina com as costas retas e pés esticados na placa.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

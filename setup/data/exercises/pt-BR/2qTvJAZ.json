@@ -1,0 +1,37 @@
+{
+  "id": "2qTvJAZ",
+  "name": "Rosca inversa de punho com barra em pé",
+  "originalName": "barbell standing back wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/2qTvJAZ.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e segure uma barra com as palmas viradas para baixo.",
+    "Descanse na parte de trás das mãos com as mãos viradas para baixo e os dedos apontando para o corpo.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

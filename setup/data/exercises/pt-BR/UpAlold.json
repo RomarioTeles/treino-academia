@@ -1,0 +1,37 @@
+{
+  "id": "UpAlold",
+  "name": "Ponte declinada para trás",
+  "originalName": "rear decline bridge",
+  "gifUrl": "https://static.exercisedb.dev/media/UpAlold.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os pés apoiados no chão e os joelhos flexionados.",
+    "Coloque os braços ao lado com as palmas viradas para baixo.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

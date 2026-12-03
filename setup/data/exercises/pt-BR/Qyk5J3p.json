@@ -1,0 +1,36 @@
+{
+  "id": "Qyk5J3p",
+  "name": "Rosca martelo cruzada com halteres",
+  "originalName": "dumbbell cross body hammer curl",
+  "gifUrl": "https://static.exercisedb.dev/media/Qyk5J3p.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com um halter em cada mão, palmas voltadas para o corpo.",
+    "Mantenha os cotovelos perto do tronco e os braços parados.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Levante cada peso através do tronco em direção ao ombro oposto, mantendo a palma voltada para dentro.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

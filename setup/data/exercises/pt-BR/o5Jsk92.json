@@ -1,0 +1,36 @@
+{
+  "id": "o5Jsk92",
+  "name": "Crucifixo unilateral com halter no banco",
+  "originalName": "Dumbbell Single-Arm Bench Fly",
+  "gifUrl": "https://static.exercisedb.dev/media/o5Jsk92.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco reto com um halter na mão, descansando em cima da coxa.",
+    "Recline-se no banco, mantendo o halter pressionado contra a coxa.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

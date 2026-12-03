@@ -1,0 +1,37 @@
+{
+  "id": "Ca76jUE",
+  "name": "Remada alternada com kettlebell",
+  "originalName": "kettlebell alternating row",
+  "gifUrl": "https://static.exercisedb.dev/media/Ca76jUE.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés, ombro largura, joelhos levemente flexionados, e segure um kettlebell em cada mão com as palmas voltadas para o corpo.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e os músculos abdominais contraídos.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

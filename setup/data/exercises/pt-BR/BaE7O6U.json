@@ -1,0 +1,36 @@
+{
+  "id": "BaE7O6U",
+  "name": "Elevação oblíqua de joelho suspenso",
+  "originalName": "hanging oblique knee raise",
+  "gifUrl": "https://static.exercisedb.dev/media/BaE7O6U.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com os braços estendidos e as palmas das mãos voltadas para a frente.",
+    "Contraia o tronco e levante os joelhos em direção ao peito, torcendo o tronco para o lado enquanto faz isso.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

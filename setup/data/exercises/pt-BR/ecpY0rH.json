@@ -1,0 +1,37 @@
+{
+  "id": "ecpY0rH",
+  "name": "Puxada alta na máquina com pegada invertida",
+  "originalName": "Reverse-Grip Machine Lat Pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/ecpY0rH.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Segure os puxadores com as palmas viradas para cima, logo além da largura dos ombros.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

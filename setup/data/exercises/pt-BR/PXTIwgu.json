@@ -1,0 +1,37 @@
+{
+  "id": "PXTIwgu",
+  "name": "Elevação de braços com pernas retas suspensas",
+  "originalName": "Arm Slingers Hanging Straight-Legs",
+  "gifUrl": "https://static.exercisedb.dev/media/PXTIwgu.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com os braços retos e as pernas para baixo.",
+    "Contraia o tronco e levante as pernas à sua frente até ficarem paralelas ao chão.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

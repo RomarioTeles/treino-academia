@@ -1,0 +1,40 @@
+{
+  "id": "yUdIGNs",
+  "name": "cable rear delt row (stirrups)",
+  "originalName": "cable rear delt row (stirrups)",
+  "gifUrl": "https://static.exercisedb.dev/media/yUdIGNs.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um estribo puxador a uma polia baixa e fique de frente para a máquina.",
+    "Segure o puxador com a mão esquerda e dê um passo para trás com o pé direito, posicionando o corpo em um leve ângulo.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

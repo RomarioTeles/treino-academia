@@ -1,0 +1,38 @@
+{
+  "id": "IeDEXTe",
+  "name": "Elevação de panturrilha com agachamento sentado na máquina de leg press",
+  "originalName": "Machine Seated Squat Calf Raise On Leg Press Machine",
+  "gifUrl": "https://static.exercisedb.dev/media/IeDEXTe.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Mova o assento da perna até que os joelhos permaneçam levemente flexionados no início.",
+    "Sente-se na máquina com as costas contra o encosto e os pés na placa, largura dos ombros.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

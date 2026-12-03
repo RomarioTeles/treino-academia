@@ -1,0 +1,38 @@
+{
+  "id": "FSD6PGL",
+  "name": "Pullover com halteres na bola suíça",
+  "originalName": "dumbbell pullover on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/FSD6PGL.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "LATISSIMO_DO_DORSO"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça e segure um halter com as duas mãos acima do peito, braços estendidos.",
+    "Com controle abaixe o halter atrás da cabeça enquanto mantém os braços retos.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

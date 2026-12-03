@@ -1,0 +1,38 @@
+{
+  "id": "11wrviz",
+  "name": "Limpadores isométricos",
+  "originalName": "isometric wipers",
+  "gifUrl": "https://static.exercisedb.dev/media/11wrviz.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece deitado de costas em um tapete ou banco.",
+    "Estenda os braços diretamente para os lados, perpendicular ao corpo.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Mantenha o tronco contraído enquanto as pernas se movem juntas.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

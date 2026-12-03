@@ -1,0 +1,36 @@
+{
+  "id": "NKJ8o6x",
+  "name": "Inclinação pélvica",
+  "originalName": "pelvic tilt",
+  "gifUrl": "https://static.exercisedb.dev/media/NKJ8o6x.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão.",
+    "Coloque as mãos ao lado.",
+    "Relaxe os ombros e encontre uma posição neutra de partida confortável.",
+    "Role suavemente a pelve para achatar e liberar a lombar através de uma pequena faixa.",
+    "Use um pequeno alcance e evite forçar a parte inferior para o chão.",
+    "Solte a inclinação suavemente e repita sem forçar o alcance."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

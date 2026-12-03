@@ -1,0 +1,38 @@
+{
+  "id": "XeMvLgE",
+  "name": "Serra tico-tico com rolete",
+  "originalName": "roller body saw",
+  "gifUrl": "https://static.exercisedb.dev/media/XeMvLgE.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "ROLO"
+  ],
+  "instructions": [
+    "Comece em uma posição de prancha com os antebraços no rolo e o corpo em linha reta.",
+    "Contraia o tronco e com controle role o rolo para frente, estendendo o corpo o máximo que puder enquanto mantém o controle.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

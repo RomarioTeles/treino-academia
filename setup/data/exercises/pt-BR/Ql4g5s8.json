@@ -1,0 +1,38 @@
+{
+  "id": "Ql4g5s8",
+  "name": "Pulo para a frente.",
+  "originalName": "Forward Lunge",
+  "gifUrl": "https://static.exercisedb.dev/media/Ql4g5s8.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura do quadril e as mãos na cintura.",
+    "Aproxime-se com o pé direito, baixando o corpo para uma posição de afundo.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Dê o passo e flexione os dois joelhos, mantendo o pé da frente apoiado no chão.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

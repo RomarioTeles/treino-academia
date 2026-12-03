@@ -1,0 +1,38 @@
+{
+  "id": "Ha7SZ3y",
+  "name": "Levantamento turco com kettlebell (estilo agachamento)",
+  "originalName": "Kettlebell Turkish Get-Up (Squat Style)",
+  "gifUrl": "https://static.exercisedb.dev/media/Ha7SZ3y.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Comece deitada de costas com as pernas estendidas e a kettlebell segurada na mão direita, braço direito acima do ombro.",
+    "Antes de se mover, flexione o joelho direito e coloque o pé direito no chão, mantendo a perna esquerda estendida.",
+    "Coloque o olhar na carga e empilhe o punho de trabalho acima do ombro.",
+    "Mova-se de mentir para ficar em palcos, observando o peso e mantendo o braço de apoio alinhado.",
+    "Mova-se uma etapa de cada vez em vez de correr do chão para o pé.",
+    "Reverta os mesmos estágios para voltar ao chão, mantendo a carga constante."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

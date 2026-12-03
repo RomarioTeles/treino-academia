@@ -1,0 +1,37 @@
+{
+  "id": "Hj4FOCd",
+  "name": "Pullover declinado com barra e pegada aberta",
+  "originalName": "barbell decline wide-grip pullover",
+  "gifUrl": "https://static.exercisedb.dev/media/Hj4FOCd.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Deite-se em um banco com a cabeça mais baixa que os quadris e os pés seguros.",
+    "Pegue uma barra com pegada aberta e estenda os braços acima do peito.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

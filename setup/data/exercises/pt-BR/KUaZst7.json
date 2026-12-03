@@ -1,0 +1,36 @@
+{
+  "id": "KUaZst7",
+  "name": "Rosca com halteres em posição supina",
+  "originalName": "dumbbell lying supine curl",
+  "gifUrl": "https://static.exercisedb.dev/media/KUaZst7.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite em um banco com um halter em cada mão, palmas viradas para cima e braços retos.",
+    "Com os braços imóveis, expire e flexione os cotovelos para subir os pesos, contraindo os bíceps.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

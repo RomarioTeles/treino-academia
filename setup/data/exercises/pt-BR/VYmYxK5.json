@@ -1,0 +1,38 @@
+{
+  "id": "VYmYxK5",
+  "name": "Desenvolvimento com halter estilo martelo unilateral sobre bola suíça",
+  "originalName": "Dumbbell Single-Arm Hammer Press On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/VYmYxK5.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter em uma mão com sua palma virada para dentro e o cotovelo flexionado em um ângulo de 90 graus.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

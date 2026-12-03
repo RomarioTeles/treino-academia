@@ -1,0 +1,36 @@
+{
+  "id": "5fKX7wi",
+  "name": "Tríceps francês unilateral sentado com halter e pegada invertida",
+  "originalName": "Dumbbell Seated Reverse-Grip Single-Arm Overhead Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/5fKX7wi.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com as costas retas e os pés apoiados no chão.",
+    "Pegue um halter com as palmas viradas para cima e estenda o braço para cima.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços apontados para cima e estenda os cotovelos sem abrir as costelas.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

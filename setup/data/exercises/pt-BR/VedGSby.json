@@ -1,0 +1,37 @@
+{
+  "id": "VedGSby",
+  "name": "Flexão de isquiotibiais em decúbito ventral assistida",
+  "originalName": "assisted prone hamstring",
+  "gifUrl": "https://static.exercisedb.dev/media/VedGSby.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um tapete ou banco com as pernas retas.",
+    "Peça a um parceiro para ajudar ou usar uma faixa elástica para proteger os tornozelos.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha o quadril imóvel enquanto os joelhos flexionam.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

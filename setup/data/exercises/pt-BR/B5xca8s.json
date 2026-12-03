@@ -1,0 +1,38 @@
+{
+  "id": "B5xca8s",
+  "name": "Toque nos pés com as mãos entrelaçadas em movimento circular",
+  "originalName": "Hands Clasped Circular Toe Touch",
+  "gifUrl": "https://static.exercisedb.dev/media/B5xca8s.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e as mãos juntas à frente do peito.",
+    "Flexione levemente os joelhos e incline o tronco à frente a partir do quadril, mantendo a coluna estável.",
+    "Suavize os joelhos e deixe os quadris começarem a dobra.",
+    "Flexione para frente dos quadris e deixe as mãos viajarem em direção aos pés sem forçar o alcance.",
+    "Mantenha o movimento controlado ao longo do alcance.",
+    "Segure-se brevemente em uma profundidade confortável e depois levante-se estendendo os quadris."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

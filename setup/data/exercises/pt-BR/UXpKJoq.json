@@ -1,0 +1,36 @@
+{
+  "id": "UXpKJoq",
+  "name": "Flexão de pernas unilateral deitado na máquina",
+  "originalName": "Machine Lying Two-Single-Leg Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/UXpKJoq.gif",
+  "muscles": {
+    "primary": [
+      "POSTERIOR_DE_COXA"
+    ],
+    "secondary": [
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para caber no corpo e sente nela com as costas contra o encosto.",
+    "Coloque as pernas na alavanca apoio, logo acima dos tornozelos.",
+    "Alinhe os joelhos com a máquina ou com a borda do banco antes de iniciar a flexão.",
+    "Flexione os joelhos para trazer o apoio em sua direção sem tirar o quadril do suporte.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Retorne devagar à posição inicial antes de repetir; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

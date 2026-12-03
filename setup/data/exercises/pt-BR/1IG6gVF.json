@@ -1,0 +1,37 @@
+{
+  "id": "1IG6gVF",
+  "name": "Rotação de tronco deitado de bruços na bola suíça",
+  "originalName": "prone twist on stability ball",
+  "gifUrl": "https://static.exercisedb.dev/media/1IG6gVF.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Comece deitado de bruços em uma bola suíça com os pés afastados na largura dos ombros e os dedos dos pés tocando o chão.",
+    "Coloque as mãos atrás da cabeça ou cruze-as sobre o peito.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

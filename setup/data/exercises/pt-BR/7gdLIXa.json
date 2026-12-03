@@ -1,0 +1,37 @@
+{
+  "id": "7gdLIXa",
+  "name": "Supino martelo com halteres deitado",
+  "originalName": "dumbbell lying hammer press",
+  "gifUrl": "https://static.exercisedb.dev/media/7gdLIXa.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deitado em um banco com um halter em cada mão, palmas viradas uma para a outra e braços estendidos para cima.",
+    "Antes de se mover, abaixe os halteres para os lados do peito, mantendo os cotovelos em um ângulo de 90 graus.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

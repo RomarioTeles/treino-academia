@@ -1,0 +1,37 @@
+{
+  "id": "2zNKRUB",
+  "name": "Rotações de punho",
+  "originalName": "wrist circles",
+  "gifUrl": "https://static.exercisedb.dev/media/2zNKRUB.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "MAOS",
+      "PUNHOS"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Levante os braços bem à sua frente.",
+    "Feche as mãos nos punhos.",
+    "Relaxe o membro acima da articulação que você está circulando.",
+    "Circule a articulação lentamente em uma direção e depois inverta o círculo sem forçar o alcance.",
+    "Mantenha o resto do membro parado enquanto a articulação rastreia cada círculo.",
+    "Mude para o outro lado depois de completar as duas direções."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

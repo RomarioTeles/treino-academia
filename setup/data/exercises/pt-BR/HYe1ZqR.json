@@ -1,0 +1,37 @@
+{
+  "id": "HYe1ZqR",
+  "name": "Crucifixo inclinado com halteres na bola suíça",
+  "originalName": "dumbbell incline fly on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/HYe1ZqR.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Sente-se em uma bola suíça e role para frente até que sua parte superior esteja descansando no banco inclinado.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

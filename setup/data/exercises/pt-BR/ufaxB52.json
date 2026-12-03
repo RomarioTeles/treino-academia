@@ -1,0 +1,37 @@
+{
+  "id": "ufaxB52",
+  "name": "Flexão de braço fechada com elástico",
+  "originalName": "band close-grip push-up",
+  "gifUrl": "https://static.exercisedb.dev/media/ufaxB52.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Coloque uma faixa elástica ao redor dos braços, logo acima dos cotovelos.",
+    "Coloque as mãos sob os ombros e o corpo em linha reta da cabeça para calcanhares.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Flexione os cotovelos para descer o peito, mantendo o corpo alinhado.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

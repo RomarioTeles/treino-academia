@@ -1,0 +1,37 @@
+{
+  "id": "UDm6cGl",
+  "name": "Supino com kettlebell em movimento de gangorra",
+  "originalName": "kettlebell seesaw press",
+  "gifUrl": "https://static.exercisedb.dev/media/UDm6cGl.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um kettlebell em cada mão na altura dos ombros.",
+    "Antes de se mover, pressione um kettlebell acima enquanto mantém o outro kettlebell na altura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

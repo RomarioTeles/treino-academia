@@ -1,0 +1,37 @@
+{
+  "id": "O2K9Vb5",
+  "name": "Flexão de tríceps com pegada aberta nas barras paralelas altas",
+  "originalName": "wide-grip chest dip on high parallel bars",
+  "gifUrl": "https://static.exercisedb.dev/media/O2K9Vb5.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione-se nas barras paralelas com os braços retos e o corpo suspenso no ar.",
+    "Incline levemente para a frente e abaixe o corpo flexionando os cotovelos até o peito estar acima das barras.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

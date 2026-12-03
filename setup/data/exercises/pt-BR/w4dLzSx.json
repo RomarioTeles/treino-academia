@@ -1,0 +1,37 @@
+{
+  "id": "w4dLzSx",
+  "name": "Crucifixo declinado unilateral na polia",
+  "originalName": "Cable Single-Arm Decline Chest Fly",
+  "gifUrl": "https://static.exercisedb.dev/media/w4dLzSx.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um D-puxador a uma polia baixa e posicione o banco para um ângulo de declínio.",
+    "Vá para o banco com a cabeça na direção da máquina e pegue o puxador com a mão direita.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

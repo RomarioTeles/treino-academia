@@ -1,0 +1,37 @@
+{
+  "id": "7R4NIjL",
+  "name": "Extensão de tríceps assistida em pé com toalha",
+  "originalName": "assisted standing triceps extension (with towel)",
+  "gifUrl": "https://static.exercisedb.dev/media/7R4NIjL.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "ASSISTIDO",
+    "TOALHA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma toalha com as duas mãos atrás da cabeça.",
+    "Mantenha os cotovelos perto das orelhas e os braços parados.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

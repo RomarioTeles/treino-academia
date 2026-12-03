@@ -1,0 +1,37 @@
+{
+  "id": "CFN9P8G",
+  "name": "Rosca testa com barra EZ na bola suíça",
+  "originalName": "EZ-Bar French Press On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/CFN9P8G.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_EZ",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça e segure uma barra EZ com as palmas viradas para baixo.",
+    "Levante os braços e mantenha os cotovelos perto da cabeça.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Flexione os cotovelos para baixar a barra atrás da cabeça, enquanto os braços ficam parados.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Endireite os cotovelos para trazer a barra para cima, e comece a próxima repetição controlada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

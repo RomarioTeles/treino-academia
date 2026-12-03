@@ -1,0 +1,39 @@
+{
+  "id": "e1e76I2",
+  "name": "Pular corda",
+  "originalName": "jump rope",
+  "gifUrl": "https://static.exercisedb.dev/media/e1e76I2.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "PANTURRILHAS",
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "CORDA"
+  ],
+  "instructions": [
+    "Segure os puxadores da corda de salto com as mãos, palmas voltadas para dentro.",
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Flexione levemente os quadris e os joelhos para preparar o salto.",
+    "Prepare as pernas com uma leve flexão, impulsione o corpo contra o chão e aterrisse suavemente.",
+    "Aterrisse com os quadris e os joelhos flexionados e deixe os pés absorverem o impacto.",
+    "Amorteça a aterrissagem com os quadris e os joelhos antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1ZFqTDN",
+  "name": "Abdominal bicicleta",
+  "originalName": "Bicycle Crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/1ZFqTDN.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com as mãos atrás da cabeça.",
+    "Antes de se mover, levante as pernas do chão e flexione os joelhos em um ângulo de 90 graus.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Traga um cotovelo para o joelho oposto enquanto a outra perna se estende; mude de lado em um ritmo constante.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

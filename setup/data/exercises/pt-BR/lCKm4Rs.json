@@ -1,0 +1,37 @@
+{
+  "id": "lCKm4Rs",
+  "name": "Elevação unilateral na bola suíça",
+  "originalName": "Exercise Ball Prsingle-Leg Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/lCKm4Rs.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "ABDOMINAIS",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Coloque-se de bruços em um tapete com as pernas estendidas e os dedos dos pés descansando em cima da bola suíça.",
+    "Coloque as mãos no chão, largura dos ombros e contraia os músculos do tronco.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

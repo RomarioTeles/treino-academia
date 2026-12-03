@@ -1,0 +1,36 @@
+{
+  "id": "NJzBsGJ",
+  "name": "Encolhimento de ombros com halteres",
+  "originalName": "dumbbell shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/NJzBsGJ.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em cada mão com as palmas viradas para o corpo.",
+    "Mantenha os braços retos e deixe os halteres pendurados ao lado.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Suba e desça na vertical, sem girar os ombros.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

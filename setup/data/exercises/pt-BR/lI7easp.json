@@ -1,0 +1,39 @@
+{
+  "id": "lI7easp",
+  "name": "Pullover com halteres e extensão de quadril na bola suíça",
+  "originalName": "dumbbell pullover hip extension on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/lI7easp.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e o halter descansando nas coxas.",
+    "Com controle caminhe os pés para frente, rolando a bola suíça pelas costas até que a cabeça, pescoço e parte superior das costas sejam apoiadas na bola.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

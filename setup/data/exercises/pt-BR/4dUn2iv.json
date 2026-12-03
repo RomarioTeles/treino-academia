@@ -1,0 +1,36 @@
+{
+  "id": "4dUn2iv",
+  "name": "Rosca em pé com barra e pegada fechada",
+  "originalName": "Barbell Standing Close-Grip Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/4dUn2iv.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés largos e segure uma barra com as palmas viradas para cima, mãos juntas.",
+    "Mantenha os cotovelos perto do tronco e os braços parados durante o movimento.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

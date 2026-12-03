@@ -1,0 +1,37 @@
+{
+  "id": "LL1UiTX",
+  "name": "Supino inclinado com halter em movimento de martelo unilateral",
+  "originalName": "Dumbbell Incline Single-Arm Hammer Press",
+  "gifUrl": "https://static.exercisedb.dev/media/LL1UiTX.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com um halter na mão, descansando na coxa.",
+    "Recline-se no banco e use a coxa para ajudar a elevar o halter até a altura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

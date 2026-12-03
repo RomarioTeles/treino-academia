@@ -1,0 +1,36 @@
+{
+  "id": "XFc3vpY",
+  "name": "Rosca bíceps sentado com elástico",
+  "originalName": "Band Seated Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/XFc3vpY.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em uma cadeira ou banco com as costas retas e os pés apoiados no chão.",
+    "Segure a faixa elástica com as palmas viradas para cima, e braços estendidos para baixo pelos lados.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

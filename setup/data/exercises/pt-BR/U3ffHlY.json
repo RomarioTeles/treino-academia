@@ -1,0 +1,36 @@
+{
+  "id": "U3ffHlY",
+  "name": "Extensão de tríceps deitado na polia com corda no chão",
+  "originalName": "Cable Rope Lying On Floor Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/U3ffHlY.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Coloque a corda puxador na posição mais baixa da polia.",
+    "Posicione-se no chão virado para cima, com a cabeça na direção da polia.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

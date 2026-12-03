@@ -1,0 +1,37 @@
+{
+  "id": "WCAvOfC",
+  "name": "Toque nos dedos dos pés de lado a lado",
+  "originalName": "Side-To-Side Toe Touch",
+  "gifUrl": "https://static.exercisedb.dev/media/WCAvOfC.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e os braços estendidos para os lados.",
+    "Dobre a cintura para a direita, estendendo a mão direita para o pé direito, mantendo a mão esquerda estendida para o lado.",
+    "Suavize os joelhos e deixe os quadris começarem a dobra.",
+    "Flexione para frente dos quadris e deixe as mãos viajarem em direção aos pés sem forçar o alcance.",
+    "Mantenha o movimento controlado ao longo do alcance.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

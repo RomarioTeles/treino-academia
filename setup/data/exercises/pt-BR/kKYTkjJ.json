@@ -1,0 +1,38 @@
+{
+  "id": "kKYTkjJ",
+  "name": "Rotação da parte inferior do corpo em decúbito ventral unilateral na bola suíça",
+  "originalName": "Exercise Ball Single-Leg Prone Lower Body Rotation",
+  "gifUrl": "https://static.exercisedb.dev/media/kKYTkjJ.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Posicione-se de frente para baixo na bola suíça com os quadris descansando na bola e as pernas estendidas atrás de você.",
+    "Coloque as mãos no chão à sua frente para apoio.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Volte ao centro antes de girar para o outro lado; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

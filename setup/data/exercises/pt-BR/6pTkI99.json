@@ -1,0 +1,38 @@
+{
+  "id": "6pTkI99",
+  "name": "Levantamento olímpico unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Snatch",
+  "gifUrl": "https://static.exercisedb.dev/media/6pTkI99.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter com as mãos viradas para baixo.",
+    "Flexione os joelhos levemente e incline o tronco à frente a partir do quadril, com a coluna firme e o peito para cima.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

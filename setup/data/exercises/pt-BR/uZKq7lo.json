@@ -1,0 +1,40 @@
+{
+  "id": "uZKq7lo",
+  "name": "forward jump",
+  "originalName": "forward jump",
+  "gifUrl": "https://static.exercisedb.dev/media/uZKq7lo.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "PANTURRILHAS",
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros.",
+    "Antes de se mover, flexione os joelhos e abaixe o corpo em uma posição de agachamento.",
+    "Flexione levemente os quadris e os joelhos para preparar o salto.",
+    "Prepare as pernas com uma leve flexão, impulsione o corpo contra o chão e aterrisse suavemente.",
+    "Aterrisse com os quadris e os joelhos flexionados e deixe os pés absorverem o impacto.",
+    "Amorteça a aterrissagem com os quadris e os joelhos antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

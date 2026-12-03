@@ -1,0 +1,38 @@
+{
+  "id": "yn8yg1r",
+  "name": "Agachamento goblet com halteres",
+  "originalName": "dumbbell goblet squat",
+  "gifUrl": "https://static.exercisedb.dev/media/yn8yg1r.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter verticalmente contra o peito com as duas mãos.",
+    "Com o peito para cima e os músculos abdominais contraídos, abaixe o corpo para baixo em uma posição de agachamento empurrando os quadris para trás e flexionando os joelhos.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

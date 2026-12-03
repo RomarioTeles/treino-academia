@@ -1,0 +1,37 @@
+{
+  "id": "641mIfk",
+  "name": "Supino inclinado com barra em pegada invertida",
+  "originalName": "barbell incline reverse-grip press",
+  "gifUrl": "https://static.exercisedb.dev/media/641mIfk.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Ajuste a inclinação do banco para aproximadamente 45 graus.",
+    "Recline-se no banco e segure a barra com uma pegada invertida, mãos além da largura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

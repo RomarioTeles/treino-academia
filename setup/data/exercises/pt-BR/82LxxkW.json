@@ -1,0 +1,37 @@
+{
+  "id": "82LxxkW",
+  "name": "Rosca de punho com barra",
+  "originalName": "barbell wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/82LxxkW.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "BRAQUIAL"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão; os antebraços descansando nas coxas, segurando uma barra com as palmas viradas para cima.",
+    "Deixe a barra rolar até os dedos, mantendo os punhos retos.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

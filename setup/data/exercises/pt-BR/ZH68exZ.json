@@ -1,0 +1,38 @@
+{
+  "id": "ZH68exZ",
+  "name": "Puxada para baixo com as mãos para trás com elástico fixo",
+  "originalName": "band fixed back underhand pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/ZH68exZ.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Ligue a faixa elástica a um ponto de ancoragem acima da cabeça.",
+    "Fique de frente para o ponto de ancoragem em uma base estável, com os pés afastados na largura dos ombros.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

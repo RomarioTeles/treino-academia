@@ -1,0 +1,37 @@
+{
+  "id": "3tAXPQ6",
+  "name": "Rosca inversa de punho com halter sobre o banco",
+  "originalName": "dumbbell over bench reverse wrist curl",
+  "gifUrl": "https://static.exercisedb.dev/media/3tAXPQ6.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "BRAQUIAL"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, segure um halter em cada mão, palmas viradas para baixo.",
+    "Apoie os antebraços no banco enquanto deixa os punhos livres além de sua borda.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

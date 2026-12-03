@@ -1,0 +1,37 @@
+{
+  "id": "Mz6lLcW",
+  "name": "Afundo com rosca bíceps com halteres",
+  "originalName": "Dumbbell Lunge With Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/Mz6lLcW.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas voltadas para frente.",
+    "Aproxime-se com o pé direito, baixando o corpo para uma posição de afundo. O joelho direito deve ser dobrado em um ângulo de 90 graus e o joelho esquerdo deve estar pairando sobre o chão.",
+    "Posicione os pés afastados o suficiente para manter o equilíbrio antes de flexionar qualquer um dos joelhos.",
+    "Dê o passo e flexione os dois joelhos, mantendo o pé da frente apoiado no chão.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

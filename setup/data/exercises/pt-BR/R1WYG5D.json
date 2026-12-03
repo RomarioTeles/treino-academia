@@ -1,0 +1,37 @@
+{
+  "id": "R1WYG5D",
+  "name": "Abdominal reverso suspenso",
+  "originalName": "suspended reverse crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/R1WYG5D.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL",
+    "FITAS_DE_SUSPENSAO"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com os braços estendidos e as palmas das mãos voltadas para a frente.",
+    "Contraia o tronco e levante os joelhos em direção ao peito, levantando a pelve em direção à caixa torácica.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Aproxime a caixa torácica da pelve, deixando que os abdominais movam o tronco.",
+    "Deixe um pequeno espaço entre o queixo e o peito; concentre o movimento no tronco.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

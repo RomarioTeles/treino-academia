@@ -1,0 +1,38 @@
+{
+  "id": "aXcUyKb",
+  "name": "Arremesso de kettlebell unilateral",
+  "originalName": "Kettlebell Single-Arm Snatch",
+  "gifUrl": "https://static.exercisedb.dev/media/aXcUyKb.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ANTEBRACOS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um kettlebell em uma mão entre as pernas.",
+    "Flexione os joelhos ligeiramente e incline o tronco à frente a partir do quadril, baixando o kettlebell em direção ao chão.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

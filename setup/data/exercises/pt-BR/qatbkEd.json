@@ -1,0 +1,38 @@
+{
+  "id": "qatbkEd",
+  "name": "cable side bend crunch (bosu ball)",
+  "originalName": "cable side bend crunch (bosu ball)",
+  "gifUrl": "https://static.exercisedb.dev/media/qatbkEd.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um puxador em uma mão.",
+    "Coloque a outra mão no quadril.",
+    "Fique em pé ou sentado com a coluna ereta e a pelve voltada para a frente.",
+    "Incline o tronco lateralmente pela cintura sem girar nem deslocar o quadril.",
+    "Deixe o lado do tronco trabalhar, não torça ou mude os quadris.",
+    "Retorne pela mesma trajetória em ritmo controlado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

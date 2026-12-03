@@ -1,0 +1,36 @@
+{
+  "id": "NfP83rA",
+  "name": "Extensão alternada com halter deitado",
+  "originalName": "dumbbell lying alternate extension",
+  "gifUrl": "https://static.exercisedb.dev/media/NfP83rA.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deitado em um banco com um halter em cada mão, palmas viradas uma para a outra.",
+    "Estenda os braços sobre o peito, mantendo uma leve flexão dos cotovelos.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

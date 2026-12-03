@@ -1,0 +1,37 @@
+{
+  "id": "bZq4bwK",
+  "name": "Mergulho para tríceps com carga",
+  "originalName": "Weighted Triceps Dips",
+  "gifUrl": "https://static.exercisedb.dev/media/bZq4bwK.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Sente-se na borda de um banco ou cadeira com as mãos segurando a borda ao lado dos quadris.",
+    "Tire o quadril da frente do banco com as pernas estendidas à sua frente.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

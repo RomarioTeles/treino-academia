@@ -1,0 +1,38 @@
+{
+  "id": "2DxtqHL",
+  "name": "Levantamento terra lateral unilateral com barra",
+  "originalName": "Barbell Single-Arm Side Deadlift",
+  "gifUrl": "https://static.exercisedb.dev/media/2DxtqHL.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando uma barra com as palmas viradas para baixo.",
+    "Mantenha a coluna em uma posição neutra confortável e os músculos abdominais contraídos.",
+    "Destrave os joelhos e contraia o abdômen antes de levar o quadril para trás.",
+    "Leve o quadril para trás mantendo a carga próxima ao corpo e a coluna estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Projete o quadril à frente para ficar ereto, sem inclinar o tronco para trás no final; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cWemPG8",
+  "name": "Rosca martelo inclinada deitado de bruços com halteres",
+  "originalName": "dumbbell prone incline hammer curl",
+  "gifUrl": "https://static.exercisedb.dev/media/cWemPG8.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione o banco para uma inclinação de 45 graus.",
+    "Posicione-se de bruços no banco com um halter em cada mão, palmas viradas uma para a outra.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

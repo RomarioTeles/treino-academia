@@ -1,0 +1,38 @@
+{
+  "id": "27NNGFr",
+  "name": "Crucifixo inclinado na polia na bola suíça",
+  "originalName": "cable incline fly (on stability ball)",
+  "gifUrl": "https://static.exercisedb.dev/media/27NNGFr.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Prepare uma bola suíça em um ângulo inclinado.",
+    "Conecte os puxadores às polias de uma polia.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Com os cotovelos levemente flexionados, aproxime os braços em um arco amplo.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

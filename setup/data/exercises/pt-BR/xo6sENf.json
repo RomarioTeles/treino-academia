@@ -1,0 +1,38 @@
+{
+  "id": "xo6sENf",
+  "name": "Elevação de panturrilha na bola suíça na parede",
+  "originalName": "exercise ball on the wall calf raise",
+  "gifUrl": "https://static.exercisedb.dev/media/xo6sENf.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Fique de costas contra uma parede e coloque uma bola suíça entre as costas e a parede.",
+    "Posicione os pés afastados na largura dos ombros, com os dedos apontando para frente.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

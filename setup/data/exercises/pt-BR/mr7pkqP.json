@@ -1,0 +1,43 @@
+{
+  "id": "mr7pkqP",
+  "name": "jack burpee",
+  "originalName": "jack burpee",
+  "gifUrl": "https://static.exercisedb.dev/media/mr7pkqP.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS",
+      "DELTOIDE",
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em pé com os pés afastados na largura dos ombros.",
+    "Antes de se mover, abaixe o corpo em uma posição de agachamento, colocando as mãos no chão à sua frente.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Mova-se em um ritmo constante, mantendo o movimento suave e a respiração estável.",
+    "Mantenha o padrão do movimento consistente à medida que a velocidade aumenta.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

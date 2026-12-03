@@ -1,0 +1,41 @@
+{
+  "id": "pM07UxU",
+  "name": "kipping muscle up",
+  "originalName": "kipping muscle up",
+  "gifUrl": "https://static.exercisedb.dev/media/pM07UxU.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS",
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece pendurado em uma barra fixa com palmas viradas para baixo, mãos além da largura dos ombros.",
+    "Contraia o tronco e use um movimento de balanço para gerar impulso.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

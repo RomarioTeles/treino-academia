@@ -1,0 +1,37 @@
+{
+  "id": "OYFhXVD",
+  "name": "Barra fixa com pegada aberta e movimento para trás",
+  "originalName": "Wide-Grip Rear Pull-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/OYFhXVD.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Segure a barra fixa com um grande pegada pronada, mãos além da largura dos ombros.",
+    "Pendure-se em barra com os braços retos e o corpo reto.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe com controle, mantendo a cabeça neutra e os cotovelos se movendo para baixo ao lado do tronco.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

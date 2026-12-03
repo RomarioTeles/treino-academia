@@ -1,0 +1,37 @@
+{
+  "id": "J74XlNf",
+  "name": "Rosca bíceps alternada sentado com halteres na bola suíça",
+  "originalName": "Dumbbell Alternating Seated Biceps Curl On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/J74XlNf.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter em cada mão com as palmas voltadas para frente e os braços retos.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

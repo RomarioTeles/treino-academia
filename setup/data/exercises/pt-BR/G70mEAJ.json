@@ -1,0 +1,37 @@
+{
+  "id": "G70mEAJ",
+  "name": "Barra fixa (pegada paralela fechada)",
+  "originalName": "chin-ups (narrow parallel grip)",
+  "gifUrl": "https://static.exercisedb.dev/media/G70mEAJ.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com uma estreita pegada neutra, palmas voltadas para você.",
+    "Enrole os músculos das costas e puxe o corpo até a barra, mantendo os cotovelos perto do corpo.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

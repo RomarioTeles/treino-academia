@@ -1,0 +1,37 @@
+{
+  "id": "c8f5cSY",
+  "name": "Adução de quadril deitado de lado",
+  "originalName": "Side-Lying Hip Adduction",
+  "gifUrl": "https://static.exercisedb.dev/media/c8f5cSY.gif",
+  "muscles": {
+    "primary": [
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Posicione-se do lado com as pernas retas e sobrepostas.",
+    "Coloque o braço embaixo da cabeça para apoio.",
+    "Alinhe a pelve de frente antes de mover a perna que trabalha.",
+    "Atraia a perna para dentro contra a resistência sem se inclinar de lado.",
+    "Mova-se apenas até que a pelve possa permanecer estável.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

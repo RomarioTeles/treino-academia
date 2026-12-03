@@ -1,0 +1,39 @@
+{
+  "id": "FY3UdNT",
+  "name": "Elevação de panturrilha na parede com bola suíça (bola de tênis entre os tornozelos)",
+  "originalName": "exercise ball on the wall calf raise (tennis ball between ankles)",
+  "gifUrl": "https://static.exercisedb.dev/media/FY3UdNT.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA",
+    "BOLA_DE_TENIS"
+  ],
+  "instructions": [
+    "De frente para a parede de uma posição estável com os pés afastados na largura dos ombros.",
+    "Coloque uma bola suíça entre a parede e as costas.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "H9y3Dkr",
+  "name": "Rosca na polia no banco inclinado",
+  "originalName": "Cable Two-Arm Curl On Incline Bench",
+  "gifUrl": "https://static.exercisedb.dev/media/H9y3Dkr.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em um banco inclinado com as costas contra o apoio e os pés apoiados no chão.",
+    "Segure os puxadores com as palmas viradas para cima, e os braços retos.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

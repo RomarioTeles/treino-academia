@@ -1,0 +1,39 @@
+{
+  "id": "ykHcWme",
+  "name": "sled calf press on leg press",
+  "originalName": "sled calf press on leg press",
+  "gifUrl": "https://static.exercisedb.dev/media/ykHcWme.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_TRENO"
+  ],
+  "instructions": [
+    "Posicione o assento da máquina de pressão para que os joelhos fiquem levemente flexionados quando os pés estiverem no trenó.",
+    "Posicione os pés afastados na largura dos ombros no trenó, com os dedos apontando para frente.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

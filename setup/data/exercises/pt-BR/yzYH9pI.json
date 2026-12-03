@@ -1,0 +1,39 @@
+{
+  "id": "yzYH9pI",
+  "name": "barbell palms down wrist curl over a bench",
+  "originalName": "barbell palms down wrist curl over a bench",
+  "gifUrl": "https://static.exercisedb.dev/media/yzYH9pI.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "BRAQUIAL"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, os antebraços descansando nas coxas, palmas viradas para baixo.",
+    "Pegue uma barra com palmas viradas para baixo, mãos com largura de ombro.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "e4ojVhP",
+  "name": "Rosca bíceps com halteres e pegada invertida",
+  "originalName": "Dumbbell Reverse-Grip Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/e4ojVhP.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com um halter em cada mão, palmas viradas para baixo e braços retos.",
+    "Com os braços imóveis, expire e flexione os cotovelos para subir os pesos, contraindo os bíceps.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para subir o peso com as palmas voltadas para baixo, mantendo os cotovelos próximos ao corpo e o tronco imóvel.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

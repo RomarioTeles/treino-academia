@@ -1,0 +1,40 @@
+{
+  "id": "9c6T1YX",
+  "name": "Ponte – alpinista (cruzando o corpo)",
+  "originalName": "bridge - mountain climber (cross body)",
+  "gifUrl": "https://static.exercisedb.dev/media/9c6T1YX.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em posição de prancha alta, com as mãos logo abaixo dos ombros e o corpo em linha reta.",
+    "Contraia o tronco e levante o pé direito do chão, trazendo o joelho direito para o cotovelo esquerdo.",
+    "Contraia levemente o tronco antes de mover um braço ou uma perna.",
+    "Mexa o braço ou a perna enquanto mantém o tronco estável e a respiração uniforme.",
+    "Não deixe a pelve balançar enquanto o braço ou a perna se move.",
+    "Reajuste a postura antes de trocar de lado ou iniciar a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "A9qxk2F",
+  "name": "Flexão de arqueiro",
+  "originalName": "archer push up",
+  "gifUrl": "https://static.exercisedb.dev/media/A9qxk2F.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece com as mãos além da largura dos ombros.",
+    "Estenda um braço direto para o lado, paralelo ao chão.",
+    "Contraia o abdômen e os glúteos para que ombros, quadris e tornozelos se movam juntos.",
+    "Vire para uma mão e flexione o cotovelo enquanto o outro braço se endireita para o lado.",
+    "Mantenha a cabeça alinhada com a coluna enquanto os cotovelos flexionam.",
+    "Empurre de volta até os braços ficarem estendidos, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

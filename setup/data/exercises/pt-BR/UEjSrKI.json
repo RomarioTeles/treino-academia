@@ -1,0 +1,36 @@
+{
+  "id": "UEjSrKI",
+  "name": "Rotação de tronco sentado na polia",
+  "originalName": "cable seated twist",
+  "gifUrl": "https://static.exercisedb.dev/media/UEjSrKI.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em uma polia com os pés apoiados no chão e os joelhos levemente flexionados.",
+    "Segure o puxador com as duas mãos e estenda os braços à sua frente.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

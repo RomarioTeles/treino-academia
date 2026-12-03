@@ -1,0 +1,37 @@
+{
+  "id": "bOOdeyc",
+  "name": "Elevação de panturrilha sentado na máquina",
+  "originalName": "Machine Seated Calf Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/bOOdeyc.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "SOLEO",
+      "ESTABILIZADORES_DO_TORNOZELO"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a altura do assento para que os joelhos sejam levemente flexionados e os pés estejam achatados na placa.",
+    "Coloque os dedos na placa com os calcanhares pendurados na borda.",
+    "Deixe os tornozelos se moverem livremente enquanto o resto do corpo permanece imóvel.",
+    "Suba na ponta dos pés, elevando os calcanhares o máximo possível sem balançar.",
+    "Faça uma pausa no alto sem virar os tornozelos para fora.",
+    "Abaixe os calcanhares em ritmo controlado antes de subir novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

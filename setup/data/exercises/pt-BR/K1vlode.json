@@ -1,0 +1,37 @@
+{
+  "id": "K1vlode",
+  "name": "Flexão de tríceps com peso em barras paralelas altas",
+  "originalName": "weighted triceps dip on high parallel bars",
+  "gifUrl": "https://static.exercisedb.dev/media/K1vlode.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Coloque-se entre duas barras paralelas com as mãos agarrando as barras e os braços retos.",
+    "Antes de se mover, flexione os cotovelos e abaixe o corpo até que os braços estejam paralelos ao chão.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

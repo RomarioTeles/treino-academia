@@ -1,0 +1,37 @@
+{
+  "id": "mym4hJo",
+  "name": "Pronação deitado com halter",
+  "originalName": "dumbbell lying pronation",
+  "gifUrl": "https://static.exercisedb.dev/media/mym4hJo.gif",
+  "muscles": {
+    "primary": [
+      "ANTEBRACOS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ANTEBRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Deite-se em um banco com o peito virado para baixo e os braços estendidos para baixo, segurando um halter em cada mão.",
+    "Antes de se mover, gire as palmas para que estejam viradas para cima.",
+    "Mantenha os cotovelos relaxados para que os músculos menores da mão ou do antebraço assumam a carga.",
+    "Movimente os punhos ou os dedos enquanto os antebraços permanecem apoiados e imóveis.",
+    "Use uma amplitude pequena e suave, sem balançar os cotovelos.",
+    "Retorne devagar à posição inicial sem deixar a carga escapar das mãos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

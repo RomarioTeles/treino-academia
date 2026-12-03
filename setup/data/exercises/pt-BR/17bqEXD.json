@@ -1,0 +1,36 @@
+{
+  "id": "17bqEXD",
+  "name": "Alongamento de panturrilha sentado",
+  "originalName": "Seated Calf Stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/17bqEXD.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se na borda de uma cadeira ou banco com os pés apoiados no chão.",
+    "Estenda uma perna à sua frente, mantendo o calcanhar no chão.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Aliviem o calcanhar e mudem até que a panturrilha se estenda; mantenham o pé apontado para frente.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

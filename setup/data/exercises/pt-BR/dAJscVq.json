@@ -1,0 +1,37 @@
+{
+  "id": "dAJscVq",
+  "name": "Remada na polia no banco inclinado",
+  "originalName": "cable incline bench row",
+  "gifUrl": "https://static.exercisedb.dev/media/dAJscVq.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Prepare um banco inclinado em um ângulo de 45 graus e coloque um puxador na polia baixa.",
+    "Sente-se no banco de frente para a polia com os pés apoiados no chão e os joelhos levemente flexionados.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

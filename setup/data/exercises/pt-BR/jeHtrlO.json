@@ -1,0 +1,37 @@
+{
+  "id": "jeHtrlO",
+  "name": "Supino com medicine ball com uma repetição",
+  "originalName": "medicine ball chest push single response",
+  "gifUrl": "https://static.exercisedb.dev/media/jeHtrlO.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "MEDICINE_BALL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando a medicine ball ao nível do peito.",
+    "Levante os braços para frente, empurrando a medicine ball para longe do peito.",
+    "Adote uma base firme e deixe espaço livre suficiente para a trajetória da bola.",
+    "Lance a bola com força, usando os braços e o tronco em conjunto; pegue-a ou recolha-a antes de se reposicionar.",
+    "Siga com todo o corpo enquanto mantém o controle da aterrissagem ou captura.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

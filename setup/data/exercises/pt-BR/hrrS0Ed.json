@@ -1,0 +1,37 @@
+{
+  "id": "hrrS0Ed",
+  "name": "Elevação lateral sentado com halteres",
+  "originalName": "dumbbell seated lateral raise",
+  "gifUrl": "https://static.exercisedb.dev/media/hrrS0Ed.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, um halter em cada mão, descansando nas coxas.",
+    "Mantenha a coluna em uma posição neutra confortável e os músculos abdominais contraídos.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

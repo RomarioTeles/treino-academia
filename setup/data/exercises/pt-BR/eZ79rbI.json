@@ -1,0 +1,38 @@
+{
+  "id": "eZ79rbI",
+  "name": "Remada para deltóide posterior ajoelhado na polia (com corda)",
+  "originalName": "Cable Kneeling Rear Delt Row (With Rope)",
+  "gifUrl": "https://static.exercisedb.dev/media/eZ79rbI.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ROMBOIDES",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma corda puxador a uma polia baixa e ajoelhe-se de frente para a máquina.",
+    "Segure a corda com uma pegada neutra (palmas viradas uma para a outra) e estenda os braços completamente à sua frente.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

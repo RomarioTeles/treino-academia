@@ -1,0 +1,36 @@
+{
+  "id": "CQHoDm0",
+  "name": "Extensão de tríceps declinada com barra EZ",
+  "originalName": "EZ-Bar Decline Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/CQHoDm0.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_EZ"
+  ],
+  "instructions": [
+    "Deite-se em um banco com a cabeça mais baixa que os pés e os pés seguros.",
+    "Pegue a barra EZ com as palmas viradas para baixo, mãos de largura dos ombros.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

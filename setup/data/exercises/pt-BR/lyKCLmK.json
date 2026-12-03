@@ -1,0 +1,36 @@
+{
+  "id": "lyKCLmK",
+  "name": "Rosca concentrada sentado com halteres e pegada invertida",
+  "originalName": "Dumbbell Seated Reverse-Grip Concentration Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/lyKCLmK.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se com os dois pés apoiados no chão e segure um halter com a palma virada para baixo.",
+    "Coloque o cotovelo no interior da coxa, logo acima do joelho.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Levante o halter com a palma da mão virada para baixo enquanto o braço fica contraído contra a coxa interna.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

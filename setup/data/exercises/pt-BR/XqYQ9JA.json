@@ -1,0 +1,36 @@
+{
+  "id": "XqYQ9JA",
+  "name": "Rosca martelo unilateral deitado de bruços com halter",
+  "originalName": "Dumbbell Single-Arm Prone Hammer Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/XqYQ9JA.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se de bruços em um banco reto com um halter em uma mão, palma virada para o corpo e braço reto.",
+    "Mantenha o braço parado e levante o halter em direção ao ombro, contraindo os bíceps.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

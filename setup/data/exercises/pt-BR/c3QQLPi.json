@@ -1,0 +1,37 @@
+{
+  "id": "c3QQLPi",
+  "name": "Tração traseira por cabo",
+  "originalName": "cable rear drive",
+  "gifUrl": "https://static.exercisedb.dev/media/c3QQLPi.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um puxador a uma polia baixa e fique longe da máquina.",
+    "Segure o puxador com as palmas viradas para baixo e estenda os braços bem à sua frente.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

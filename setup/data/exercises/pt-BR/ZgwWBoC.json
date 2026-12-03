@@ -1,0 +1,38 @@
+{
+  "id": "ZgwWBoC",
+  "name": "Remo de caiaque cable thibaudeau",
+  "originalName": "cable thibaudeau kayak row",
+  "gifUrl": "https://static.exercisedb.dev/media/ZgwWBoC.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "DELTOIDE_POSTERIOR"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Conecte um puxador a uma polia baixa e sente-se de frente para a máquina com os pés apoiados no chão.",
+    "Segure o puxador com a mão direita e estenda o braço completamente, mantendo uma leve dobra no cotovelo.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Leve os cotovelos para trás sem dar trancos com o tronco.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

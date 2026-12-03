@@ -1,0 +1,38 @@
+{
+  "id": "nqs5HGV",
+  "name": "Agachamento unilateral (pistola)",
+  "originalName": "Single Leg Squat (Pistol)",
+  "gifUrl": "https://static.exercisedb.dev/media/nqs5HGV.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os braços estendidos à frente.",
+    "Antes de se mover, levante o pé direito do chão e estenda-o para frente.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Estenda a perna livre à sua frente enquanto se agacha na perna de pé, mantendo o calcanhar apoiado no chão.",
+    "Suba elevando o peito e o quadril ao mesmo tempo; não deixe os joelhos se fecharem para dentro.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "M74kdvm",
+  "name": "Levantamento duplo de kettlebell",
+  "originalName": "kettlebell double snatch",
+  "gifUrl": "https://static.exercisedb.dev/media/M74kdvm.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "ANTEBRACOS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um kettlebell em cada mão no comprimento do braço à frente das coxas.",
+    "Antes de se mover, flexione os joelhos ligeiramente e incline o tronco à frente a partir do quadril, mantendo as costas planas e peito para cima.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Receba a carga com o tronco contraído e os pés estáveis.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

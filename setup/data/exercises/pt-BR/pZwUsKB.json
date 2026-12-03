@@ -1,0 +1,39 @@
+{
+  "id": "pZwUsKB",
+  "name": "iron cross stretch",
+  "originalName": "iron cross stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/pZwUsKB.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Deite-se de costas com os braços estendidos para os lados.",
+    "Levante as pernas até o teto, mantendo-as retas.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Abra os braços para os lados para formar um T e depois os coloque com controle.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

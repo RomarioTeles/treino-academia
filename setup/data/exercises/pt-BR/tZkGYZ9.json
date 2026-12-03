@@ -1,0 +1,37 @@
+{
+  "id": "tZkGYZ9",
+  "name": "Abdominal bicicleta com elástico",
+  "originalName": "band bicycle crunch",
+  "gifUrl": "https://static.exercisedb.dev/media/tZkGYZ9.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "OBLIQUOS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Deite-se de costas com as mãos atrás da cabeça e os joelhos flexionados.",
+    "Levante os pés do chão e traga o joelho direito para o peito enquanto torce o tronco para trazer o cotovelo esquerdo para o joelho direito.",
+    "Estabilize a pelve e mantenha o pescoço relaxado antes de enrolar o tronco para cima.",
+    "Traga um cotovelo para o joelho oposto enquanto a outra perna se estende; mude de lado em um ritmo constante.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Desça os ombros ou o tronco com controle antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

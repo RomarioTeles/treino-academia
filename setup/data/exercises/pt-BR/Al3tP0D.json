@@ -1,0 +1,37 @@
+{
+  "id": "Al3tP0D",
+  "name": "Lançamento de medicine ball no peito em posição supina",
+  "originalName": "medicine ball supine chest throw",
+  "gifUrl": "https://static.exercisedb.dev/media/Al3tP0D.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "MEDICINE_BALL"
+  ],
+  "instructions": [
+    "Deite-se de costas em um banco com os joelhos flexionados e pés apoiados no chão.",
+    "Segure a medicine ball com as duas mãos, estendendo os braços acima do peito.",
+    "Contraia e se estabelecer em uma posição de partida estável.",
+    "Mova-se pelo caminho pretendido com controle, mantendo as juntas alinhadas com a resistência.",
+    "Mantenha o movimento controlado ao longo do alcance.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

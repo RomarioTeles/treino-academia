@@ -1,0 +1,37 @@
+{
+  "id": "Gk1r408",
+  "name": "Barra fixa com pegada fechada e peso em gaiola para paralelas",
+  "originalName": "Weighted Close-Grip Chin-Up On Dip Cage",
+  "gifUrl": "https://static.exercisedb.dev/media/Gk1r408.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Posicione-se na frente da gaiola de mergulho e pegue as barras paralelas com palmas viradas para cima, mãos com largura de ombro.",
+    "Pendure-se em barras com os braços retos, pés fora do chão, e corpo reto.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "DpWMFP5",
+  "name": "Rosca sentado acima da cabeça na polia",
+  "originalName": "cable seated overhead curl",
+  "gifUrl": "https://static.exercisedb.dev/media/DpWMFP5.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se em um banco de frente para a polia com os pés apoiados no chão.",
+    "Segure a polia com as palmas viradas para cima, e as mãos afastadas na largura dos ombros.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

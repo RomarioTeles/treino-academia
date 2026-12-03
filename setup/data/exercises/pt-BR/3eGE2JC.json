@@ -1,0 +1,37 @@
+{
+  "id": "3eGE2JC",
+  "name": "Elevação frontal com halteres",
+  "originalName": "dumbbell front raise",
+  "gifUrl": "https://static.exercisedb.dev/media/3eGE2JC.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRAPEZIO"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em cada mão com as palmas das mãos viradas para as coxas.",
+    "Com os braços retos, expire e levante os halteres à sua frente até que estejam na altura dos ombros.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços à frente até aproximadamente a altura dos ombros, mantendo as costelas baixas e o tronco imóvel.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

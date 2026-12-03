@@ -1,0 +1,38 @@
+{
+  "id": "9KU9TYF",
+  "name": "Leg press horizontal unilateral na máquina",
+  "originalName": "Machine Horizontal Single-Leg Press",
+  "gifUrl": "https://static.exercisedb.dev/media/9KU9TYF.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione o assento da máquina para que os joelhos estejam em um ângulo de 90 graus quando os pés estão na placa de apoio.",
+    "Sente-se na máquina com as costas contra o encosto e os pés com o ombro na placa.",
+    "Apoie bem os pés na plataforma e mantenha o quadril encostado no assento.",
+    "Flexione os joelhos para trazer a plataforma em sua direção e depois empurre-a com os pés.",
+    "Mantenha a pelve nivelada enquanto a perna de apoio realiza o trabalho.",
+    "Retorne pela mesma trajetória em ritmo controlado; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

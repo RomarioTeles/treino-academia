@@ -1,0 +1,37 @@
+{
+  "id": "REXmfVC",
+  "name": "Marreta",
+  "originalName": "sledge hammer",
+  "gifUrl": "https://static.exercisedb.dev/media/REXmfVC.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "MAQUINA_HAMMER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure o martelo com as duas mãos.",
+    "Contraia o tronco e mantenha a coluna em uma posição neutra confortável.",
+    "Comece em um ritmo que permita aos pés e braços se moverem em sincronia.",
+    "Balance o martelo com uma curva de quadril coordenada, e então reajuste seu aperto e postura.",
+    "Mantenha as palmas das mãos voltadas uma para a outra e os punhos retos.",
+    "Mantenha o ritmo durante o intervalo planejado, desacelerando se a técnica começar a piorar."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

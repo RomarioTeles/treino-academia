@@ -1,0 +1,37 @@
+{
+  "id": "4x5Okof",
+  "name": "Supino sentado com elástico",
+  "originalName": "Band Seated Chest Press",
+  "gifUrl": "https://static.exercisedb.dev/media/4x5Okof.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Sente-se em uma cadeira ou banco com as costas retas e os pés apoiados no chão.",
+    "Segure a faixa elástica puxadores em cada mão, com as palmas viradas para baixo e cotovelos flexionados em um ângulo de 90 graus.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Controle o elástico na volta, sem deixar que ele puxe você bruscamente para a posição inicial.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

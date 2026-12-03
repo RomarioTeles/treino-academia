@@ -1,0 +1,37 @@
+{
+  "id": "kprile3",
+  "name": "Mergulho na bola suíça",
+  "originalName": "exercise ball dip",
+  "gifUrl": "https://static.exercisedb.dev/media/kprile3.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se na bola suíça com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Coloque as mãos na bola ao lado dos quadris, dedos apontando para frente.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vzAxBtt",
+  "name": "Kettlebell Single-Arm Clean And Jerk",
+  "originalName": "Kettlebell Single-Arm Clean And Jerk",
+  "gifUrl": "https://static.exercisedb.dev/media/vzAxBtt.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "KETTLEBELL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um kettlebell com as mãos viradas para baixo.",
+    "Antes de se mover, flexione os joelhos ligeiramente e incline o tronco à frente a partir do quadril, baixando o kettlebell entre as pernas.",
+    "Contraia o abdômen antes de puxar e mantenha a carga próxima ao corpo.",
+    "Impulsione com as pernas e o quadril e conduza o peso até a posição de recepção.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Termine em pé com o corpo ereto e depois abaixe o peso com controle antes da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "rWoBmi5",
+  "name": "korean dips",
+  "originalName": "korean dips",
+  "gifUrl": "https://static.exercisedb.dev/media/rWoBmi5.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Coloque-se entre duas barras paralelas com os braços estendidos e sustentando seu peso corporal.",
+    "Antes de se mover, abaixe o corpo flexionando os cotovelos até os braços ficarem paralelos ao chão.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ABDOMEN",
+    "name": "Abdômen",
+    "active": true
+  },
+  {
+    "id": "ANTEBRACOS",
+    "name": "Antebraços",
+    "active": true
+  },
+  {
+    "id": "BRACOS",
+    "name": "Braços",
+    "active": true
+  },
+  {
+    "id": "CARDIO",
+    "name": "Cardio",
+    "active": true
+  },
+  {
+    "id": "COSTAS",
+    "name": "Costas",
+    "active": true
+  },
+  {
+    "id": "COXAS",
+    "name": "Coxas",
+    "active": true
+  },
+  {
+    "id": "OMBROS",
+    "name": "Ombros",
+    "active": true
+  },
+  {
+    "id": "PARTE_INFERIOR_DAS_PERNAS",
+    "name": "Parte inferior das pernas",
+    "active": true
+  },
+  {
+    "id": "PEITO",
+    "name": "Peito",
+    "active": true
+  },
+  {
+    "id": "PESCOCO",
+    "name": "Pescoço",
+    "active": true
+  }
+]

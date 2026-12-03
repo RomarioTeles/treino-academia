@@ -1,0 +1,38 @@
+{
+  "id": "10Z2DXU",
+  "name": "Leg press a 45°",
+  "originalName": "sled 45° leg press",
+  "gifUrl": "https://static.exercisedb.dev/media/10Z2DXU.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_TRENO"
+  ],
+  "instructions": [
+    "Posicione o assento e a placa da máquina de trenó para uma posição confortável.",
+    "Sente-se na máquina de trenó com as costas contra o encosto e os pés com o ombro na placa.",
+    "Apoie bem os pés na plataforma e mantenha o quadril encostado no assento.",
+    "Flexione os joelhos para trazer a plataforma em sua direção e depois empurre-a com os pés.",
+    "Pare a descida antes que os quadris levantem do assento.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "HjdqmZa",
+  "name": "Barra fixa supinada unilateral",
+  "originalName": "Single-Arm Chin-Up",
+  "gifUrl": "https://static.exercisedb.dev/media/HjdqmZa.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique de frente para a barra fixa de uma posição estável com os pés afastados na largura dos ombros.",
+    "Estenda a barra com palmas viradas para cima, com uma mão segurando a barra e a outra segurando o punho para apoio.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até estender os braços, sem despencar do ponto mais alto; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

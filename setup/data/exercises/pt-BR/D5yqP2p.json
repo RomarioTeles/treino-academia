@@ -1,0 +1,37 @@
+{
+  "id": "D5yqP2p",
+  "name": "Mergulho para tríceps na máquina com pegada pronada",
+  "originalName": "Machine Overhand Triceps Dip",
+  "gifUrl": "https://static.exercisedb.dev/media/D5yqP2p.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a máquina para a altura apropriada e proteja o corpo em posição.",
+    "Segure os puxadores com as palmas viradas para baixo e posicione o corpo para que os braços fiquem retos.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

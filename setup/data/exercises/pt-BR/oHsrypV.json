@@ -1,0 +1,37 @@
+{
+  "id": "oHsrypV",
+  "name": "Adução de quadril sentado na máquina",
+  "originalName": "Machine Seated Hip Adduction",
+  "gifUrl": "https://static.exercisedb.dev/media/oHsrypV.gif",
+  "muscles": {
+    "primary": [
+      "ADUTORES"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Ajuste o assento ao seu corpo e depois acomode-se na máquina.",
+    "Coloque os pés nos suportes dos pés e segure os puxadores para a estabilidade.",
+    "Alinhe a pelve de frente antes de mover a perna que trabalha.",
+    "Atraia a perna para dentro contra a resistência sem se inclinar de lado.",
+    "Mova-se apenas até que a pelve possa permanecer estável.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

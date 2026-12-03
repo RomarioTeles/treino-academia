@@ -1,0 +1,36 @@
+{
+  "id": "faHKVkK",
+  "name": "Rosca bíceps em pé com barra e pegada aberta",
+  "originalName": "Barbell Standing Wide-Grip Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/faHKVkK.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure uma barra com as palmas viradas para cima, mãos mais largas que a largura dos ombros.",
+    "Mantenha a coluna em uma posição neutra confortável e os cotovelos perto do tronco.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

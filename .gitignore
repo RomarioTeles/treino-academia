@@ -1,0 +1,35 @@
+# Dependências e builds
+node_modules/
+target/
+dist/
+dist-ssr/
+
+# Segredos (nunca versionar)
+.env
+.env.*
+!.env.example
+.secrets/
+*service-account*.json
+*firebase-adminsdk*.json
+treino-academia-*.json
+*.pem
+*.p12
+
+# Logs e temporários
+*.log
+*.tmp
+*.tmp.txt
+.emulator-data/
+
+# setup: arquivos gerados ou de terceiros (regeneráveis pelos scripts)
+setup/data/.cache/
+setup/data/exercises/original/
+setup/data/exercises/backups/
+setup/data/exercises/reports/
+
+# IDE / SO
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db

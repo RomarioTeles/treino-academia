@@ -1,0 +1,39 @@
+{
+  "id": "xnInPfE",
+  "name": "Barbell Standing Ab Rollout",
+  "originalName": "Barbell Standing Ab Rollout",
+  "gifUrl": "https://static.exercisedb.dev/media/xnInPfE.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés e segure a barra com as duas mãos à frente das coxas.",
+    "Contraia o tronco e com controle role a barra para baixo em direção ao chão, com a coluna firme e os braços estendidos.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

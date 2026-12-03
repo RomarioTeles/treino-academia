@@ -1,0 +1,37 @@
+{
+  "id": "Xy4jlWA",
+  "name": "Desenvolvimento Arnold com halteres",
+  "originalName": "dumbbell arnold press",
+  "gifUrl": "https://static.exercisedb.dev/media/Xy4jlWA.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com apoio nas costas e segure um halter em cada mão na altura dos ombros, palmas viradas para o corpo e cotovelos flexionados.",
+    "Aperte os halteres para cima até que os braços estejam retos e as mãos estejam voltadas para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

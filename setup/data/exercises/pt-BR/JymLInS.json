@@ -1,0 +1,36 @@
+{
+  "id": "JymLInS",
+  "name": "Encolhimento de ombros inclinado com halteres",
+  "originalName": "dumbbell incline shrug",
+  "gifUrl": "https://static.exercisedb.dev/media/JymLInS.gif",
+  "muscles": {
+    "primary": [
+      "TRAPEZIO"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Ajuste um banco inclinado para um ângulo de 45 graus e sentar nele com um halter em cada mão.",
+    "Posicione os pés apoiados no chão e deixe os braços pendurados com as mãos viradas para o corpo.",
+    "Deixe os braços estendidos ao longo do corpo e mantenha a cabeça em posição neutra.",
+    "Eleve os ombros em direção às orelhas sem flexionar os cotovelos nem girar os ombros.",
+    "Suba e desça na vertical, sem girar os ombros.",
+    "Retorne devagar à posição inicial antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

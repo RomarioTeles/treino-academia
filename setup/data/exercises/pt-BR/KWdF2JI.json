@@ -1,0 +1,36 @@
+{
+  "id": "KWdF2JI",
+  "name": "Extensão de tríceps ajoelhado na polia",
+  "originalName": "cable kneeling triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/KWdF2JI.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma corda puxador a uma polia alta e ajoelhe-se de frente para a polia.",
+    "Segure a corda com uma pegada neutra (palmas viradas uns para os outros) e traga as mãos para os lados da cabeça.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

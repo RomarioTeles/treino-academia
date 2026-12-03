@@ -1,0 +1,39 @@
+{
+  "id": "QZFv5ui",
+  "name": "Desenvolvimento com halter unilateral sobre bola suíça",
+  "originalName": "Dumbbell Single-Arm Press On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/QZFv5ui.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS",
+      "CORE"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Pegue um halter em uma mão e posicione-o na altura dos ombros, com o cotovelo flexionado e palma virada para frente.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

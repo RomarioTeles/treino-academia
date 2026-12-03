@@ -1,0 +1,36 @@
+{
+  "id": "ZNgOYQU",
+  "name": "Elevação vertical de pernas (em barras paralelas)",
+  "originalName": "vertical leg raise (on parallel bars)",
+  "gifUrl": "https://static.exercisedb.dev/media/ZNgOYQU.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Pendure-se em barras paralelas com os braços retos e o corpo reto.",
+    "Contraia o tronco e levante as pernas à sua frente, mantendo-as retas.",
+    "Contraia o abdômen e mantenha os ombros firmes no apoio.",
+    "Eleve as pernas contraindo o tronco e movendo o quadril, sem balançar o corpo.",
+    "Desacelere as pernas antes que elas tirem a lombar da posição.",
+    "Abaixe as pernas lentamente, sem balançar nem perder a posição do tronco."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

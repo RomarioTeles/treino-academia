@@ -1,0 +1,39 @@
+{
+  "id": "tFGKm99",
+  "name": "intermediate hip flexor and quad stretch",
+  "originalName": "intermediate hip flexor and quad stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/tFGKm99.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "CORDA"
+  ],
+  "instructions": [
+    "Fique em pé com os pés de largura.",
+    "Use um objeto estável para apoio.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "X6C6i5Y",
+  "name": "Mergulho para tríceps",
+  "originalName": "triceps dip",
+  "gifUrl": "https://static.exercisedb.dev/media/X6C6i5Y.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se na borda de um banco ou cadeira com as mãos agarrando a borda, dedos apontando para frente.",
+    "Tire o quadril do banco, suportando seu peso com as mãos.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Escolha uma amplitude que mantenha os ombros confortáveis.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

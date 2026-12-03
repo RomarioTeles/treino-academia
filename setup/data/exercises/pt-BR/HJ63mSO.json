@@ -1,0 +1,36 @@
+{
+  "id": "HJ63mSO",
+  "name": "Extensão de tríceps deitado com barra e pegada fechada",
+  "originalName": "barbell lying close-grip triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/HJ63mSO.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Deite-se em um banco com os pés apoiados no chão e a cabeça na extremidade do banco.",
+    "Segure a barra com uma pegada fechada, mãos afastadas na largura dos ombros, palmas viradas para cima.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

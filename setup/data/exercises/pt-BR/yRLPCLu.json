@@ -1,0 +1,36 @@
+{
+  "id": "yRLPCLu",
+  "name": "Tríceps testa com barra e pegada invertida",
+  "originalName": "Barbell Reverse-Grip Skullcrusher",
+  "gifUrl": "https://static.exercisedb.dev/media/yRLPCLu.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Deite-se em um banco com os pés apoiados no chão e a cabeça na extremidade do banco.",
+    "Segure a barra com uma pegada invertida, palmas voltadas para o rosto, e as mãos com largura de ombro.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha as mãos na pegada escolhida sem dobrar os punhos para trás.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

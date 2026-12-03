@@ -1,0 +1,36 @@
+{
+  "id": "zILLZ98",
+  "name": "Rosca bíceps no Smith",
+  "originalName": "Smith Machine Biceps Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/zILLZ98.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "MAQUINA_SMITH"
+  ],
+  "instructions": [
+    "Posicione a altura da barra da máquina Smith para estar ao nível da cintura.",
+    "Fique de frente para a máquina Smith de uma posição estável com os pés afastados na largura dos ombros.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

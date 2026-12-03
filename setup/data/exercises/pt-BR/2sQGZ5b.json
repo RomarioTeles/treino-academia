@@ -1,0 +1,36 @@
+{
+  "id": "2sQGZ5b",
+  "name": "Rosca martelo unilateral em pé com halter",
+  "originalName": "Dumbbell Single-Arm Standing Hammer Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/2sQGZ5b.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com o corpo ereto e um halter em cada mão, palmas voltadas para o tronco.",
+    "Mantenha os cotovelos perto do tronco e os braços parados.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

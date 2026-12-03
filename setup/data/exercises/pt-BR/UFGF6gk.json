@@ -1,0 +1,37 @@
+{
+  "id": "UFGF6gk",
+  "name": "Remada sentada na polia de corda cruzado",
+  "originalName": "cable rope crossover seated row",
+  "gifUrl": "https://static.exercisedb.dev/media/UFGF6gk.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se na máquina de remo com os pés esticados nos suportes dos pés e os joelhos levemente flexionados.",
+    "Segure as cordas com as palmas viradas para baixo, palmas viradas uma para a outra.",
+    "Mantenha os cotovelos levemente flexionados e estabilize os ombros antes de mover os braços.",
+    "Leve os puxadores à frente do peito em um arco amplo, mantendo os cotovelos levemente flexionados.",
+    "Mantenha o ângulo dos cotovelos praticamente inalterado durante todo o arco.",
+    "Abra os braços de volta pelo mesmo arco sem deixar a carga cair."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

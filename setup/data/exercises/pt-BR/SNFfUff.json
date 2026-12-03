@@ -1,0 +1,37 @@
+{
+  "id": "SNFfUff",
+  "name": "Levantamento de barra deitado (sobre o quadril)",
+  "originalName": "barbell lying lifting (on hip)",
+  "gifUrl": "https://static.exercisedb.dev/media/SNFfUff.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Deite-se de costas em um banco com os pés apoiados no chão e os joelhos flexionados.",
+    "Segure a barra com as palmas viradas para baixo e posicione-a nos quadris.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

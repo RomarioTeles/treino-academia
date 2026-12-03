@@ -1,0 +1,38 @@
+{
+  "id": "Eh2v5Iu",
+  "name": "Saltos em tesoura",
+  "originalName": "Scissor Jumps",
+  "gifUrl": "https://static.exercisedb.dev/media/Eh2v5Iu.gif",
+  "muscles": {
+    "primary": [
+      "SISTEMA_CARDIOVASCULAR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "CARDIO"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros.",
+    "Pule do chão e, simultaneamente, cruze a perna direita na frente da perna esquerda.",
+    "Flexione levemente os quadris e os joelhos para preparar o salto.",
+    "Prepare as pernas com uma leve flexão, impulsione o corpo contra o chão e aterrisse suavemente.",
+    "Aterrisse com os quadris e os joelhos flexionados e deixe os pés absorverem o impacto.",
+    "Amorteça a aterrissagem com os quadris e os joelhos antes de repetir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

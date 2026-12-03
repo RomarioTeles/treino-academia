@@ -1,0 +1,38 @@
+{
+  "id": "Af0EW2I",
+  "name": "Muscle-up (na barra vertical)",
+  "originalName": "muscle-up (on vertical bar)",
+  "gifUrl": "https://static.exercisedb.dev/media/Af0EW2I.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece pendurado em uma barra vertical com as palmas viradas para longe de você e os braços retos.",
+    "Contraia o tronco e puxe o corpo até a barra, levando com o peito.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "LeaZOIz",
+  "name": "Rosca martelo alternada e desenvolvimento em pé com halteres",
+  "originalName": "dumbbell standing alternate hammer curl and press",
+  "gifUrl": "https://static.exercisedb.dev/media/LeaZOIz.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com um halter em cada mão, palmas voltadas para o corpo.",
+    "Mantenha os cotovelos perto do tronco e as costas retas.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

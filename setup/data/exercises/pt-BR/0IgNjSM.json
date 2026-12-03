@@ -1,0 +1,36 @@
+{
+  "id": "0IgNjSM",
+  "name": "Rosca inversa em pé com halteres",
+  "originalName": "dumbbell standing reverse curl",
+  "gifUrl": "https://static.exercisedb.dev/media/0IgNjSM.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e segure um halter em cada mão, palmas voltadas para o corpo.",
+    "Com os braços parados, expire e levante os pesos enquanto contrai os bíceps. Continue a aumentar os pesos até que os bíceps estejam totalmente contraídos e os halteres estejam na altura dos ombros.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para subir o peso com as palmas voltadas para baixo, mantendo os cotovelos próximos ao corpo e o tronco imóvel.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

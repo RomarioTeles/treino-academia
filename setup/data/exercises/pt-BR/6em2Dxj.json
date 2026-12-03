@@ -1,0 +1,36 @@
+{
+  "id": "6em2Dxj",
+  "name": "Rosca martelo alternada sentado com halteres",
+  "originalName": "dumbbell alternate seated hammer curl",
+  "gifUrl": "https://static.exercisedb.dev/media/6em2Dxj.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com um halter em cada mão, palmas voltadas para o tronco e braços estendidos para baixo.",
+    "Mantenha a coluna em uma posição neutra confortável e os cotovelos perto do tronco.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos com as palmas voltadas uma para a outra e os cotovelos próximos ao corpo; evite jogar o tronco para trás.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

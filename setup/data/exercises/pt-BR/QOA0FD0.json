@@ -1,0 +1,37 @@
+{
+  "id": "QOA0FD0",
+  "name": "Elevação de perna e quadril suspensa com peso",
+  "originalName": "weighted hanging leg-hip raise",
+  "gifUrl": "https://static.exercisedb.dev/media/QOA0FD0.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "FLEXORES_DO_QUADRIL",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Pendure-se em uma barra fixa com os braços estendidos e as palmas das mãos voltadas para a frente.",
+    "Contraia o tronco e levante as pernas à sua frente, mantendo-as retas.",
+    "Apoie bem os pés no chão e não deixe as costelas se abrirem enquanto o quadril se prepara para subir.",
+    "Empurre com os pés e eleve o quadril até o tronco e as coxas ficarem alinhados.",
+    "Pare quando o quadril se alinhar com o tronco; não arqueie a lombar para subir mais.",
+    "Abaixe o quadril de forma controlada e mantenha os pés apoiados para a próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "wkgnGfb",
+  "name": "dumbbell incline hammer press on exercise ball",
+  "originalName": "dumbbell incline hammer press on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/wkgnGfb.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com um halter em cada mão, palmas viradas uma para a outra.",
+    "Passe os pés para frente e role o corpo para baixo da bola até que a cabeça, pescoço e parte superior das costas sejam apoiadas na bola.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

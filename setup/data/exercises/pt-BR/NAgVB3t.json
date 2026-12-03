@@ -1,0 +1,36 @@
+{
+  "id": "NAgVB3t",
+  "name": "Rotação da roda",
+  "originalName": "wheel rollout",
+  "gifUrl": "https://static.exercisedb.dev/media/NAgVB3t.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "RODA_ABDOMINAL"
+  ],
+  "instructions": [
+    "Deite-se no chão e coloque o rolo à sua frente.",
+    "Coloque as mãos sobre os puxadores do rolo de roda e estenda os braços diretamente à sua frente.",
+    "Contraia o abdômen e mantenha a pelve encaixada antes de estender os braços.",
+    "Estenda os braços para longe do corpo mantendo as costelas e a pelve alinhadas; pare antes que a lombar ceda.",
+    "Pare de estender os braços quando a lombar começar a ceder.",
+    "Volte à posição inicial usando os ombros e os abdominais, mantendo o corpo alinhado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

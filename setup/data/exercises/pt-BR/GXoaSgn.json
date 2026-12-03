@@ -1,0 +1,37 @@
+{
+  "id": "GXoaSgn",
+  "name": "Supino guillotine com barra",
+  "originalName": "barbell guillotine bench press",
+  "gifUrl": "https://static.exercisedb.dev/media/GXoaSgn.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Posicione-se no banco com os pés apoiados no chão e as costas encostadas no banco.",
+    "Segure a barra com as palmas viradas para baixo, logo além da largura dos ombros.",
+    "Estabilize o tronco e alinhe os punhos com os antebraços.",
+    "Empurre o peso ou os pegadores, mantendo o tronco estável.",
+    "Mantenha os punhos alinhados e siga uma trajetória natural para os ombros.",
+    "Retorne o peso à altura inicial com controle antes de empurrar novamente."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

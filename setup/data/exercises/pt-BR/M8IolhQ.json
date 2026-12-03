@@ -1,0 +1,36 @@
+{
+  "id": "M8IolhQ",
+  "name": "Rosca Scott com barra EZ e pegada fechada",
+  "originalName": "EZ-Bar Close-Grip Preacher Curl",
+  "gifUrl": "https://static.exercisedb.dev/media/M8IolhQ.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_EZ"
+  ],
+  "instructions": [
+    "Sente-se em um banco Scott e coloque os braços no apoio, segurando a barra EZ com as palmas viradas para cima.",
+    "Posicione o tríceps no apoio e endireite os braços, com a coluna firme.",
+    "Apoie o braço que trabalha no apoio do banco Scott, deixando o cotovelo livre para flexionar.",
+    "Flexione os cotovelos para subir o peso, mantendo os braços em contato com o apoio.",
+    "Mantenha o tronco imóvel e deixe a flexão do cotovelo levantar o peso.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

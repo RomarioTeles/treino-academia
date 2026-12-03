@@ -1,0 +1,37 @@
+{
+  "id": "C0MA9bC",
+  "name": "Remada curvada unilateral com halter",
+  "originalName": "Dumbbell Single-Arm Bent-Over Row",
+  "gifUrl": "https://static.exercisedb.dev/media/C0MA9bC.gif",
+  "muscles": {
+    "primary": [
+      "PARTE_SUPERIOR_DAS_COSTAS"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, segurando um halter em uma mão com a palma da mão virada para o corpo.",
+    "Flexione os joelhos um pouco e incline o tronco à frente a partir do quadril, com a coluna firme e os músculos abdominais contraídos.",
+    "Estabilize o tronco e deixe os braços se estenderem à frente sem arredondar excessivamente.",
+    "Leve os cotovelos para trás e traga o puxador ou o peso em direção ao tronco.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Estenda os braços à frente novamente sem deixar o tronco dar trancos; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

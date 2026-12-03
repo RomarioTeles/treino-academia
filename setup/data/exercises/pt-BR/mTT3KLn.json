@@ -1,0 +1,37 @@
+{
+  "id": "mTT3KLn",
+  "name": "Elevação frontal de ombros na polia",
+  "originalName": "cable front shoulder raise",
+  "gifUrl": "https://static.exercisedb.dev/media/mTT3KLn.gif",
+  "muscles": {
+    "primary": [
+      "DELTOIDE"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "BICEPS"
+    ]
+  },
+  "bodyParts": [
+    "OMBROS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure o puxador com as palmas viradas para baixo.",
+    "Mantenha a coluna em uma posição neutra confortável e os músculos abdominais contraídos.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Afaste os pesos do tronco elevando-os até aproximadamente a altura dos ombros, com os cotovelos levemente flexionados.",
+    "Pare perto da altura dos ombros, sem encolher os ombros para subir mais.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

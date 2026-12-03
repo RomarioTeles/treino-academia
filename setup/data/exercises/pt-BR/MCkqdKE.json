@@ -1,0 +1,39 @@
+{
+  "id": "MCkqdKE",
+  "name": "Muscle-up com peso (na barra)",
+  "originalName": "weighted muscle up (on bar)",
+  "gifUrl": "https://static.exercisedb.dev/media/MCkqdKE.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "TRICEPS",
+      "DELTOIDE",
+      "ANTEBRACOS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "COM_CARGA"
+  ],
+  "instructions": [
+    "Comece pendurado em uma barra fixa com as palmas viradas para longe de você e as mãos para além da largura dos ombros.",
+    "Contraia o tronco e puxe as omoplatas para baixo e para trás.",
+    "Comece pendurado de forma controlada, com os ombros ativos e não relaxados.",
+    "Puxe os cotovelos para baixo e leve a parte superior do peito em direção à barra sem chutar com as pernas.",
+    "Evite balançar as pernas para ultrapassar a barra.",
+    "Desça até estender os braços, sem despencar do ponto mais alto."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

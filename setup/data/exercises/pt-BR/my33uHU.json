@@ -1,0 +1,36 @@
+{
+  "id": "my33uHU",
+  "name": "Cadeira extensora na máquina",
+  "originalName": "Machine Leg Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/my33uHU.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a altura do assento e o encosto da máquina para caber no corpo.",
+    "Sente-se na máquina com as costas contra o encosto e os pés no pé.",
+    "Coloque o apoio logo acima dos tornozelos e mantenha as coxas contra o assento.",
+    "Endireite os joelhos para levantar o apoio, mantendo os quadris contra o assento.",
+    "Levante sem balançar e evite quebrar os joelhos.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

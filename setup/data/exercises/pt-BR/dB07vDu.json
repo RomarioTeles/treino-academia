@@ -1,0 +1,37 @@
+{
+  "id": "dB07vDu",
+  "name": "Elevação lateral unilateral curvado na polia",
+  "originalName": "Single-Arm Bent-Over Cable Lateral Raise",
+  "gifUrl": "https://static.exercisedb.dev/media/dB07vDu.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRAPEZIO"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros, virados para uma polia.",
+    "Segure o puxador com uma mão e dê um passo para trás para criar tensão na polia.",
+    "Comece com uma carga controlável e os cotovelos levemente flexionados.",
+    "Eleve os braços lateralmente até aproximadamente a altura dos ombros, sem inclinar o tronco nem encolher os ombros.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Abaixe os braços lentamente ao lado do corpo sem balançar o peso; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

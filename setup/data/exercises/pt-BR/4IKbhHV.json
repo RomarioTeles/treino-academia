@@ -1,0 +1,37 @@
+{
+  "id": "4IKbhHV",
+  "name": "Puxada lateral alternada",
+  "originalName": "alternate lateral pulldown",
+  "gifUrl": "https://static.exercisedb.dev/media/4IKbhHV.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Sente-se na polia com as costas retas e pés apoiados no chão.",
+    "Segure os pegadores com as palmas voltadas para baixo, um pouco além da largura dos ombros.",
+    "Sente-se com a coluna ereta e estabilize os ombros antes de trazer o puxador para baixo.",
+    "Traga o puxador para baixo levando os cotovelos em direção às costelas; mantenha o tronco estável.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Deixe o puxador subir de forma controlada até os braços ficarem estendidos e depois reposicione os ombros; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

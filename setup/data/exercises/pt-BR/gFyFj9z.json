@@ -1,0 +1,38 @@
+{
+  "id": "gFyFj9z",
+  "name": "Afundo com subida no degrau com halteres",
+  "originalName": "dumbbell step-up lunge",
+  "gifUrl": "https://static.exercisedb.dev/media/gFyFj9z.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Posicione-se na frente de um degrau ou plataforma com um halter em cada mão, palmas voltadas para os lados.",
+    "Coloque o pé direito no degrau, garantindo que todo o pé esteja na superfície.",
+    "Coloque o pé da frente totalmente na plataforma antes de colocar seu peso nela.",
+    "Entre na plataforma e dirija pelo pé da frente para ficar em pé nela.",
+    "Mantenha o pé da frente apoiado no chão e evite que o joelho se feche para dentro.",
+    "Empurre com o pé da frente para voltar à posição inicial e depois troque de perna conforme o planejado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cuKYxhu",
+  "name": "Inclinação pélvica em pé",
+  "originalName": "standing pelvic tilt",
+  "gifUrl": "https://static.exercisedb.dev/media/cuKYxhu.gif",
+  "muscles": {
+    "primary": [
+      "ERETORES_DA_ESPINHA"
+    ],
+    "secondary": [
+      "ABDOMINAIS"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé com os pés afastados na largura dos ombros e os joelhos levemente flexionados.",
+    "Posicione os braços para os lados, ou coloque as mãos na cintura.",
+    "Relaxe os ombros e encontre uma posição neutra de partida confortável.",
+    "Role suavemente a pelve para achatar e liberar a lombar através de uma pequena faixa.",
+    "Use um pequeno alcance e evite forçar a parte inferior para o chão.",
+    "Solte a inclinação suavemente e repita sem forçar o alcance."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

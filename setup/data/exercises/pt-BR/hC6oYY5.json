@@ -1,0 +1,37 @@
+{
+  "id": "hC6oYY5",
+  "name": "Alongamento de adutores deitado de lado com assistência",
+  "originalName": "Assisted Side-Lying Adductor Stretch",
+  "gifUrl": "https://static.exercisedb.dev/media/hC6oYY5.gif",
+  "muscles": {
+    "primary": [
+      "ADUTORES"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "GLUTEOS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "ASSISTIDO"
+  ],
+  "instructions": [
+    "Posicione-se do lado com as pernas retas e sobrepostas.",
+    "Antes de se mover, dobre a perna inferior ligeiramente para a estabilidade.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

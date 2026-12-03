@@ -1,0 +1,38 @@
+{
+  "id": "Zwiw7XR",
+  "name": "Rosca bíceps alternada com halteres com perna levantada sobre bola suíça",
+  "originalName": "Dumbbell Alternating Biceps Curl With Leg Raised On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/Zwiw7XR.gif",
+  "muscles": {
+    "primary": [
+      "BICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACOS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em cada mão, palmas voltadas para frente.",
+    "Coloque uma bola suíça atrás de você e coloque um pé em cima, mantendo o equilíbrio.",
+    "Estabilize os ombros e os braços antes de flexionar os cotovelos.",
+    "Flexione os cotovelos para levar o peso em direção aos ombros sem balançar o tronco.",
+    "Conclua o movimento de um lado antes de iniciar o do outro.",
+    "Desça até os cotovelos ficarem quase estendidos, mantendo os braços imóveis; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

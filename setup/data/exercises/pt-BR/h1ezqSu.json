@@ -1,0 +1,37 @@
+{
+  "id": "h1ezqSu",
+  "name": "Prancha ajoelhada com toque no ombro",
+  "originalName": "Kneeling Plank Tap Shoulder",
+  "gifUrl": "https://static.exercisedb.dev/media/h1ezqSu.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Comece em uma posição de joelhos com as mãos no chão, largura dos ombros.",
+    "Estenda as pernas atrás de você, descansando nos dedos, e levante o corpo em uma posição de prancha.",
+    "Contraia o abdômen e encontre uma posição que você consiga manter sem prender a respiração.",
+    "Contraia o abdômen e mantenha a posição respirando normalmente.",
+    "Continue respirando de forma constante enquanto mantém o corpo alinhado.",
+    "Mantenha a posição pelo tempo planejado e depois saia dela com controle."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "uL9CsKm",
+  "name": "ankle circles",
+  "originalName": "ankle circles",
+  "gifUrl": "https://static.exercisedb.dev/media/uL9CsKm.gif",
+  "muscles": {
+    "primary": [
+      "PANTURRILHAS"
+    ],
+    "secondary": [
+      "ESTABILIZADORES_DO_TORNOZELO"
+    ]
+  },
+  "bodyParts": [
+    "PARTE_INFERIOR_DAS_PERNAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Sente-se no chão com as pernas estendidas à frente.",
+    "Antes de se mover, levante uma perna do chão e gire o tornozelo em movimento circular.",
+    "Relaxe o membro acima da articulação que você está circulando.",
+    "Circule a articulação lentamente em uma direção e depois inverta o círculo sem forçar o alcance.",
+    "Mantenha o resto do membro parado enquanto a articulação rastreia cada círculo.",
+    "Mude para o outro lado depois de completar as duas direções."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}

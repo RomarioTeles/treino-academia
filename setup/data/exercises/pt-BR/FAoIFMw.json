@@ -1,0 +1,37 @@
+{
+  "id": "FAoIFMw",
+  "name": "Mergulho unilateral",
+  "originalName": "Single-Arm Dip",
+  "gifUrl": "https://static.exercisedb.dev/media/FAoIFMw.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "De frente para longe de um banco ou cadeira, de uma postura estável com pés afastados na largura dos ombros.",
+    "Coloque uma mão no banco ou cadeira atrás de você, dedos apontando para o corpo.",
+    "Abaixe os ombros e mantenha os cotovelos apontados principalmente para trás.",
+    "Flexione os cotovelos para descer entre os apoios; pare em uma profundidade confortável para os ombros.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Empurre com as mãos para subir e reposicione os ombros antes da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

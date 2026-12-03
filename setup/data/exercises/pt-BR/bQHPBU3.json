@@ -1,0 +1,39 @@
+{
+  "id": "bQHPBU3",
+  "name": "Pullover unilateral com halter na bola suíça",
+  "originalName": "Dumbbell Single-Arm Pullover On Exercise Ball",
+  "gifUrl": "https://static.exercisedb.dev/media/bQHPBU3.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "LATISSIMO_DO_DORSO",
+      "ROMBOIDES"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e os joelhos flexionados em um ângulo de 90 graus.",
+    "Pegue um halter com uma mão e estenda o braço acima do peito.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Q2Eu1Ax",
+  "name": "Pullover deitado no banco na polia (com acessório de corda)",
+  "originalName": "cable lying extension pullover (with rope attachment)",
+  "gifUrl": "https://static.exercisedb.dev/media/Q2Eu1Ax.gif",
+  "muscles": {
+    "primary": [
+      "LATISSIMO_DO_DORSO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "COSTAS"
+  ],
+  "equipment": [
+    "POLIA"
+  ],
+  "instructions": [
+    "Ligue uma corda a uma polia e posicione a polia na posição mais alta.",
+    "Suba em um banco com a cabeça na direção da polia.",
+    "Mantenha as costelas baixas e os cotovelos levemente flexionados antes de abaixar o peso.",
+    "Leve o peso em arco para trás da cabeça até sentir um alongamento confortável nos ombros.",
+    "Mantenha as costelas baixas enquanto os braços se movem acima da cabeça.",
+    "Traga o peso de volta sobre o peito pelo mesmo arco, sem elevar as costelas."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

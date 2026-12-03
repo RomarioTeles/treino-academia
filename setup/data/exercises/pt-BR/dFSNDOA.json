@@ -1,0 +1,37 @@
+{
+  "id": "dFSNDOA",
+  "name": "Rotação de tronco sentado com barra",
+  "originalName": "barbell seated twist",
+  "gifUrl": "https://static.exercisedb.dev/media/dFSNDOA.gif",
+  "muscles": {
+    "primary": [
+      "ABDOMINAIS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ERETORES_DA_ESPINHA"
+    ]
+  },
+  "bodyParts": [
+    "ABDOMEN"
+  ],
+  "equipment": [
+    "BARRA"
+  ],
+  "instructions": [
+    "Sente-se em um banco reto com os pés apoiados no chão e os joelhos flexionados.",
+    "Pegue uma barra com as duas mãos à frente do peito, mantendo os cotovelos levemente flexionados.",
+    "Estabilize a pelve e faça a rotação a partir da caixa torácica.",
+    "Gire o tronco enquanto os quadris e a parte inferior do corpo permanecem o mais estáveis que a posição permitir.",
+    "Faça a rotação de forma suave, sem jogar os braços na frente do corpo.",
+    "Volte ao centro antes de girar para o outro lado."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

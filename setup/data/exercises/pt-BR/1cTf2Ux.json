@@ -1,0 +1,36 @@
+{
+  "id": "1cTf2Ux",
+  "name": "Tríceps francês em pé com barra EZ",
+  "originalName": "EZ-Bar Standing French Press",
+  "gifUrl": "https://static.exercisedb.dev/media/1cTf2Ux.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "BARRA_EZ"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure a barra EZ com as palmas viradas para baixo.",
+    "Levante a barra acima da cabeça, endireite os braços.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Flexione os cotovelos para baixar a barra atrás da cabeça, enquanto os braços ficam parados.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Endireite os cotovelos para trazer a barra para cima, e comece a próxima repetição controlada."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

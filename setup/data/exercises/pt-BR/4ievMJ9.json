@@ -1,0 +1,37 @@
+{
+  "id": "4ievMJ9",
+  "name": "Extensão de tríceps sentado curvado com halteres",
+  "originalName": "dumbbell seated bent over triceps extension",
+  "gifUrl": "https://static.exercisedb.dev/media/4ievMJ9.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Sente-se em um banco com os dois pés apoiados no chão, segure um halter em cada mão.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e a cabeça erguida.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os braços firmes enquanto os antebraços se movem.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

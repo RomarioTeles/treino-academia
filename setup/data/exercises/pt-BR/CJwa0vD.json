@@ -1,0 +1,37 @@
+{
+  "id": "CJwa0vD",
+  "name": "Extensão de tríceps unilateral em pé curvado com halter",
+  "originalName": "Dumbbell Standing Bent Over Single-Arm Triceps Extension",
+  "gifUrl": "https://static.exercisedb.dev/media/CJwa0vD.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e segure um halter em uma mão.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e paralela ao chão.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha os braços firmes e estenda os cotovelos para mover o peso.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

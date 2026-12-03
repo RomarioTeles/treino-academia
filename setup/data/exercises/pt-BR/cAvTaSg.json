@@ -1,0 +1,38 @@
+{
+  "id": "cAvTaSg",
+  "name": "Tríceps coice com halteres na bola suíça",
+  "originalName": "dumbbell kickbacks on exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/cAvTaSg.gif",
+  "muscles": {
+    "primary": [
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "COSTAS"
+    ]
+  },
+  "bodyParts": [
+    "BRACOS"
+  ],
+  "equipment": [
+    "HALTER",
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se em uma bola suíça com os pés apoiados no chão e as costas retas.",
+    "Pegue um halter em cada mão com as palmas viradas para dentro e os braços dobrados em um ângulo de 90 graus.",
+    "Posicione os braços antes de estender os cotovelos.",
+    "Mantenha o braço junto ao tronco e estenda o cotovelo para trás.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Flexione os cotovelos lentamente para voltar à posição inicial da próxima repetição."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

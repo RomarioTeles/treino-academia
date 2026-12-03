@@ -1,0 +1,37 @@
+{
+  "id": "arsYEd3",
+  "name": "Agachamento split unilateral e uma perna com faixa elástica",
+  "originalName": "Band Single-Arm Single Leg Split Squat",
+  "gifUrl": "https://static.exercisedb.dev/media/arsYEd3.gif",
+  "muscles": {
+    "primary": [
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "FAIXA_ELASTICA"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés e coloque uma faixa elástica nos tornozelos.",
+    "Estenda uma perna para frente e descanse em um banco ou passo atrás de você.",
+    "Contraia o abdômen e distribua o peso por todo o pé.",
+    "Flexione os quadris e os joelhos para descer, mantendo os pés apoiados no chão e os joelhos alinhados com a ponta dos pés.",
+    "Mantenha os ombros nivelados e evite girar o tronco em direção ao braço que trabalha.",
+    "Fique totalmente em pé, reajuste a base e a respiração e inicie a próxima descida; troque de lado quando a série pedir."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

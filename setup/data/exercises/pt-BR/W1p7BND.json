@@ -1,0 +1,37 @@
+{
+  "id": "W1p7BND",
+  "name": "Alongamento do peito com bola suíça",
+  "originalName": "chest stretch with exercise ball",
+  "gifUrl": "https://static.exercisedb.dev/media/W1p7BND.gif",
+  "muscles": {
+    "primary": [
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE",
+      "TRICEPS"
+    ]
+  },
+  "bodyParts": [
+    "PEITO"
+  ],
+  "equipment": [
+    "BOLA_SUICA"
+  ],
+  "instructions": [
+    "Sente-se na bola suíça com os pés apoiados no chão e as costas retas.",
+    "Segure a bola suíça com as duas mãos e estenda os braços bem à sua frente.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Avance gradualmente no alongamento até sentir uma leve tensão; continue respirando e evite movimentos de balanço.",
+    "Mantenha a bola estável e use os pés para controlar o equilíbrio.",
+    "Mantenha a posição respirando de forma constante e depois solte suavemente; repita do outro lado, se necessário."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

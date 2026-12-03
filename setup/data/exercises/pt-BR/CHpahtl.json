@@ -1,0 +1,37 @@
+{
+  "id": "CHpahtl",
+  "name": "Abdução de quadril sentado na máquina",
+  "originalName": "Machine Seated Hip Abduction",
+  "gifUrl": "https://static.exercisedb.dev/media/CHpahtl.gif",
+  "muscles": {
+    "primary": [
+      "ABDUTORES"
+    ],
+    "secondary": [
+      "GLUTEOS",
+      "POSTERIOR_DE_COXA"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "MAQUINA_DE_ALAVANCA"
+  ],
+  "instructions": [
+    "Posicione a altura do assento para que os joelhos estejam em um ângulo de 90 graus.",
+    "Sente-se na máquina com as costas contra o encosto e os pés no suporte do pé.",
+    "Alinhe a pelve de frente antes de mover a perna que trabalha.",
+    "Abra os joelhos ou pernas contra a resistência sem mexer o tronco.",
+    "Mova-se apenas até que a pelve possa permanecer estável.",
+    "Retorne o peso ou o corpo à posição inicial sem pressa."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": true,
+    "pending": [],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": false
+  }
+}

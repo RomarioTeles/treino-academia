@@ -1,0 +1,40 @@
+{
+  "id": "yq3GAJX",
+  "name": "Hands Reversed Clasped Circular Toe Touch",
+  "originalName": "Hands Reversed Clasped Circular Toe Touch",
+  "gifUrl": "https://static.exercisedb.dev/media/yq3GAJX.gif",
+  "muscles": {
+    "primary": [
+      "GLUTEOS"
+    ],
+    "secondary": [
+      "POSTERIOR_DE_COXA",
+      "QUADRICEPS",
+      "PANTURRILHAS"
+    ]
+  },
+  "bodyParts": [
+    "COXAS"
+  ],
+  "equipment": [
+    "PESO_CORPORAL"
+  ],
+  "instructions": [
+    "Fique em pé e posicione os pés afastados na largura dos ombros e os braços estendidos para os lados.",
+    "Incline o tronco à frente a partir do quadril, com a coluna firme e os joelhos levemente flexionados.",
+    "Assuma a posição inicial e respire tranquilamente antes de aprofundar o movimento.",
+    "Flexione para frente dos quadris e deixe as mãos viajarem em direção aos pés sem forçar o alcance.",
+    "Mantenha um alongamento leve em vez de forçar mais usando impulso.",
+    "Segure-se brevemente em uma profundidade confortável e depois levante-se estendendo os quadris."
+  ],
+  "translations": {
+    "language": "pt-BR",
+    "translated": false,
+    "pending": [
+      "name"
+    ],
+    "reviewed": true,
+    "reviewVersion": 1,
+    "needsManualReview": true
+  }
+}
