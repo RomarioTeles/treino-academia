@@ -64,6 +64,8 @@ Definidas em `../exercise-catalog-importer/firestore.rules`:
 | Coleção | Leitura | Escrita |
 |---|---|---|
 | `exercises`, `muscles`, `bodyParts`, `equipment` | usuário autenticado | administrador |
+| `users` | administrador (o personal lê o próprio documento) | administrador (o personal altera só o próprio `name`) |
+| `personal_students` | administrador | administrador |
 | `admins/{uid}` | o próprio usuário | ninguém (só pelo console) |
 
 ```bash

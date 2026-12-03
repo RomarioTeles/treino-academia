@@ -122,6 +122,14 @@ match /admins/{uid} {        // cada usuário lê o próprio documento; escrita 
 }
 ```
 
+Coleção `users` (usada por `app-admin` e `app-personal`):
+
+```javascript
+allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+allow create, delete: if isAdmin();
+allow update: if isAdmin() || isOwnNameUpdate(); // dono: só `name` e `updatedAt`, e-mail verificado
+```
+
 Publicar:
 
 ```bash
@@ -292,6 +300,7 @@ exercise-catalog-importer/
 │   ├── infrastructure/firestore/  FirestoreExerciseRepository
 │   └── report/           ImportStatistics, ImportReport, ImportError, ImportReportWriter
 ├── src/test/java/...     unitários, Job com store em memória, *IT no emulador
+├── functions/            Cloud Functions do app-personal (TypeScript, Node 24)
 ├── firestore.rules
 ├── firebase.json
 └── pom.xml

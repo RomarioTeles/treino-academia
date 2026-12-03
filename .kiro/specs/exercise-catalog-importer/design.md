@@ -185,6 +185,10 @@ Códigos de saída: `0` sucesso sem falhas, `2` concluído com falhas de itens, 
 - **Clientes (aplicativos):** `firestore.rules` permite `read` com `request.auth != null` e nega
   `write`. Os aplicativos usam o Firebase SDK com Firebase Auth e nunca recebem credenciais
   administrativas.
+- **Usuários (`users`):** administradores leem e escrevem; o personal lê o próprio documento
+  (`uid == request.auth.uid`) e atualiza só `name`/`updatedAt`. As Cloud Functions do `app-personal`
+  ficam em `exercise-catalog-importer/functions/` e usam o Admin SDK (detalhes em
+  `../app-personal-auth/design.md`).
 - **Importador:** Service Account dedicada com **papel personalizado** contendo apenas
   `datastore.entities.get` (para `batchGet`), `datastore.entities.create` e
   `datastore.entities.update` (para `commit` de `set` sem precondição). Sem

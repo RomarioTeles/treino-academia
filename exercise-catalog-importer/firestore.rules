@@ -19,6 +19,17 @@ service cloud.firestore {
       return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
     }
 
+    function isOwnNameUpdate() {
+      return signedIn()
+        && request.auth.token.email_verified == true
+        && resource.data.uid == request.auth.uid
+        && resource.data.get('active', true) == true
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'updatedAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.trim().size() > 0
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.updatedAt == request.time;
+    }
     match /exercises/{exerciseId} {
       allow read: if signedIn();
       allow write: if isAdmin();
@@ -40,8 +51,12 @@ service cloud.firestore {
     }
 
     // Usuários (personal/aluno), mantidos pelo painel admin. ID do documento aleatório.
+    // O personal lê o próprio documento (uid associado pela Cloud Function linkPersonalAccount) e altera
+    // somente `name`; uid, papéis, código público, e-mail e situação só mudam pelo administrador.
     match /users/{userId} {
-      allow read, write: if isAdmin();
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || isOwnNameUpdate();
     }
 
     // Vínculos personal ↔ aluno (marco futuro; personalId/studentId = IDs de users): só administradores.

@@ -178,6 +178,10 @@ catálogo e que ninguém além do importador o altere.
 4. A gravação administrativa DEVE ser controlada por IAM da Service Account (o Admin SDK ignora as
    Security Rules), com permissões mínimas documentadas.
 5. Nenhuma credencial administrativa DEVE ser distribuída aos aplicativos.
+6. A coleção `users` DEVE ser lida e escrita por administradores. O personal autenticado (e-mail
+   verificado, `uid` associado) DEVE ler apenas o próprio documento e alterar somente `name` e
+   `updatedAt`; a associação do `uid` é feita pela Cloud Function `linkPersonalAccount` (ver
+   `../app-personal-auth/`). *Acrescentado com o `app-personal`.*
 
 ## Requisito 9 — Relatórios
 
