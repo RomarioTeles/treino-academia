@@ -37,6 +37,7 @@ export function watchSession(
       workoutId: data.workoutId,
       status: data.status,
       startedAt: data.startedAt instanceof Timestamp ? data.startedAt.toMillis() : null,
+      finishedAt: data.finishedAt instanceof Timestamp ? data.finishedAt.toMillis() : null,
       divisionIndex: typeof data.divisionIndex === 'number' ? data.divisionIndex : undefined,
       divisionName: typeof data.divisionName === 'string' ? data.divisionName : undefined,
       exercises: Array.isArray(data.exercises) ? data.exercises : undefined,
@@ -75,6 +76,19 @@ export async function startSession(studentId: string, workout: Workout, division
 /** Grava o progresso (séries marcadas, repetições e cargas realizadas). */
 export async function saveProgress(sessionId: string, progress: ExerciseProgress[]): Promise<void> {
   await updateDoc(doc(sessionsRef, sessionId), { progress, updatedAt: serverTimestamp() });
+}
+
+/**
+ * Finaliza a sessão (COMPLETED), gravando junto o progresso atual. Com a sessão concluída, o marcador
+ * `active_workout_sessions` pode apontar para uma nova sessão (as regras checam o status da anterior).
+ */
+export async function completeSession(sessionId: string, progress: ExerciseProgress[]): Promise<void> {
+  await updateDoc(doc(sessionsRef, sessionId), {
+    progress,
+    status: 'COMPLETED',
+    finishedAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+  });
 }
 
 /** Encerra uma sessão antiga (sem divisão) sem apagá-la, liberando o início de um novo treino. */

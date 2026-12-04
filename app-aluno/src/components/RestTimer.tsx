@@ -1,3 +1,5 @@
+import { faClock, faPause, faPlay, faTrash } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect, useState } from 'react';
 import { Button, ButtonGroup } from 'react-bootstrap';
 
@@ -36,22 +38,22 @@ export function RestTimer({ seconds }: { seconds: number }) {
 
   return (
     <div className="d-flex align-items-center gap-2 mt-2">
-      <span className="small text-muted">Descanso</span>
+      <span className="fs-5 text-muted">
+        <FontAwesomeIcon icon={faClock}/>
+      </span>
       <span className={`fw-semibold font-monospace fs-5 ${finished ? 'text-success' : ''}`} aria-live="polite">
         {finished ? 'Concluído' : mmss(remainingMs / 1000)}
       </span>
-      <ButtonGroup size="sm" className="ms-auto">
         {running ? (
-          <Button variant="outline-secondary"
-            onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}>Pausar</Button>
+          <Button size='sm' variant="outline-secondary"
+            onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}><FontAwesomeIcon icon={faPause}/></Button>
         ) : (
-          <Button variant="outline-primary" disabled={finished}
+          <Button size='sm' variant="outline-primary" disabled={finished}
             onClick={() => setEndsAt(Date.now() + remainingMs)}>
-            {remainingMs < seconds * 1000 ? 'Continuar' : 'Iniciar'}
+            <FontAwesomeIcon icon={faPlay}/>
           </Button>
         )}
-        <Button variant="outline-secondary" onClick={() => { setEndsAt(null); setRemainingMs(seconds * 1000); }}>Reiniciar</Button>
-      </ButtonGroup>
+        <Button size='sm' variant="outline-secondary" onClick={() => { setEndsAt(null); setRemainingMs(seconds * 1000); }}> <FontAwesomeIcon icon={faTrash}/></Button>
     </div>
   );
 }

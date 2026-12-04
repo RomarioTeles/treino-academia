@@ -8,6 +8,8 @@ import { isLegacySession } from '../models/session';
 import type { Workout } from '../models/workout';
 import { startSession } from '../services/sessionService';
 import { listWorkoutPersonals, loadErrorMessage, watchWorkout } from '../services/workoutService';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faChevronLeft } from '@fortawesome/free-solid-svg-icons';
 
 /** Detalhes da ficha disponibilizada (somente leitura); cada divisão tem o próprio "Iniciar treino". */
 export function WorkoutViewPage() {
@@ -46,7 +48,7 @@ export function WorkoutViewPage() {
     }
   };
 
-  const back = <Link className="btn btn-link px-0" to="/treinos">‹ Meus treinos</Link>;
+  const back = <Link className="btn border-0 text-primary px-0" to="/treinos"><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Link>;
 
   if (error) return <>{back}<Alert variant="danger">{error}</Alert></>;
   if (workout === undefined) return <div className="text-center my-5"><Spinner /></div>;

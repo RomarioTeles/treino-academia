@@ -138,15 +138,18 @@ service cloud.firestore {
         && request.resource.data.progress is list
         && request.resource.data.progress.size() == request.resource.data.exercises.size()
         && getAfter(/databases/$(database)/documents/active_workout_sessions/$(request.resource.data.studentId)).data.sessionId == sessionId;
-      // Progresso da sessão em andamento: somente `progress` (mesmo número de exercícios) e `updatedAt`.
+      // Sessão em andamento: progresso (`progress`, mesmo número de exercícios) e finalização
+      // (status COMPLETED + finishedAt). Depois de concluída, a sessão não muda mais.
       allow update: if isActiveStudent(resource.data.studentId)
         && resource.data.status == 'IN_PROGRESS'
         && (
           ('divisionName' in resource.data
-            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['progress', 'updatedAt'])
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['progress', 'updatedAt', 'status', 'finishedAt'])
             && request.resource.data.progress is list
             && request.resource.data.progress.size() == resource.data.exercises.size()
-            && request.resource.data.updatedAt == request.time)
+            && request.resource.data.updatedAt == request.time
+            && ((request.resource.data.status == 'IN_PROGRESS' && !('finishedAt' in request.resource.data))
+              || (request.resource.data.status == 'COMPLETED' && request.resource.data.finishedAt == request.time)))
           || (!('divisionName' in resource.data)
             && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
             && request.resource.data.status == 'CANCELED')

@@ -2,9 +2,10 @@ import type { WorkoutExercise } from './workout';
 
 /**
  * - IN_PROGRESS: em andamento.
+ * - COMPLETED: treino da divisão finalizado (todas as séries marcadas ou pelo botão "Finalizar treino").
  * - CANCELED: sessão antiga (criada antes da execução por divisão) encerrada pelo aluno.
  */
-export type SessionStatus = 'IN_PROGRESS' | 'CANCELED';
+export type SessionStatus = 'IN_PROGRESS' | 'COMPLETED' | 'CANCELED';
 
 /** Série realizada (valores digitados pelo aluno; vazios = não informados). */
 export interface SetProgress {
@@ -30,6 +31,8 @@ export interface WorkoutSession {
   workoutId: string;
   status: SessionStatus;
   startedAt: number | null;
+  /** Preenchido ao finalizar (COMPLETED). */
+  finishedAt: number | null;
   /** Ausentes nas sessões antigas (ficha inteira, sem divisão). */
   divisionIndex?: number;
   divisionName?: string;
@@ -40,6 +43,12 @@ export interface WorkoutSession {
 /** Sessão antiga, sem divisão: não é executável e não recebe divisão arbitrária. */
 export function isLegacySession(session: WorkoutSession): boolean {
   return typeof session.divisionName !== 'string' || !Array.isArray(session.exercises);
+}
+
+/** Todas as séries de todos os exercícios marcadas (derivado do progresso). */
+export function allSetsDone(progress: ExerciseProgress[]): boolean {
+  const sets = progress.flatMap((e) => e.sets);
+  return sets.length > 0 && sets.every((s) => s.done);
 }
 
 /** Progresso inicial: uma série não marcada para cada série prescrita. */

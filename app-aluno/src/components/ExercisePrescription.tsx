@@ -1,5 +1,7 @@
+import { faChevronRight } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import type { ReactNode } from 'react';
-import { Badge, Card } from 'react-bootstrap';
+import { Badge, Button, Card } from 'react-bootstrap';
 import type { CatalogExercise, Muscle } from '../models/exercise';
 import { type WorkoutExercise, formatRest } from '../models/workout';
 import { muscleLabels } from '../services/exerciseCatalogService';
@@ -14,14 +16,16 @@ interface Props {
   children?: ReactNode;
   /** Destaque de exercício concluído (estado calculado por quem usa o componente). */
   completed?: boolean;
+  onClick?: () => void;
+  mode: 'itemlist' | 'detailed'
 }
 
 /** Exercício com a prescrição do personal: nome, GIF, grupo muscular, séries, repetições, carga, descanso e observações. */
-export function ExercisePrescription({ position, item, exercise, muscles, children, completed }: Props) {
+export function ExercisePrescription({ position, item, exercise, muscles, children, completed, onClick, mode}: Props) {
   return (
-    <Card className={`mb-3${completed ? ' border-success border-2' : ''}`}>
+    <Card className={`mb-3${completed ? ' border-success border-2' : ''}`} onClick={onClick}>
       <Card.Body>
-        <div className="d-flex gap-3">
+        <div className="d-flex gap-3 align-items-center">
           <GifPreview url={exercise?.gifUrl ?? ''} alt={exercise?.name ?? 'Exercício'} size={96} />
           <div className="flex-grow-1">
             <div className="fw-semibold">
@@ -36,6 +40,7 @@ export function ExercisePrescription({ position, item, exercise, muscles, childr
               <Badge bg="light" text="dark" className="border">Descanso: {formatRest(item.restSeconds)}</Badge>
             </div>
           </div>
+          {mode === 'itemlist' && <div className='text-primary fw-bolder fs-5'><FontAwesomeIcon icon={faChevronRight} /></div>}
         </div>
         {item.notes?.trim() && (
           <div className="small mt-2 p-2 bg-light rounded" style={{ whiteSpace: 'pre-line' }}>{item.notes}</div>

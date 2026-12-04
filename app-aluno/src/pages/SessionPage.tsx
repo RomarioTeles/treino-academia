@@ -1,13 +1,15 @@
+import { faChevronLeft } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect, useRef, useState } from 'react';
-import { Alert, Badge, Button, Card, Form, Spinner, Table } from 'react-bootstrap';
+import { Alert, Badge, Button, Card, Form, Modal, Spinner, Table } from 'react-bootstrap';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ExercisePrescription } from '../components/ExercisePrescription';
 import { RestTimer } from '../components/RestTimer';
 import { useCatalog } from '../hooks/useCatalog';
 import {
-  type ExerciseProgress, type SetProgress, type WorkoutSession, emptyProgress, isLegacySession,
+  type ExerciseProgress, type SetProgress, type WorkoutSession, allSetsDone, emptyProgress, isLegacySession,
 } from '../models/session';
-import { cancelLegacySession, saveProgress, watchSession } from '../services/sessionService';
+import { cancelLegacySession, completeSession, saveProgress, watchSession } from '../services/sessionService';
 import { loadErrorMessage, watchWorkout } from '../services/workoutService';
 
 const VALUE_MAX = 20;
@@ -24,7 +26,10 @@ function initialProgress(session: WorkoutSession): ExerciseProgress[] {
   }));
 }
 
-/** Execução de UMA divisão: somente os exercícios copiados para a sessão ao iniciá-la. */
+/**
+ * Execução de UMA divisão: somente os exercícios copiados para a sessão ao iniciá-la. A sessão é
+ * finalizada automaticamente quando todas as séries são marcadas, ou pelo botão "Finalizar treino".
+ */
 export function SessionPage() {
   const { id = '' } = useParams();
   const navigate = useNavigate();
@@ -35,14 +40,21 @@ export function SessionPage() {
   const [error, setError] = useState('');
   const [saveState, setSaveState] = useState<{ status: 'idle' | 'saving' | 'saved' | 'error'; message?: string }>({ status: 'idle' });
   const [canceling, setCanceling] = useState(false);
+  const [confirmFinish, setConfirmFinish] = useState(false);
+  const [finishing, setFinishing] = useState(false);
   /** O progresso local é iniciado uma vez por sessão; depois a tela é a fonte (evita sobrescrever o que está sendo digitado). */
   const initializedFor = useRef('');
   const latest = useRef<ExerciseProgress[]>([]);
   /** Há valores digitados ainda não gravados. */
   const dirty = useRef(false);
+  /** Evita gravações depois da finalização (a sessão concluída não aceita alterações). */
+  const finished = useRef(false);
+
+  const [selectedExercise, setSelectedExercise] = useState<{ item: any; ei: any } | null>(null);
 
   useEffect(() => watchSession(id, (s) => {
     setSession(s);
+    finished.current = Boolean(s && s.status !== 'IN_PROGRESS');
     if (s && !isLegacySession(s) && initializedFor.current !== s.id) {
       initializedFor.current = s.id;
       const initial = initialProgress(s);
@@ -61,7 +73,32 @@ export function SessionPage() {
   const exercises = session?.exercises ?? [];
   const { catalog, muscles, error: catalogError } = useCatalog(exercises.map((e) => e.exerciseId));
 
+  /** Finaliza a sessão gravando o progresso atual. */
+  const finish = async () => {
+    if (finished.current) return;
+    finished.current = true;
+    dirty.current = false;
+    setFinishing(true);
+    setSaveState({ status: 'saving' });
+    try {
+      await completeSession(id, latest.current);
+      setSaveState({ status: 'saved' });
+      setConfirmFinish(false);
+    } catch (e) {
+      finished.current = false;
+      setSaveState({ status: 'error', message: loadErrorMessage(e) });
+    } finally {
+      setFinishing(false);
+    }
+  };
+
+  /** Grava o progresso; com todas as séries marcadas, finaliza a sessão automaticamente. */
   const persist = async (next: ExerciseProgress[]) => {
+    if (finished.current) return;
+    if (allSetsDone(next)) {
+      await finish();
+      return;
+    }
     setSaveState({ status: 'saving' });
     try {
       await saveProgress(id, next);
@@ -113,7 +150,67 @@ export function SessionPage() {
     }
   };
 
-  const back = <Link className="btn btn-link px-0" to="/treinos">‹ Meus treinos</Link>;
+  /**
+   * Função de renderização (chamada como `renderExercise()`), não componente: um componente declarado
+   * dentro de SessionPage seria um tipo novo a cada render, e o React remontaria os inputs (perdendo o
+   * foco a cada tecla) e o temporizador.
+   */
+  const renderExercise = () => {
+    const { item, ei } = selectedExercise!;
+    const sets = progress[ei]?.sets ?? [];
+    /** Derivado das séries: não há campo próprio de conclusão do exercício. */
+    const completed = sets.length > 0 && sets.every((s) => s.done);
+    const anyDone = sets.some((s) => s.done);
+    return (
+      <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
+        exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed} mode="detailed">
+        <Table size="sm" className="align-middle mt-3 mb-0">
+          <thead>
+            <tr className="small text-muted">
+              <th style={{ width: '30%' }}>Série</th>
+              <th>Repetições feitas</th>
+              <th>Carga usada</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sets.map((set, si) => (
+              <tr key={si} className={set.done ? 'table-success' : undefined}>
+                <td>
+                  <Form.Check id={`set-${ei}-${si}`} label={`${si + 1}ª`} checked={set.done} disabled={completedSession}
+                    onChange={(e) => updateSet(ei, si, { done: e.target.checked }, true)} />
+                </td>
+                <td>
+                  <Form.Control size="sm" inputMode="numeric" maxLength={VALUE_MAX} placeholder={item.reps}
+                    aria-label={`Repetições feitas na série ${si + 1}`} value={set.reps} disabled={completedSession}
+                    onChange={(e) => updateSet(ei, si, { reps: e.target.value }, false)}
+                    onBlur={persistTyped} />
+                </td>
+                <td>
+                  <Form.Control size="sm" maxLength={VALUE_MAX} placeholder={item.load?.trim() || 'kg'}
+                    aria-label={`Carga usada na série ${si + 1}`} value={set.load} disabled={completedSession}
+                    onChange={(e) => updateSet(ei, si, { load: e.target.value }, false)}
+                    onBlur={persistTyped} />
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </Table>
+        {!completedSession && sets.length > 0 && (
+          <div className="d-flex flex-wrap gap-2 mt-2">
+              <Button size="sm" variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
+                Concluir exercício
+              </Button>
+              <Button size="sm" variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
+                Desfazer
+              </Button>
+            {!completedSession && <div className='ms-auto'><RestTimer seconds={item.restSeconds} /></div>}
+          </div>
+        )}
+      </ExercisePrescription>
+    );
+  }
+
+  const back = <Link className="btn btn-link px-0" to="/treinos"><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Link>;
 
   if (error) return <>{back}<Alert variant="danger">{error}</Alert></>;
   if (session === undefined) return <div className="text-center my-5"><Spinner /></div>;
@@ -141,91 +238,92 @@ export function SessionPage() {
     );
   }
 
-  if (session.status !== 'IN_PROGRESS') return <>{back}<Alert variant="info">Esta sessão não está mais em andamento.</Alert></>;
+  if (session.status !== 'IN_PROGRESS' && session.status !== 'COMPLETED') {
+    return <>{back}<Alert variant="info">Esta sessão não está mais em andamento.</Alert></>;
+  }
 
+  const completedSession = session.status === 'COMPLETED';
   const doneCount = progress.reduce((t, e) => t + e.sets.filter((s) => s.done).length, 0);
   const totalCount = progress.reduce((t, e) => t + e.sets.length, 0);
+  const pendingCount = totalCount - doneCount;
+
+  if (selectedExercise) {
+    return (
+      <>
+        <Button className='mb-4 border-0' variant='outline-primary' onClick={() => setSelectedExercise(null)}><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Button>
+        {renderExercise()}
+      </>
+    )
+  }
 
   return (
     <>
-      {back}
-      <Card className="mb-3 border-primary">
+      <Button className='mb-4 border-0' variant='outline-primary' onClick={() => navigate(-1)}><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Button>
+
+      <Card className={`mb-3 ${completedSession ? 'border-success' : 'border-primary'}`}>
         <Card.Body>
           <div className="d-flex justify-content-between align-items-start gap-2">
             <div>
-              <div className="small text-muted">Treino em andamento{workoutName && ` · ${workoutName}`}</div>
+              <div className="small text-muted">
+                {completedSession ? 'Treino concluído' : 'Treino em andamento'}{workoutName && ` · ${workoutName}`}
+              </div>
               <h1 className="h4 mb-1">Divisão {session.divisionName}</h1>
-              <div className="small text-muted">Início: {formatDateTime(session.startedAt)}</div>
+              <div className="small text-muted">
+                Início: {formatDateTime(session.startedAt)}
+                {completedSession && <> · Fim: {formatDateTime(session.finishedAt)}</>}
+              </div>
             </div>
-            <Badge bg="success">Em andamento</Badge>
+            {completedSession ? <Badge bg="success">Concluído</Badge> : <Badge bg="primary">Em andamento</Badge>}
           </div>
           <div className="small mt-2">
             {doneCount} de {totalCount} série(s) concluída(s)
             <span className="text-muted ms-2">
               {saveState.status === 'saving' && 'Salvando…'}
-              {saveState.status === 'saved' && 'Progresso salvo'}
+              {saveState.status === 'saved' && !completedSession && 'Progresso salvo'}
             </span>
           </div>
         </Card.Body>
       </Card>
 
-      {saveState.status === 'error' && <Alert variant="danger">Erro ao salvar o progresso: {saveState.message}</Alert>}
+      {saveState.status === 'error' && <Alert variant="danger">Erro ao salvar: {saveState.message}</Alert>}
       {catalogError && <Alert variant="danger">{catalogError}</Alert>}
       {exercises.length === 0 && <p className="text-muted">Nenhum exercício nesta divisão.</p>}
 
-      {exercises.map((item, ei) => {
+      {!selectedExercise && exercises.map((item, ei) => {
         const sets = progress[ei]?.sets ?? [];
         /** Derivado das séries: não há campo próprio de conclusão do exercício. */
         const completed = sets.length > 0 && sets.every((s) => s.done);
-        const anyDone = sets.some((s) => s.done);
         return (
-        <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
-          exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed}>
-          <Table size="sm" className="align-middle mt-3 mb-0">
-            <thead>
-              <tr className="small text-muted">
-                <th style={{ width: '30%' }}>Série</th>
-                <th>Repetições feitas</th>
-                <th>Carga usada</th>
-              </tr>
-            </thead>
-            <tbody>
-              {sets.map((set, si) => (
-                <tr key={si} className={set.done ? 'table-success' : undefined}>
-                  <td>
-                    <Form.Check id={`set-${ei}-${si}`} label={`${si + 1}ª`} checked={set.done}
-                      onChange={(e) => updateSet(ei, si, { done: e.target.checked }, true)} />
-                  </td>
-                  <td>
-                    <Form.Control size="sm" inputMode="numeric" maxLength={VALUE_MAX} placeholder={item.reps}
-                      aria-label={`Repetições feitas na série ${si + 1}`} value={set.reps}
-                      onChange={(e) => updateSet(ei, si, { reps: e.target.value }, false)}
-                      onBlur={persistTyped} />
-                  </td>
-                  <td>
-                    <Form.Control size="sm" maxLength={VALUE_MAX} placeholder={item.load?.trim() || 'kg'}
-                      aria-label={`Carga usada na série ${si + 1}`} value={set.load}
-                      onChange={(e) => updateSet(ei, si, { load: e.target.value }, false)}
-                      onBlur={persistTyped} />
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </Table>
-          {sets.length > 0 && (
-            <div className="d-flex flex-wrap gap-2 mt-2">
-              <Button size="sm" variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
-                Concluir exercício
-              </Button>
-              <Button size="sm" variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
-                Desfazer
+          <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
+            exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed}
+            onClick={() => setSelectedExercise({ item, ei })} mode="itemlist" />
+        );
+      })}
+
+      {!completedSession && (
+            <div className="d-grid mt-3">
+              <Button variant="outline-success" disabled={finishing}
+                onClick={() => (pendingCount > 0 ? setConfirmFinish(true) : void finish())}>
+                {finishing && <Spinner size="sm" className="me-2" />}Finalizar treino
               </Button>
             </div>
           )}
-          <RestTimer seconds={item.restSeconds} />
-        </ExercisePrescription>
-        );
-      })}
+
+      <Modal show={confirmFinish} onHide={finishing ? undefined : () => setConfirmFinish(false)} centered>
+        <Modal.Header closeButton={!finishing}>
+          <Modal.Title>Finalizar treino</Modal.Title>
+        </Modal.Header>
+        <Modal.Body>
+          Ainda há {pendingCount} série(s) não marcada(s). Deseja finalizar o treino da divisão {session.divisionName} mesmo assim?
+          Depois de finalizado, o treino não pode mais ser alterado.
+        </Modal.Body>
+        <Modal.Footer>
+          <Button variant="secondary" onClick={() => setConfirmFinish(false)} disabled={finishing}>Continuar treinando</Button>
+          <Button variant="success" onClick={() => void finish()} disabled={finishing}>
+            {finishing && <Spinner size="sm" className="me-2" />}Finalizar
+          </Button>
+        </Modal.Footer>
+      </Modal>
     </>
   );
 }
