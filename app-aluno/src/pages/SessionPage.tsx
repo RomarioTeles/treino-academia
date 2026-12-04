@@ -166,12 +166,6 @@ export function SessionPage() {
     return (
       <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
         exercise={exercise} muscles={muscles} completed={completed} mode="detailed">
-        <label className='fw-bold mt-4'>Instruções</label>  
-        <ul className='mx-4'>
-          {exercise?.instructions?.map((instruction, idx) => (
-          <li key={idx}>{instruction}</li>
-        ))}
-        </ul>
         <Table size="sm" className="align-middle mt-3 mb-0">
           <thead>
             <tr className="small text-muted">

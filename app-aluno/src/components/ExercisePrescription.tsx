@@ -21,7 +21,7 @@ interface Props {
 }
 
 /** Exercício com a prescrição do personal: nome, GIF, grupo muscular, séries, repetições, carga, descanso e observações. */
-export function ExercisePrescription({ position, item, exercise, muscles, children, completed, onClick, mode}: Props) {
+export function ExercisePrescription({ position, item, exercise, muscles, children, completed, onClick, mode }: Props) {
   return (
     <Card className={`mb-3${completed ? ' border-success border-2' : ''}`} onClick={onClick}>
       <Card.Body>
@@ -40,8 +40,19 @@ export function ExercisePrescription({ position, item, exercise, muscles, childr
               <Badge bg="light" text="dark" className="border">Descanso: {formatRest(item.restSeconds)}</Badge>
             </div>
           </div>
-          {mode === 'itemlist' && <div className='text-primary fw-bolder fs-5'><FontAwesomeIcon icon={faChevronRight} /></div>}
+          {mode === 'itemlist' && <div className='text-primary fw-bolder fs-3'><FontAwesomeIcon icon={faChevronRight} /></div>}
         </div>
+        {
+          mode === 'detailed' &&
+          <>
+            <label className='fw-bold mt-4'>Instruções</label>
+            <ul className='mx-4'>
+              {exercise?.instructions?.map((instruction, idx) => (
+                <li key={idx}>{instruction}</li>
+              ))}
+            </ul>
+          </>
+        }
         {item.notes?.trim() && (
           <div className="small mt-2 p-2 bg-light rounded" style={{ whiteSpace: 'pre-line' }}>{item.notes}</div>
         )}
