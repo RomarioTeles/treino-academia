@@ -42,7 +42,7 @@ export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Pro
       {division.exercises.length === 0 && <p className="text-muted">Nenhum exercício nesta divisão.</p>}
       {division.exercises.map((item, i) => (
         <ExercisePrescription key={`${index}-${i}-${item.exerciseId}`} position={i + 1} item={item}
-          exercise={catalog.get(item.exerciseId)} muscles={muscles} mode="detailed" />
+          exercise={catalog.get(item.exerciseId)} muscles={muscles} mode="itemlist"/>
       ))}
     </>
   );
