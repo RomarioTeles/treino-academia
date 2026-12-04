@@ -10,6 +10,7 @@ function toExercise(id: string, data: DocumentData): CatalogExercise {
     name: data.name ?? '',
     gifUrl: data.gifUrl ?? '',
     primaryMuscles: Array.isArray(data.muscles?.primary) ? data.muscles.primary : [],
+    instructions: Array.isArray(data.instructions) ? data.instructions : []
   };
 }
 

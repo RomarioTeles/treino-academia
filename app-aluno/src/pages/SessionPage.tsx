@@ -161,9 +161,17 @@ export function SessionPage() {
     /** Derivado das séries: não há campo próprio de conclusão do exercício. */
     const completed = sets.length > 0 && sets.every((s) => s.done);
     const anyDone = sets.some((s) => s.done);
+    const exercise = catalog.get(item.exerciseId);
+
     return (
       <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
-        exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed} mode="detailed">
+        exercise={exercise} muscles={muscles} completed={completed} mode="detailed">
+        <label className='fw-bold mt-4'>Instruções</label>  
+        <ul className='mx-4'>
+          {exercise?.instructions?.map((instruction, idx) => (
+          <li key={idx}>{instruction}</li>
+        ))}
+        </ul>
         <Table size="sm" className="align-middle mt-3 mb-0">
           <thead>
             <tr className="small text-muted">

@@ -5,6 +5,7 @@ export interface CatalogExercise {
   gifUrl: string;
   /** IDs de `muscles` (ex.: "PEITORAL"). */
   primaryMuscles: string[];
+  instructions?: string[];
 }
 
 /** Documento de `muscles` (ID = valor usado em `exercises.muscles`). */
