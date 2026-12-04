@@ -182,13 +182,13 @@ export function SessionPage() {
                     onChange={(e) => updateSet(ei, si, { done: e.target.checked }, true)} />
                 </td>
                 <td>
-                  <Form.Control size="sm" inputMode="numeric" maxLength={VALUE_MAX} placeholder={item.reps}
+                  <Form.Control size="sm" type='number' maxLength={VALUE_MAX} placeholder={item.reps}
                     aria-label={`Repetições feitas na série ${si + 1}`} value={set.reps} disabled={completedSession}
                     onChange={(e) => updateSet(ei, si, { reps: e.target.value }, false)}
                     onBlur={persistTyped} />
                 </td>
                 <td>
-                  <Form.Control size="sm" maxLength={VALUE_MAX} placeholder={item.load?.trim() || 'kg'}
+                  <Form.Control size="sm" type='number' maxLength={VALUE_MAX} placeholder={item.load?.trim() || 'kg'}
                     aria-label={`Carga usada na série ${si + 1}`} value={set.load} disabled={completedSession}
                     onChange={(e) => updateSet(ei, si, { load: e.target.value }, false)}
                     onBlur={persistTyped} />
@@ -197,15 +197,15 @@ export function SessionPage() {
             ))}
           </tbody>
         </Table>
+        {!completedSession && <div className='ms-auto'><RestTimer seconds={item.restSeconds} /></div>}
         {!completedSession && sets.length > 0 && (
-          <div className="d-flex flex-wrap gap-2 mt-2">
+          <div className="d-flex align-items-baseline gap-2">
               <Button size="sm" variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
                 Concluir exercício
               </Button>
               <Button size="sm" variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
                 Desfazer
               </Button>
-            {!completedSession && <div className='ms-auto'><RestTimer seconds={item.restSeconds} /></div>}
           </div>
         )}
       </ExercisePrescription>
