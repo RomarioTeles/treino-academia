@@ -197,15 +197,15 @@ export function SessionPage() {
             ))}
           </tbody>
         </Table>
-        {!completedSession && <div className='ms-auto'><RestTimer seconds={item.restSeconds} /></div>}
+        {!completedSession && <div className='ms-auto border-bottom'><RestTimer seconds={item.restSeconds} /></div>}
         {!completedSession && sets.length > 0 && (
-          <div className="d-flex align-items-baseline gap-2">
-              <Button size="sm" variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
-                Concluir exercício
-              </Button>
-              <Button size="sm" variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
-                Desfazer
-              </Button>
+          <div className="d-flex mt-3 justify-content-end gap-2">
+            <Button size="sm" variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
+              Concluir exercício
+            </Button>
+            <Button size="sm" variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
+              Desfazer
+            </Button>
           </div>
         )}
       </ExercisePrescription>
@@ -303,13 +303,13 @@ export function SessionPage() {
       })}
 
       {!completedSession && (
-            <div className="d-grid mt-3">
-              <Button variant="outline-success" disabled={finishing}
-                onClick={() => (pendingCount > 0 ? setConfirmFinish(true) : void finish())}>
-                {finishing && <Spinner size="sm" className="me-2" />}Finalizar treino
-              </Button>
-            </div>
-          )}
+        <div className="d-grid mt-3">
+          <Button variant="outline-success" disabled={finishing}
+            onClick={() => (pendingCount > 0 ? setConfirmFinish(true) : void finish())}>
+            {finishing && <Spinner size="sm" className="me-2" />}Finalizar treino
+          </Button>
+        </div>
+      )}
 
       <Modal show={confirmFinish} onHide={finishing ? undefined : () => setConfirmFinish(false)} centered>
         <Modal.Header closeButton={!finishing}>
