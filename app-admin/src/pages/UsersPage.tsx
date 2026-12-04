@@ -114,7 +114,7 @@ export function UsersPage() {
                   <td>
                     <div className="d-flex gap-1 flex-wrap">
                       {user.roles.map((role) => (
-                        <Badge key={role} bg="secondary" className="fw-normal">{ROLE_LABELS[role] ?? role}</Badge>
+                        <Badge key={role} bg={user.personalCode ? 'info' : 'secondary'} className="fw-normal">{ROLE_LABELS[role] ?? role}</Badge>
                       ))}
                     </div>
                   </td>
