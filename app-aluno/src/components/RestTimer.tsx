@@ -1,7 +1,7 @@
 import { faClock, faPause, faPlay, faTrash } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect, useState } from 'react';
-import { Button, ButtonGroup } from 'react-bootstrap';
+import { Button } from 'react-bootstrap';
 
 function mmss(totalSeconds: number): string {
   const s = Math.max(0, Math.ceil(totalSeconds));

@@ -1,7 +1,7 @@
 import { faChevronRight } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import type { ReactNode } from 'react';
-import { Badge, Button, Card } from 'react-bootstrap';
+import { Badge, Card } from 'react-bootstrap';
 import type { CatalogExercise, Muscle } from '../models/exercise';
 import { type WorkoutExercise, formatRest } from '../models/workout';
 import { muscleLabels } from '../services/exerciseCatalogService';
