@@ -6,6 +6,8 @@ export interface CatalogExercise {
   /** IDs de `muscles` (ex.: "PEITORAL"). */
   primaryMuscles: string[];
   active: boolean;
+  equipment: string[];
+  bodyParts: string[];
 }
 
 /** Documento de `muscles` (ID = valor usado em `exercises.muscles`). */
@@ -13,3 +15,14 @@ export interface Muscle {
   id: string;
   name: string;
 }
+
+export interface BodyPart {
+  id: string;
+  name: string;
+}
+
+export interface Equipment {
+  id: string;
+  name: string;
+}
+

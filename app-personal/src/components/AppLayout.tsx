@@ -1,13 +1,16 @@
 import { Button, Container, Nav, Navbar } from 'react-bootstrap';
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { usingEmulator } from '../config/firebase';
 import { useAuth } from '../context/authContext';
 import { logout } from '../services/authService';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faArrowLeft } from '@fortawesome/free-solid-svg-icons';
 export function AppLayout() {
   const { profile } = useAuth();
+  const navigate = useNavigate();
   return (
     <>
-      <Navbar bg="dark" variant="dark" expand="md" className="mb-4">
+      <Navbar bg="dark" variant="dark" expand="md" className="mb-1">
         <Container>
           <Navbar.Brand>Academia · Personal</Navbar.Brand>
           <Navbar.Toggle aria-controls="main-nav" />
@@ -27,6 +30,7 @@ export function AppLayout() {
         </Container>
       </Navbar>
       <Container className="pb-4">
+        <Button className='my-2' onClick={() => navigate(-1)}><FontAwesomeIcon icon={faArrowLeft}/>Voltar</Button>
         <Outlet />
       </Container>
     </>

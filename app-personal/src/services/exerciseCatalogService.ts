@@ -12,7 +12,7 @@ import {
   where,
 } from 'firebase/firestore';
 import { db } from '../config/firebase';
-import type { CatalogExercise, Muscle } from '../models/exercise';
+import type { BodyPart, CatalogExercise, Muscle } from '../models/exercise';
 
 const exercisesRef = collection(db, 'exercises');
 
@@ -22,6 +22,7 @@ export interface ExerciseSearch {
   search: string;
   /** ID de `muscles`; vazio = todos. */
   muscle: string;
+  bodyPart: string;
 }
 
 export interface ExerciseSearchPage {
@@ -37,6 +38,8 @@ function toExercise(id: string, data: DocumentData): CatalogExercise {
     gifUrl: data.gifUrl ?? '',
     primaryMuscles: Array.isArray(data.muscles?.primary) ? data.muscles.primary : [],
     active: data.active !== false,
+    bodyParts: data.bodyParts,
+    equipment: data.equipment
   };
 }
 
@@ -53,7 +56,8 @@ export async function searchExercises(
   after: ExerciseCursor | null,
 ): Promise<ExerciseSearchPage> {
   const constraints: QueryConstraint[] = [];
-  if (filters.muscle) constraints.push(where('muscles.primary', 'array-contains', filters.muscle));
+  if (filters.muscle && !filters.bodyPart) constraints.push(where('muscles.primary', 'array-contains', filters.muscle));
+  if (filters.bodyPart && !filters.muscle) constraints.push(where('bodyParts', 'array-contains', filters.bodyPart));
   const prefix = searchPrefix(filters.search);
   if (prefix) constraints.push(where('name', '>=', prefix), where('name', '<=', `${prefix}\uf8ff`));
   constraints.push(orderBy('name'));
@@ -93,4 +97,12 @@ export async function listMuscles(): Promise<Muscle[]> {
 /** Nomes legíveis dos grupos musculares (usa o próprio ID quando não está em `muscles`). */
 export function muscleLabels(muscles: Muscle[], ids: string[]): string {
   return ids.length ? ids.map((id) => muscles.find((m) => m.id === id)?.name ?? id).join(', ') : '—';
+}
+
+export async function listBodyParts(): Promise<BodyPart[]> {
+  const snapshot = await getDocs(collection(db, 'bodyParts'));
+  return snapshot.docs
+    .filter((d) => d.data().active !== false)
+    .map((d) => ({ id: d.id, name: d.data().name ?? d.id }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
 }

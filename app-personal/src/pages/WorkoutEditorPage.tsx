@@ -1,16 +1,20 @@
+import { faArrowDown, faArrowLeft, faArrowUp, faCloudUpload, faPlus, faTrash } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { type FormEvent, useEffect, useRef, useState } from 'react';
-import { Alert, Badge, Button, ButtonGroup, Card, Col, Form, ListGroup, Row, Spinner } from 'react-bootstrap';
+import { Alert, Badge, Button, Card, Col, Form, ListGroup, Row, Spinner } from 'react-bootstrap';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ExercisePickerModal } from '../components/ExercisePickerModal';
 import { GifPreview } from '../components/GifPreview';
 import { useAuth } from '../context/authContext';
-import type { CatalogExercise, Muscle } from '../models/exercise';
+import { type BodyPart, type CatalogExercise, type Muscle } from '../models/exercise';
 import type { Student } from '../models/student';
 import {
-  DIVISION_NAME_MAX, DIVISIONS_MAX, LOAD_MAX, NOTES_MAX, REPS_MAX, WORKOUT_DESCRIPTION_MAX, WORKOUT_NAME_MAX,
-  WORKOUT_STATUS, type WorkoutInput, type WorkoutStatus, exerciseCount,
+  DIVISION_NAME_MAX, DIVISIONS_MAX,
+  exerciseCount,
+  LOAD_MAX, NOTES_MAX, REPS_MAX, WORKOUT_DESCRIPTION_MAX, WORKOUT_NAME_MAX,
+  WORKOUT_STATUS, type WorkoutInput, type WorkoutStatus,
 } from '../models/workout';
-import { getExercisesByIds, listMuscles, muscleLabels } from '../services/exerciseCatalogService';
+import { getExercisesByIds, listMuscles, muscleLabels, listBodyParts } from '../services/exerciseCatalogService';
 import { functionErrorMessage, listMyStudents } from '../services/studentService';
 import { createWorkout, firestoreErrorMessage, getWorkout, updateWorkout } from '../services/workoutService';
 
@@ -132,10 +136,11 @@ export function WorkoutEditorPage() {
   const { profile } = useAuth();
   const [form, setForm] = useState<WorkoutForm>({
     studentId: '', name: '', description: '', status: 'DRAFT',
-    divisions: [{ key: newKey(), name: 'A', exercises: [] }],
+    divisions: [{ key: newKey(), name: 'A', exercises: [] }, { key: newKey(), name: 'B', exercises: [] }, { key: newKey(), name: 'C', exercises: [] }],
   });
   const [students, setStudents] = useState<Student[]>([]);
   const [muscles, setMuscles] = useState<Muscle[]>([]);
+  const [bodyParts, setBodyParts] = useState<BodyPart[]>([]);
   const [catalog, setCatalog] = useState<Map<string, CatalogExercise>>(new Map());
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
@@ -153,14 +158,16 @@ export function WorkoutEditorPage() {
       setLoading(true);
       setLoadError('');
       try {
-        const [loadedStudents, loadedMuscles, workout] = await Promise.all([
+        const [loadedStudents, loadedMuscles, loadedBodyParts, workout] = await Promise.all([
           listMyStudents().catch((e) => { throw new Error(`Erro ao carregar alunos: ${functionErrorMessage(e)}`); }),
           listMuscles(),
+          listBodyParts(),
           id ? getWorkout(id) : Promise.resolve(null),
         ]);
         if (!active) return;
         setStudents(loadedStudents.filter((s) => s.active && s.linkActive));
         setMuscles(loadedMuscles);
+        setBodyParts(loadedBodyParts);
         if (id) {
           if (!workout) throw new Error('Ficha não encontrada.');
           const ids = workout.divisions.flatMap((d) => d.exercises.map((e) => e.exerciseId));
@@ -260,9 +267,8 @@ export function WorkoutEditorPage() {
 
   return (
     <Form noValidate onSubmit={submit}>
-      <div className="d-flex justify-content-between align-items-center mb-3">
+      <div className="d-flex justify-content-start align-items-center mb-3">
         <h1 className="h4 mb-0">{id ? 'Editar ficha' : 'Nova ficha'}</h1>
-        <Link className="btn btn-link" to="/treinos">Voltar para as fichas</Link>
       </div>
       {feedback && (
         <Alert variant={feedback.variant} dismissible onClose={() => setFeedback(null)}>{feedback.message}</Alert>
@@ -329,15 +335,15 @@ export function WorkoutEditorPage() {
               <Form.Control.Feedback type="invalid">{errors[`d${division.key}`]}</Form.Control.Feedback>
             </div>
             <Badge bg="light" text="dark">{division.exercises.length} exercício(s)</Badge>
-            <ButtonGroup size="sm" className="ms-auto">
-              <Button variant="outline-secondary" disabled={saving || di === 0} title="Mover divisão para cima"
-                onClick={() => setDivisions((ds) => move(ds, di, -1))}>↑</Button>
-              <Button variant="outline-secondary" disabled={saving || di === form.divisions.length - 1} title="Mover divisão para baixo"
-                onClick={() => setDivisions((ds) => move(ds, di, 1))}>↓</Button>
-              <Button variant="outline-primary" disabled={saving} onClick={() => setPickerFor(division.key)}>+ Exercícios</Button>
-              <Button variant="outline-danger" disabled={saving}
-                onClick={() => setDivisions((ds) => ds.filter((d) => d.key !== division.key))}>Remover divisão</Button>
-            </ButtonGroup>
+            <div className="ms-auto d-flex gap-1">
+              <Button size={'sm'} variant="outline-secondary" disabled={saving || di === 0} title="Mover divisão para cima"
+                onClick={() => setDivisions((ds) => move(ds, di, -1))}><FontAwesomeIcon icon={faArrowUp} /></Button>
+              <Button size={'sm'} variant="outline-secondary" disabled={saving || di === form.divisions.length - 1} title="Mover divisão para baixo"
+                onClick={() => setDivisions((ds) => move(ds, di, 1))}><FontAwesomeIcon icon={faArrowDown} /></Button>
+              <Button size={'sm'} variant="outline-primary" disabled={saving} onClick={() => setPickerFor(division.key)}><FontAwesomeIcon icon={faPlus} /> Exercícios</Button>
+              <Button size={'sm'} variant="outline-danger" disabled={saving}
+                onClick={() => setDivisions((ds) => ds.filter((d) => d.key !== division.key))}><FontAwesomeIcon icon={faTrash} /> Remover divisão</Button>
+            </div>
           </Card.Header>
           <ListGroup variant="flush">
             {division.exercises.length === 0 && (
@@ -356,27 +362,29 @@ export function WorkoutEditorPage() {
               return (
                 <ListGroup.Item key={item.key}>
                   <div className="d-flex gap-3 align-items-start">
-                    <span className="text-muted fw-semibold pt-1">{ei + 1}.</span>
-                    <GifPreview url={exercise?.gifUrl ?? ''} alt={exercise?.name ?? item.exerciseId} size={72} />
                     <div className="flex-grow-1">
-                      <div className="d-flex flex-wrap justify-content-between gap-2">
-                        <div>
+                      <Row>
+                        <Col xs={2}><span className="text-muted fw-semibold pt-1">{ei + 1}.</span></Col>
+                        <Col xs={10} className='d-flex justify-content-end align-items-baseline gap-2'>
+                          <Button size='sm' variant="outline-secondary" disabled={saving || ei === 0} title="Mover para cima"
+                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, -1) })}><FontAwesomeIcon icon={faArrowUp} /></Button>
+                          <Button size='sm' variant="outline-secondary" disabled={saving || ei === division.exercises.length - 1} title="Mover para baixo"
+                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, 1) })}><FontAwesomeIcon icon={faArrowDown} /></Button>
+                          <Button size='sm' variant="outline-danger" disabled={saving} title="Remover da ficha"
+                            onClick={() => updateDivision(division.key, { exercises: division.exercises.filter((e) => e.key !== item.key) })}>
+                            <FontAwesomeIcon icon={faTrash} />
+                          </Button>
+                        </Col>
+                        <Col xs={3} lg={1} md={2}>
+                          <GifPreview url={exercise?.gifUrl ?? ''} alt={exercise?.name ?? item.exerciseId} size={72} />
+                        </Col>
+                        <Col xs={9}>
                           <div className="fw-semibold">
                             {exercise?.name ?? <span className="text-danger">Exercício não encontrado no catálogo ({item.exerciseId})</span>}
                           </div>
                           <small className="text-muted">{exercise ? muscleLabels(muscles, exercise.primaryMuscles) : '—'}</small>
-                        </div>
-                        <ButtonGroup size="sm">
-                          <Button variant="outline-secondary" disabled={saving || ei === 0} title="Mover para cima"
-                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, -1) })}>↑</Button>
-                          <Button variant="outline-secondary" disabled={saving || ei === division.exercises.length - 1} title="Mover para baixo"
-                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, 1) })}>↓</Button>
-                          <Button variant="outline-danger" disabled={saving} title="Remover da ficha"
-                            onClick={() => updateDivision(division.key, { exercises: division.exercises.filter((e) => e.key !== item.key) })}>
-                            Remover
-                          </Button>
-                        </ButtonGroup>
-                      </div>
+                        </Col>
+                      </Row>
                       <Row className="g-2 mt-1">
                         <Col xs={6} md={2}>
                           <Form.Label className="small mb-0" htmlFor={`${k}-sets`}>Séries</Form.Label>
@@ -416,15 +424,15 @@ export function WorkoutEditorPage() {
       <div className="d-flex flex-wrap gap-2 justify-content-between mb-4">
         <Button variant="outline-secondary" disabled={saving || form.divisions.length >= DIVISIONS_MAX}
           onClick={() => setDivisions((ds) => [...ds, { key: newKey(), name: nextDivisionName(ds), exercises: [] }])}>
-          + Divisão
+          <FontAwesomeIcon icon={faPlus} /> Divisão
         </Button>
         <Button type="submit" disabled={saving}>
-          {saving && <Spinner size="sm" className="me-2" />}Salvar ficha
+          {saving ? <Spinner size="sm" className="me-2" /> : <FontAwesomeIcon icon={faCloudUpload} />} Salvar ficha
         </Button>
       </div>
 
       <ExercisePickerModal show={pickerFor !== null} divisionName={pickerDivision?.name ?? ''} muscles={muscles}
-        onClose={() => setPickerFor(null)} onAdd={addExercise} />
+        onClose={() => setPickerFor(null)} onAdd={addExercise} bodyParts={bodyParts} />
     </Form>
   );
 }

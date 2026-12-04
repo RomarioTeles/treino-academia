@@ -1,6 +1,6 @@
 import { type FormEvent, useCallback, useEffect, useState } from 'react';
 import { Alert, Button, Col, Form, ListGroup, Modal, Row, Spinner } from 'react-bootstrap';
-import type { CatalogExercise, Muscle } from '../models/exercise';
+import type { BodyPart, CatalogExercise, Muscle } from '../models/exercise';
 import {
   type ExerciseCursor, type ExerciseSearch, muscleLabels, searchExercises,
 } from '../services/exerciseCatalogService';
@@ -14,14 +14,15 @@ interface Props {
   /** Nome da divisão que recebe os exercícios. */
   divisionName: string;
   muscles: Muscle[];
+  bodyParts: BodyPart[];
   onClose: () => void;
   onAdd: (exercise: CatalogExercise) => void;
 }
 
 /** Pesquisa no catálogo `exercises` por nome (prefixo) e grupo muscular; permite adicionar vários seguidos. */
-export function ExercisePickerModal({ show, divisionName, muscles, onClose, onAdd }: Props) {
-  const [form, setForm] = useState<ExerciseSearch>({ search: '', muscle: '' });
-  const [filters, setFilters] = useState<ExerciseSearch>({ search: '', muscle: '' });
+export function ExercisePickerModal({ show, divisionName, muscles, bodyParts, onClose, onAdd }: Props) {
+  const [form, setForm] = useState<ExerciseSearch>({ search: '', muscle: '', bodyPart: ''});
+  const [filters, setFilters] = useState<ExerciseSearch>({ search: '', muscle: '', bodyPart: '' });
   const [items, setItems] = useState<CatalogExercise[]>([]);
   const [last, setLast] = useState<ExerciseCursor | null>(null);
   const [hasMore, setHasMore] = useState(false);
@@ -71,14 +72,22 @@ export function ExercisePickerModal({ show, divisionName, muscles, onClose, onAd
       <Modal.Body>
         <Form onSubmit={submit} className="mb-3">
           <Row className="g-2 align-items-end">
-            <Col md={5}>
+            <Col md={4}>
               <Form.Label htmlFor="exercise-search">Nome</Form.Label>
               <Form.Control id="exercise-search" placeholder="Começo do nome, ex.: Supino" value={form.search}
                 onChange={(e) => setForm({ ...form, search: e.target.value })} />
             </Col>
-            <Col md={5}>
+            <Col md={3}>
+              <Form.Label htmlFor="exercise-bodyparts">Parte do corpo</Form.Label>
+              <Form.Select disabled={!!form.muscle} id="exercise-bodyparts" value={form.bodyPart}
+                onChange={(e) => setForm({ ...form, bodyPart: e.target.value })}>
+                <option value="">Todos</option>
+                {bodyParts.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
+              </Form.Select>
+            </Col>
+            <Col md={3}>
               <Form.Label htmlFor="exercise-muscle">Grupo muscular</Form.Label>
-              <Form.Select id="exercise-muscle" value={form.muscle}
+              <Form.Select disabled={!!form.bodyPart} id="exercise-muscle" value={form.muscle}
                 onChange={(e) => setForm({ ...form, muscle: e.target.value })}>
                 <option value="">Todos</option>
                 {muscles.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
