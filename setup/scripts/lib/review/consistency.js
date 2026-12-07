@@ -52,7 +52,7 @@ const NAME_EQUIPMENT = [
   { re: /\b(?:stability|exercise|swiss) ball\b/, expect: ['BOLA_SUICA'] },
   { re: /\bmedicine ball\b/, expect: ['MEDICINE_BALL'] },
   { re: /\bbosu\b/, expect: ['BOSU'] },
-  { re: /\bsled\b/, expect: ['MAQUINA_DE_TRENO'] },
+  { re: /\bsled\b/, expect: ['LEGPESS'] },
   { re: /\bsuspension\b|\btrx\b/, expect: ['FITAS_DE_SUSPENSAO'] },
   { re: /\btowel\b/, expect: ['TOALHA'] },
 ];
