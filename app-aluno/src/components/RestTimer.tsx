@@ -39,29 +39,32 @@ export function RestTimer({ seconds }: { seconds: number }) {
   const progresso = Math.min(100, Math.max(0, ((seconds * 1000 - remainingMs) / (seconds * 1000)) * 100));
 
   return (
-    <div className="d-flex align-items-center gap-2 my-2">
-      <div className="d-flex align-items-center gap-2">
-        {running ? (
-          <Button size='sm' variant="outline-secondary"
-            onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}><FontAwesomeIcon icon={faPause} /></Button>
-        ) : (
-          <Button size='sm' variant="outline-primary" disabled={finished}
-            onClick={() => setEndsAt(Date.now() + remainingMs)}>
-            <FontAwesomeIcon icon={faPlay} />
-          </Button>
-        )}
-        <Button size='sm' variant="outline-secondary" onClick={() => { setEndsAt(null); setRemainingMs(seconds * 1000); }}> <FontAwesomeIcon icon={faUndo} /></Button>
+    <div className="d-flex flex-column">
+      <label className='fw-bold'>Descanso:</label>
+      <div className="d-flex align-items-center gap-2 my-2">
+        <div className="d-flex align-items-center gap-2">
+          {running ? (
+            <Button size='sm' variant="outline-secondary"
+              onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}><FontAwesomeIcon icon={faPause} /></Button>
+          ) : (
+            <Button size='sm' variant="outline-primary" disabled={finished}
+              onClick={() => setEndsAt(Date.now() + remainingMs)}>
+              <FontAwesomeIcon icon={faPlay} />
+            </Button>
+          )}
+          <Button size='sm' variant="outline-secondary" onClick={() => { setEndsAt(null); setRemainingMs(seconds * 1000); }}> <FontAwesomeIcon icon={faUndo} /></Button>
+        </div>
+        <ProgressBar
+          now={progresso}
+          min={0}
+          max={100}
+          className="w-100"
+          variant={finished ? 'success' : 'primary'}
+        />
+        <span className={`fw-semibold fs-5 ms-2 font-monospace ${finished ? 'text-success' : ''}`} aria-live="polite">
+          {mmss(remainingMs / 1000)}
+        </span>
       </div>
-      <ProgressBar
-        now={progresso}
-        min={0}
-        max={100}
-        className="w-100"
-        variant={finished ? 'success' : 'primary'}
-      />
-      <span className={`fw-semibold fs-5 ms-2 font-monospace ${finished ? 'text-success' : ''}`} aria-live="polite">
-         {mmss(remainingMs / 1000)}
-      </span>
     </div>
   );
 }
