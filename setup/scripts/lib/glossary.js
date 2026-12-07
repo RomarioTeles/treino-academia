@@ -83,7 +83,7 @@ export const EQUIPMENT = {
   roller: 'Rolo',
   rope: 'Corda',
   'ski ergometer': 'Ergômetro de esqui',
-  'sled machine': 'Máquina de trenó',
+  'sled machine': 'leg press',
   'smith machine': 'Máquina Smith',
   'stability ball': 'Bola suíça',
   'stationary bike': 'Bicicleta ergométrica',
