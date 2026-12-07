@@ -60,7 +60,7 @@ export function ExercisePrescription({ position, item, exercise, muscles, childr
             </ul>
           </>
         }
-        {mode === 'itemlist' && <div className='text-primary fw-bold mt-3 d-flex align-items-center justify-content-end'>Iniciar</div>}
+        {mode === 'itemlist' && <div className='text-primary fw-bold mt-3 d-flex align-items-center justify-content-end'>Detalhes</div>}
       </Card.Body>
     </Card>
   );
