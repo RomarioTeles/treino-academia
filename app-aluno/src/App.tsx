@@ -21,7 +21,8 @@ export default function App() {
           </Route>
           <Route element={<RequireAccess />}>
             <Route element={<AppLayout />}>
-              <Route index element={<ProfilePage />} />
+              <Route index element={<WorkoutsPage />} />
+              <Route path="profile" element={<ProfilePage />} />
               <Route path="treinos" element={<WorkoutsPage />} />
               <Route path="treinos/:id" element={<WorkoutViewPage />} />
               <Route path="sessao/:id" element={<SessionPage />} />
