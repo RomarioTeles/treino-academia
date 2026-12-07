@@ -1,4 +1,4 @@
-import { faArrowDown, faArrowLeft, faArrowUp, faCloudUpload, faPlus, faTrash } from '@fortawesome/free-solid-svg-icons';
+import { faArrowDown, faArrowUp, faCloudUpload, faPlus, faTrash } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { type FormEvent, useEffect, useRef, useState } from 'react';
 import { Alert, Badge, Button, Card, Col, Form, ListGroup, Row, Spinner } from 'react-bootstrap';
@@ -14,7 +14,7 @@ import {
   LOAD_MAX, NOTES_MAX, REPS_MAX, WORKOUT_DESCRIPTION_MAX, WORKOUT_NAME_MAX,
   WORKOUT_STATUS, type WorkoutInput, type WorkoutStatus,
 } from '../models/workout';
-import { getExercisesByIds, listMuscles, muscleLabels, listBodyParts } from '../services/exerciseCatalogService';
+import { getExercisesByIds, listBodyParts, listMuscles, muscleLabels } from '../services/exerciseCatalogService';
 import { functionErrorMessage, listMyStudents } from '../services/studentService';
 import { createWorkout, firestoreErrorMessage, getWorkout, updateWorkout } from '../services/workoutService';
 
