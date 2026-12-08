@@ -1,15 +1,14 @@
 import { useEffect, useState } from 'react';
-import { Alert, Button, Spinner } from 'react-bootstrap';
+import { Alert, Badge, Button, Card, Spinner } from 'react-bootstrap';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { WorkoutContent } from '../components/WorkoutContent';
 import { useAuth } from '../context/authContext';
 import { useActiveSession } from '../hooks/useActiveSession';
+import { useLastSessions } from '../hooks/useLastSessions';
 import { isLegacySession } from '../models/session';
 import type { Workout } from '../models/workout';
 import { cancelLegacySession, startSession } from '../services/sessionService';
 import { listWorkoutPersonals, loadErrorMessage, watchWorkout } from '../services/workoutService';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faChevronLeft } from '@fortawesome/free-solid-svg-icons';
 
 /** Detalhes da ficha disponibilizada (somente leitura); cada divisão tem o próprio "Iniciar treino". */
 export function WorkoutViewPage() {
@@ -24,6 +23,7 @@ export function WorkoutViewPage() {
   const [starting, setStarting] = useState<number | null>(null);
   const [startError, setStartError] = useState('');
   const [canceling, setCanceling] = useState(false);
+  const { last: lastSession } = useLastSessions(workout?.studentId);
 
   useEffect(() => watchWorkout(id, (w) => {
     setWorkout(w);
@@ -53,7 +53,7 @@ export function WorkoutViewPage() {
     setCanceling(true);
     try {
       await cancelLegacySession(sessionid);
-      navigate('/treinos/'+id);
+      navigate('/treinos/' + id);
     } catch (e) {
       console.log(e)
       setError(`Não foi possível encerrar a sessão: ${loadErrorMessage(e)}`);
@@ -61,12 +61,11 @@ export function WorkoutViewPage() {
     }
   };
 
-  const back = <Link className="btn border-0 text-primary px-0" to="/treinos"><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Link>;
 
-  if (error) return <>{back}<Alert variant="danger">{error}</Alert></>;
+  if (error) return <><Alert variant="danger">{error}</Alert></>;
   if (workout === undefined) return <div className="text-center my-5"><Spinner /></div>;
   if (workout === null) {
-    return <>{back}<Alert variant="warning">Esta ficha não está disponível.</Alert></>;
+    return <><Alert variant="warning">Esta ficha não está disponível.</Alert></>;
   }
 
   /** Divisão desta ficha em andamento (localizada pelo nome, que é único na ficha). */
@@ -78,27 +77,20 @@ export function WorkoutViewPage() {
     const division = workout.divisions[index];
     if (activeSession === undefined) return <div className="text-center my-3"><Spinner size="sm" /></div>;
     if (activeSession) {
-      if (index === inProgressIndex) {
-        return (
-          <div className="d-grid my-3">
-            <Link className="btn btn-success btn-lg" to={`/sessao/${activeSession.id}`}>Continuar treino {division.name}</Link>
-          </div>
-        );
-      }
       return (
         <Alert variant="warning" className="my-3 d-flex flex-wrap align-items-center justify-content-center gap-2">
           <span>
             Você já tem um treino em andamento
             {!isLegacySession(activeSession) && <> (divisão {activeSession.divisionName})</>}. Conclua-o antes de iniciar outro.
           </span>
-          <Button size='sm' variant='dark' onClick={() => cancelLegacy(activeSession.id)}>{canceling && <Spinner size="sm" className="me-2" />}Encerrar treino em andamento</Button>
-          <Link className="btn btn-sm btn-warning" to={`/sessao/${activeSession.id}`}>Ver treino em andamento</Link>
+          <Button size='sm' variant='dark' onClick={() => cancelLegacy(activeSession.id)}>{canceling && <Spinner size="sm" className="me-2" />}Encerrar treino</Button>
+          <Link className="btn btn-sm btn-warning" to={`/sessao/${activeSession.id}`}>Continuar treinando</Link>
         </Alert>
       );
     }
     return (
       <div className="d-grid my-3">
-        <Button size="lg" onClick={() => void start(index)} disabled={starting !== null || division.exercises.length === 0}>
+        <Button variant='warning' size="lg" onClick={() => void start(index)} disabled={starting !== null || division.exercises.length === 0}>
           {starting === index && <Spinner size="sm" className="me-2" />}Iniciar treino {division.name}
         </Button>
       </div>
@@ -107,22 +99,26 @@ export function WorkoutViewPage() {
 
   return (
     <>
-      {back}
-      <h1 className="h4 mb-1">{workout.name}</h1>
-      {personalName && <div className="small text-muted">Personal: {personalName}</div>}
-      {workout.description && <p className="mt-2 mb-3" style={{ whiteSpace: 'pre-line' }}>{workout.description}</p>}
-      {activeError ? <Alert variant="danger" className="mt-3">Erro ao verificar treino em andamento: {loadErrorMessage(activeError)}</Alert> : null}
-      {startError && <Alert variant="danger" className="mt-3">{startError}</Alert>}
-      {workout.divisions.length > 1 && <p className="small text-muted mb-0">Escolha a divisão que deseja executar.</p>}
-
+      <Card>
+        <Card.Body>
+          <h1 className="h4 mb-1">{workout.name}</h1>
+          {personalName && <div className="small text-muted">Personal: {personalName}</div>}
+          {workout.description && <p className="mt-2 mb-3" style={{ whiteSpace: 'pre-line' }}>{workout.description}</p>}
+          {lastSession && <div className="small text-muted">Último treino: <Badge bg='dark'>{lastSession.divisionName}</Badge> em {new Date(lastSession.startedAt!).toLocaleString('pt-BR')}</div>}
+          {activeError ? <Alert variant="danger" className="mt-3">Erro ao verificar treino em andamento: {loadErrorMessage(activeError)}</Alert> : null}
+          {startError && <Alert variant="danger" className="mt-3">{startError}</Alert>}
+          {workout.divisions.length > 1 && <p className="small text-muted mb-0">Escolha a divisão que deseja executar.</p>}
+        </Card.Body>
+      </Card>
+      <h2 className="h5 my-2">Divisões:</h2>
       <WorkoutContent workout={workout} divisionAction={divisionAction}
         inProgressIndex={inProgressIndex >= 0 ? inProgressIndex : undefined} />
-        <div className="d-flex gap-2 justify-content-end mt-3">
-          <Button variant='outline-secondary' size='lg'
-            onClick={() => navigate(-1)}>
-            Voltar
-          </Button>
-        </div>
+      <div className="d-flex gap-2 justify-content-end mt-3">
+        <Button variant='outline-secondary' size='lg'
+          onClick={() => navigate(-1)}>
+          Voltar
+        </Button>
+      </div>
     </>
   );
 }

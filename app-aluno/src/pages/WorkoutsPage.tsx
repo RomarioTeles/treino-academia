@@ -39,12 +39,12 @@ export function WorkoutsPage() {
     <>
       <h1 className="h4 mb-3">Meus treinos</h1>
       {activeSession && (
-        <Alert variant="info" className="d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <Alert variant="warning" className="d-flex flex-wrap align-items-center justify-content-between gap-2">
           <span>
             Você tem um treino em andamento
             {isLegacySession(activeSession) ? ' (sessão antiga, sem divisão)' : `: divisão ${activeSession.divisionName}`}.
           </span>
-          <Link className="btn btn-sm btn-primary" to={`/sessao/${activeSession.id}`}>Continuar</Link>
+          <Link className="btn btn-sm btn-dark" to={`/sessao/${activeSession.id}`}>Continuar</Link>
         </Alert>
       )}
       {workouts.length > 0 && <p className="small text-muted">Selecione uma ficha para ver as divisões e iniciar o treino de uma delas.</p>}
@@ -73,7 +73,7 @@ export function WorkoutsPage() {
                   </div>
                 </div>
                 <div className='text-end'>
-                  <span className="text-primary fs-4" aria-hidden><FontAwesomeIcon icon={faChevronRight} /></span>
+                  <span className="text-dark fs-4" aria-hidden><FontAwesomeIcon icon={faChevronRight} /></span>
                 </div>
               </div>
             </Link>

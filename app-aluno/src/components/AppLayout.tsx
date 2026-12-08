@@ -1,12 +1,13 @@
 import { faDumbbell, faRightFromBracket, faUser } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Button, Container, Nav, Navbar } from 'react-bootstrap';
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { usingEmulator } from '../config/firebase';
 import { useAuth } from '../context/authContext';
 import { logout } from '../services/authService';
 export function AppLayout() {
   const { profile } = useAuth();
+  const navigate = useNavigate();
   return (
     <>
       <Navbar bg="dark" variant="dark" expand="md" className="mb-4">
@@ -27,6 +28,7 @@ export function AppLayout() {
         </Container>
       </Navbar>
       <Container className="pb-4">
+        <Button variant='outline-warning mb-3' onClick={() => navigate(-1)}>Voltar</Button>
         <Outlet />
       </Container>
     </>

@@ -1,8 +1,6 @@
-import { faChevronLeft } from '@fortawesome/free-solid-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect, useRef, useState } from 'react';
 import { Alert, Badge, Button, Card, Form, Modal, Spinner, Table } from 'react-bootstrap';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import { ExercisePrescription } from '../components/ExercisePrescription';
 import { RestTimer } from '../components/RestTimer';
 import { useCatalog } from '../hooks/useCatalog';
@@ -203,7 +201,7 @@ export function SessionPage() {
             <Button variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
               Desfazer
             </Button>
-            <Button variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
+            <Button variant="warning" disabled={completed} onClick={() => setAllSets(ei, true)}>
               Concluir exercício
             </Button>
             
@@ -213,16 +211,13 @@ export function SessionPage() {
     );
   }
 
-  const back = <Link className="btn btn-link px-0" to="/treinos"><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Link>;
-
-  if (error) return <>{back}<Alert variant="danger">{error}</Alert></>;
+  if (error) return <><Alert variant="danger">{error}</Alert></>;
   if (session === undefined) return <div className="text-center my-5"><Spinner /></div>;
-  if (session === null) return <>{back}<Alert variant="warning">Treino não encontrado.</Alert></>;
+  if (session === null) return <><Alert variant="warning">Treino não encontrado.</Alert></>;
 
   if (isLegacySession(session)) {
     return (
       <>
-        {back}
         <Alert variant="warning">
           <p className="mb-2">
             Esta sessão foi iniciada para a ficha inteira, antes da execução por divisão, e não indica qual divisão
@@ -242,7 +237,7 @@ export function SessionPage() {
   }
 
   if (session.status !== 'IN_PROGRESS' && session.status !== 'COMPLETED') {
-    return <>{back}<Alert variant="info">Esta sessão não está mais em andamento.</Alert></>;
+    return <><Alert variant="info">Esta sessão não está mais em andamento.</Alert></>;
   }
 
   const completedSession = session.status === 'COMPLETED';
@@ -253,7 +248,6 @@ export function SessionPage() {
   if (selectedExercise) {
     return (
       <>
-        <Button className='mb-4 border-0' variant='outline-primary' onClick={() => setSelectedExercise(null)}><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Button>
         {renderExercise()}
       </>
     )
@@ -261,9 +255,7 @@ export function SessionPage() {
 
   return (
     <>
-      <Button className='mb-4 border-0' variant='outline-primary' onClick={() => navigate(-1)}><FontAwesomeIcon icon={faChevronLeft} /> Voltar</Button>
-
-      <Card className={`mb-3 ${completedSession ? 'border-success' : 'border-primary'}`}>
+      <Card className={`mb-3 ${completedSession ? 'border-success' : 'border-warning'}`}>
         <Card.Body>
           <div className="d-flex justify-content-between align-items-start gap-2">
             <div>
@@ -276,7 +268,7 @@ export function SessionPage() {
                 {completedSession && <> · Fim: {formatDateTime(session.finishedAt)}</>}
               </div>
             </div>
-            {completedSession ? <Badge bg="success">Concluído</Badge> : <Badge bg="primary">Em andamento</Badge>}
+            {completedSession ? <Badge bg="success">Concluído</Badge> : <Badge bg="warning">Em andamento</Badge>}
           </div>
           <div className="small mt-2">
             {doneCount} de {totalCount} série(s) concluída(s)
@@ -309,7 +301,7 @@ export function SessionPage() {
             onClick={() => navigate(-1)}>
             Voltar
           </Button>
-          <Button size='lg' disabled={finishing}
+          <Button variant='warning' size='lg' disabled={finishing}
             onClick={() => (pendingCount > 0 ? setConfirmFinish(true) : void finish())}>
             {finishing && <Spinner className="me-2" />}Finalizar treino
           </Button>
@@ -326,7 +318,7 @@ export function SessionPage() {
         </Modal.Body>
         <Modal.Footer>
           <Button variant="secondary" onClick={() => setConfirmFinish(false)} disabled={finishing}>Continuar treinando</Button>
-          <Button variant="success" onClick={() => void finish()} disabled={finishing}>
+          <Button variant="warning" onClick={() => void finish()} disabled={finishing}>
             {finishing && <Spinner size="sm" className="me-2" />}Finalizar
           </Button>
         </Modal.Footer>

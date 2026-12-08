@@ -1,7 +1,7 @@
 import { type ReactNode, useEffect, useState } from 'react';
-import { Alert, Badge, Nav } from 'react-bootstrap';
+import { Alert, Nav } from 'react-bootstrap';
 import { useCatalog } from '../hooks/useCatalog';
-import { useLastSessions } from '../hooks/useLastSessions';
+import type { WorkoutSession } from '../models/session';
 import type { Workout } from '../models/workout';
 import { ExercisePrescription } from './ExercisePrescription';
 
@@ -11,11 +11,11 @@ interface Props {
   divisionAction?: (index: number) => ReactNode;
   /** Índice da divisão com sessão em andamento (marcada na aba). */
   inProgressIndex?: number;
+  lastSession?: WorkoutSession
 }
 
 /** Divisões (abas) e exercícios da ficha, na ordem definida pelo personal. Somente leitura. */
-export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Props) {
-  const { last: lastSession } = useLastSessions(workout?.studentId);
+export function WorkoutContent({ workout, divisionAction, inProgressIndex , lastSession}: Props) {
   const { catalog, muscles, error } = useCatalog(workout.divisions.flatMap((d) => d.exercises.map((e) => e.exerciseId)));
 
   const nextDivisionIndex = lastSession
@@ -36,13 +36,12 @@ export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Pro
   return (
     <>
       {error && <Alert variant="danger">{error}</Alert>}
-      {lastSession && <div className="small text-muted">Último treino: <Badge>{lastSession.divisionName}</Badge> em {new Date(lastSession.startedAt!).toLocaleString('pt-BR')}</div>}
       <Nav fill variant="pills" className="my-3 flex-nowrap overflow-auto" activeKey={String(index)}
         onSelect={(key) => setActive(Number(key))}>
         {workout.divisions.map((d, i) => (
-          <Nav.Item key={`${i}-${d.name}`}>
+          <Nav.Item key={`${i}-${d.name}`} className='mx-1'>
             <Nav.Link eventKey={String(i)} 
-              className={`text-nowrap ${i === inProgressIndex ? 'fw-bold text-success' : ''} ${i === inProgressIndex && index === inProgressIndex ? 'bg-success text-white' : ''}`}>
+              className={`text-nowrap text-dark fw-bold ${ index === i ? 'bg-warning' : 'bg-dark text-white'}`}>
               {d.name}
             </Nav.Link>
           </Nav.Item>

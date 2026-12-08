@@ -47,7 +47,7 @@ export function RestTimer({ seconds }: { seconds: number }) {
             <Button size='sm' variant="outline-secondary"
               onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}><FontAwesomeIcon icon={faPause} /></Button>
           ) : (
-            <Button size='sm' variant="outline-primary" disabled={finished}
+            <Button size='sm' variant="outline-warning" disabled={finished}
               onClick={() => setEndsAt(Date.now() + remainingMs)}>
               <FontAwesomeIcon icon={faPlay} />
             </Button>

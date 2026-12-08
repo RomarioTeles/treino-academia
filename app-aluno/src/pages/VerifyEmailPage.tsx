@@ -34,7 +34,7 @@ export function VerifyEmailPage() {
         <Button disabled={busy} onClick={() => void act(refresh, 'Ainda não identificamos a confirmação do e-mail.')}>
           {busy && <Spinner size="sm" className="me-2" />}Já confirmei
         </Button>
-        <Button variant="outline-primary" disabled={busy || !user}
+        <Button variant="outline-warning" disabled={busy || !user}
           onClick={() => user && void act(() => resendVerification(user), 'E-mail de verificação reenviado.')}>
           Reenviar e-mail
         </Button>

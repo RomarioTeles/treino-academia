@@ -38,8 +38,8 @@ export function ExercisePrescription({ position, item, exercise, muscles, childr
           <div className="flex-grow-1">
             <div className="small text-muted">{exercise ? muscleLabels(muscles, exercise.primaryMuscles) : '—'}</div>
             <div className="d-flex flex-wrap gap-1 mt-2">
-              <Badge bg="primary">{item.sets} série(s)</Badge>
-              <Badge bg="primary">{item.reps} repetições</Badge>
+              <Badge bg="dark">{item.sets} série(s)</Badge>
+              <Badge bg="dark">{item.reps} repetições</Badge>
               {item.load?.trim() && <Badge bg="secondary">Carga: {item.load}</Badge>}
               <Badge bg="light" text="dark" className="border">Descanso: {formatRest(item.restSeconds)}</Badge>
             </div>
@@ -60,7 +60,7 @@ export function ExercisePrescription({ position, item, exercise, muscles, childr
             </ul>
           </>
         }
-        {mode === 'itemlist' && onClick && <div className='text-primary fw-bold mt-3 d-flex align-items-center justify-content-end'>Detalhes</div>}
+        {mode === 'itemlist' && onClick && <div className='text-warning fw-bold mt-3 d-flex align-items-center justify-content-end'>Detalhes</div>}
       </Card.Body>
     </Card>
   );
