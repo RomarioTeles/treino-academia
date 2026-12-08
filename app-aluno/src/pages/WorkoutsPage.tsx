@@ -1,10 +1,12 @@
+import { faChevronRight, faDumbbell } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect, useState } from 'react';
 import { Alert, Card, Spinner } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/authContext';
-import { type Workout, exerciseCount } from '../models/workout';
 import { useActiveSession } from '../hooks/useActiveSession';
 import { isLegacySession } from '../models/session';
+import { type Workout, exerciseCount } from '../models/workout';
 import { listWorkoutPersonals, loadErrorMessage, watchMyWorkouts } from '../services/workoutService';
 
 /** Fichas disponibilizadas ao aluno, atualizadas em tempo real. */
@@ -56,19 +58,23 @@ export function WorkoutsPage() {
         <div className="list-group">
           {workouts.map((workout) => (
             <Link key={workout.id} to={`/treinos/${workout.id}`} className="list-group-item list-group-item-action py-3">
-              <div className="d-flex justify-content-between align-items-start gap-2">
-                <div>
-                  <div className="fw-semibold">{workout.name}</div>
-                  {workout.description && <div className="small text-body-secondary mt-1">{workout.description}</div>}
-                  <div className="small text-muted mt-1">
-                    Personal: {personals.get(workout.personalId) ?? '—'}
+              <div className="d-flex justify-content-between align-items-center align-items-center gap-2">
+                <div className="d-flex align-items-center align-items-center gap-2">
+                  <div>
+                    <div className="fw-semibold"><FontAwesomeIcon icon={faDumbbell} /> {workout.name}</div>
+                    {workout.description && <div className="small mt-1">{workout.description}</div>}
+                    <div className="small text-muted mt-1">
+                      Personal: {personals.get(workout.personalId) ?? '—'}
+                    </div>
+                    <div className="small text-muted mt-2">
+                      {workout.divisions.length} divisão(ões): {workout.divisions.map((d) => d.name).join(', ') || '—'}
+                      {' · '}{exerciseCount(workout)} exercício(s)
+                    </div>
                   </div>
                 </div>
-                <span className="text-muted fs-4" aria-hidden>›</span>
-              </div>
-              <div className="small text-muted mt-2">
-                {workout.divisions.length} divisão(ões): {workout.divisions.map((d) => d.name).join(', ') || '—'}
-                {' · '}{exerciseCount(workout)} exercício(s)
+                <div className='text-end'>
+                  <span className="text-primary fs-4" aria-hidden><FontAwesomeIcon icon={faChevronRight} /></span>
+                </div>
               </div>
             </Link>
           ))}
