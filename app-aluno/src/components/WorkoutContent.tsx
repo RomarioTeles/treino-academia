@@ -1,5 +1,5 @@
 import { type ReactNode, useEffect, useState } from 'react';
-import { Alert, Nav } from 'react-bootstrap';
+import { Alert, Badge, Nav } from 'react-bootstrap';
 import { useCatalog } from '../hooks/useCatalog';
 import { useLastSessions } from '../hooks/useLastSessions';
 import type { Workout } from '../models/workout';
@@ -36,6 +36,7 @@ export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Pro
   return (
     <>
       {error && <Alert variant="danger">{error}</Alert>}
+      {lastSession && <div className="small text-muted">Último treino: <Badge>{lastSession.divisionName}</Badge> em {new Date(lastSession.startedAt!).toLocaleString('pt-BR')}</div>}
       <Nav fill variant="pills" className="my-3 flex-nowrap overflow-auto" activeKey={String(index)}
         onSelect={(key) => setActive(Number(key))}>
         {workout.divisions.map((d, i) => (
