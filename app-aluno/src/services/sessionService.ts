@@ -1,4 +1,7 @@
-import { Timestamp, collection, doc, onSnapshot, serverTimestamp, updateDoc, writeBatch } from 'firebase/firestore';
+import {
+  Timestamp, collection, doc, getDocs,
+  limit, onSnapshot, orderBy, query, serverTimestamp, updateDoc, where, writeBatch
+} from 'firebase/firestore';
 import { db } from '../config/firebase';
 import { type ExerciseProgress, type WorkoutSession, emptyProgress } from '../models/session';
 import type { Workout } from '../models/workout';
@@ -94,4 +97,48 @@ export async function completeSession(sessionId: string, progress: ExerciseProgr
 /** Encerra uma sessão antiga (sem divisão) sem apagá-la, liberando o início de um novo treino. */
 export async function cancelLegacySession(sessionId: string): Promise<void> {
   await updateDoc(doc(sessionsRef, sessionId), { status: 'CANCELED' });
+}
+
+/**
+ * Busca as últimas sessões concluídas do aluno, da mais recente para a mais antiga.
+ */
+export async function getLastCompletedSessions(
+  studentId: string,
+  maxResults = 10,
+): Promise<WorkoutSession[]> {
+  const q = query(
+    sessionsRef,
+    where('studentId', '==', studentId),
+    where('status', '==', 'COMPLETED'),
+    orderBy('startedAt', 'desc'),
+    limit(maxResults),
+  );
+
+  const snapshot = await getDocs(q);
+
+  return snapshot.docs.map((snapshot) => {
+    const data = snapshot.data();
+
+    return {
+      id: snapshot.id,
+      studentId: data.studentId,
+      personalId: data.personalId,
+      workoutId: data.workoutId,
+      status: data.status,
+      startedAt: data.startedAt instanceof Timestamp
+        ? data.startedAt.toMillis()
+        : null,
+      finishedAt: data.finishedAt instanceof Timestamp
+        ? data.finishedAt.toMillis()
+        : null,
+      divisionIndex: typeof data.divisionIndex === 'number'
+        ? data.divisionIndex
+        : undefined,
+      divisionName: typeof data.divisionName === 'string'
+        ? data.divisionName
+        : undefined,
+      exercises: Array.isArray(data.exercises) ? data.exercises : undefined,
+      progress: Array.isArray(data.progress) ? data.progress : undefined,
+    };
+  });
 }

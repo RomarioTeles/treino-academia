@@ -25,6 +25,7 @@ export function logout(): Promise<void> {
 export function resetPassword(email: string): Promise<void> {
   return sendPasswordResetEmail(auth, normalizeEmail(email));
 }
+
 /**
  * Cria a conta com o e-mail do convite e envia a verificação. A associação ao cadastro em `users`
  * acontece depois, pela Cloud Function `acceptStudentInvite`, com o e-mail já verificado.

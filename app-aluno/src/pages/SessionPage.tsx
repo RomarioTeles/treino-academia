@@ -200,12 +200,13 @@ export function SessionPage() {
         {!completedSession && <div className='ms-auto border-bottom'><RestTimer seconds={item.restSeconds} /></div>}
         {!completedSession && sets.length > 0 && (
           <div className="d-flex mt-3 justify-content-end gap-2">
-            <Button size="sm" variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
-              Concluir exercício
-            </Button>
-            <Button size="sm" variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
+            <Button variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
               Desfazer
             </Button>
+            <Button variant="success" disabled={completed} onClick={() => setAllSets(ei, true)}>
+              Concluir exercício
+            </Button>
+            
           </div>
         )}
       </ExercisePrescription>
@@ -303,10 +304,14 @@ export function SessionPage() {
       })}
 
       {!completedSession && (
-        <div className="d-grid mt-3">
-          <Button variant="outline-success" disabled={finishing}
+        <div className="d-flex gap-2 justify-content-end mt-3">
+          <Button variant='outline-secondary' size='lg'
+            onClick={() => navigate(-1)}>
+            Voltar
+          </Button>
+          <Button size='lg' disabled={finishing}
             onClick={() => (pendingCount > 0 ? setConfirmFinish(true) : void finish())}>
-            {finishing && <Spinner size="sm" className="me-2" />}Finalizar treino
+            {finishing && <Spinner className="me-2" />}Finalizar treino
           </Button>
         </div>
       )}

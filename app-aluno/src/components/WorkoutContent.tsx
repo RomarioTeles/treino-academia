@@ -1,6 +1,7 @@
-import { type ReactNode, useState } from 'react';
-import { Alert, Badge, Nav } from 'react-bootstrap';
+import { type ReactNode, useEffect, useState } from 'react';
+import { Alert, Nav } from 'react-bootstrap';
 import { useCatalog } from '../hooks/useCatalog';
+import { useLastSessions } from '../hooks/useLastSessions';
 import type { Workout } from '../models/workout';
 import { ExercisePrescription } from './ExercisePrescription';
 
@@ -14,9 +15,19 @@ interface Props {
 
 /** Divisões (abas) e exercícios da ficha, na ordem definida pelo personal. Somente leitura. */
 export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Props) {
-  const [active, setActive] = useState(inProgressIndex ?? 0);
+  const { last: lastSession } = useLastSessions(workout?.studentId);
   const { catalog, muscles, error } = useCatalog(workout.divisions.flatMap((d) => d.exercises.map((e) => e.exerciseId)));
 
+  const nextDivisionIndex = lastSession
+    ? ((lastSession.divisionIndex ?? -1) + 1) % workout.divisions.length
+    : 0;
+
+  const [active, setActive] = useState(inProgressIndex ?? 0);
+
+  useEffect(() => {
+    setActive(inProgressIndex ?? nextDivisionIndex);
+  }, [inProgressIndex, nextDivisionIndex]);
+  
   if (workout.divisions.length === 0) return <Alert variant="info" className="mt-3">Esta ficha ainda não tem divisões.</Alert>;
 
   const index = Math.min(active, workout.divisions.length - 1);
@@ -25,13 +36,13 @@ export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Pro
   return (
     <>
       {error && <Alert variant="danger">{error}</Alert>}
-      <Nav variant="pills" className="my-3 flex-nowrap overflow-auto" activeKey={String(index)}
+      <Nav fill variant="pills" className="my-3 flex-nowrap overflow-auto" activeKey={String(index)}
         onSelect={(key) => setActive(Number(key))}>
         {workout.divisions.map((d, i) => (
           <Nav.Item key={`${i}-${d.name}`}>
-            <Nav.Link eventKey={String(i)} className="text-nowrap">
+            <Nav.Link eventKey={String(i)} 
+              className={`text-nowrap ${i === inProgressIndex ? 'fw-bold text-success' : ''} ${i === inProgressIndex && index === inProgressIndex ? 'bg-success text-white' : ''}`}>
               {d.name}
-              {i === inProgressIndex && <Badge bg="success" className="ms-2">em andamento</Badge>}
             </Nav.Link>
           </Nav.Item>
         ))}
@@ -42,7 +53,7 @@ export function WorkoutContent({ workout, divisionAction, inProgressIndex }: Pro
       {division.exercises.length === 0 && <p className="text-muted">Nenhum exercício nesta divisão.</p>}
       {division.exercises.map((item, i) => (
         <ExercisePrescription key={`${index}-${i}-${item.exerciseId}`} position={i + 1} item={item}
-          exercise={catalog.get(item.exerciseId)} muscles={muscles} mode="itemlist"/>
+          exercise={catalog.get(item.exerciseId)} muscles={muscles} mode="itemlist" />
       ))}
     </>
   );

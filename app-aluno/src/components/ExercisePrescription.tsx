@@ -15,7 +15,7 @@ interface Props {
   /** Destaque de exercício concluído (estado calculado por quem usa o componente). */
   completed?: boolean;
   onClick?: () => void;
-  mode: 'itemlist' | 'detailed'
+  mode: 'itemlist' | 'detailed' | null
 }
 
 /** Exercício com a prescrição do personal: nome, GIF, grupo muscular, séries, repetições, carga, descanso e observações. */
@@ -60,7 +60,7 @@ export function ExercisePrescription({ position, item, exercise, muscles, childr
             </ul>
           </>
         }
-        {mode === 'itemlist' && <div className='text-primary fw-bold mt-3 d-flex align-items-center justify-content-end'>Detalhes</div>}
+        {mode === 'itemlist' && onClick && <div className='text-primary fw-bold mt-3 d-flex align-items-center justify-content-end'>Detalhes</div>}
       </Card.Body>
     </Card>
   );
