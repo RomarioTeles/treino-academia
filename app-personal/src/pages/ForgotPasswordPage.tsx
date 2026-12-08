@@ -41,11 +41,11 @@ export function ForgotPasswordPage() {
           <Form.Control type="email" autoComplete="username" autoFocus value={email}
             onChange={(e) => setEmail(e.target.value)} disabled={busy} />
         </Form.Group>
-        <Button type="submit" className="w-100" disabled={busy}>
+        <Button variant='warning' type="submit" className="w-100" disabled={busy}>
           {busy && <Spinner size="sm" className="me-2" />}Enviar link
         </Button>
       </Form>
-      <div className="mt-3 small text-center"><Link to="/login">Voltar ao login</Link></div>
+      <div className="mt-3 small text-center"><Link className='text-dark' to="/login">Voltar ao login</Link></div>
     </AuthLayout>
   );
 }

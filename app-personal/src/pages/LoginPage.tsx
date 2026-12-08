@@ -37,13 +37,13 @@ export function LoginPage() {
           <Form.Control type="password" autoComplete="current-password" value={password}
             onChange={(e) => setPassword(e.target.value)} disabled={busy} />
         </Form.Group>
-        <Button type="submit" className="w-100" disabled={busy}>
+        <Button variant='warning' type="submit" className="w-100" disabled={busy}>
           {busy && <Spinner size="sm" className="me-2" />}Entrar
         </Button>
       </Form>
       <div className="d-flex justify-content-between mt-3 small">
-        <Link to="/recuperar-senha">Esqueci a senha</Link>
-        <Link to="/cadastro">Criar conta</Link>
+        <Link className='text-dark' to="/recuperar-senha">Esqueci a senha</Link>
+        <Link className='text-dark' to="/cadastro">Criar conta</Link>
       </div>
     </AuthLayout>
   );

@@ -53,12 +53,12 @@ export function RegisterPage() {
             onChange={(e) => setPassword(e.target.value)} disabled={busy} />
           <Form.Control.Feedback type="invalid">{errors.password}</Form.Control.Feedback>
         </Form.Group>
-        <Button type="submit" className="w-100" disabled={busy}>
+        <Button variant='warning' type="submit" className="w-100" disabled={busy}>
           {busy && <Spinner size="sm" className="me-2" />}Criar conta
         </Button>
       </Form>
       <div className="mt-3 small text-center">
-        Já tem conta? <Link to="/login">Entrar</Link>
+        Já tem conta? <Link className='text-dark' to="/login">Entrar</Link>
       </div>
     </AuthLayout>
   );
