@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Badge, Button, ButtonGroup, Card, Col, Form, Row, Spinner, Table } from 'react-bootstrap';
+import { Alert, Badge, Button, Card, Col, Form, Row, Spinner, Table } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { formatDate } from '../components/InviteModal';
 import { useAuth } from '../context/authContext';
@@ -98,7 +98,7 @@ export function WorkoutsPage() {
                 onChange={(e) => setSearch(e.target.value)} />
             </Col>
             <Col md={4} className="text-md-end">
-              <Link className="btn btn-primary" to="/treinos/nova">+ Nova ficha</Link>
+              <Link className="btn btn-warning" to="/treinos/nova">Nova ficha</Link>
             </Col>
           </Row>
 
@@ -127,21 +127,19 @@ export function WorkoutsPage() {
                     <td><Badge bg={status.bg} text={workout.status === 'SUSPENDED' ? 'dark' : undefined}>{status.label}</Badge></td>
                     <td>{formatDate(workout.updatedAt)}</td>
                     <td className="text-end text-nowrap">
-                      <ButtonGroup size="sm">
-                        <Link className="btn btn-outline-primary" to={`/treinos/${workout.id}`}>Editar</Link>
+                        <Link className="btn btn-sm btn-outline-dark me-1" to={`/treinos/${workout.id}`}>Editar</Link>
                         {workout.status === 'PUBLISHED' ? (
-                          <Button variant="outline-warning" disabled={changing !== null}
+                          <Button size='sm' variant="outline-dark" className='me-1' disabled={changing !== null}
                             onClick={() => void changeStatus(workout, 'SUSPENDED')}>
                             {changing === workout.id && <Spinner size="sm" className="me-1" />}Suspender
                           </Button>
                         ) : (
-                          <Button variant="outline-success" disabled={changing !== null || !name}
+                          <Button size='sm' className='me-1' variant="outline-success" disabled={changing !== null || !name}
                             title={name ? undefined : 'O aluno não está mais vinculado a você.'}
                             onClick={() => void changeStatus(workout, 'PUBLISHED')}>
                             {changing === workout.id && <Spinner size="sm" className="me-1" />}Disponibilizar
                           </Button>
                         )}
-                      </ButtonGroup>
                     </td>
                   </tr>
                 );

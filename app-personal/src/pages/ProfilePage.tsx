@@ -48,7 +48,7 @@ export function ProfilePage() {
             <Form.Label>Código público</Form.Label>
             <Form.Control value={profile.personalCode} readOnly disabled />
           </Form.Group>
-          <Button type="submit" disabled={busy || name.trim() === profile.name}>
+          <Button variant='warning' type="submit" disabled={busy || name.trim() === profile.name}>
             {busy && <Spinner size="sm" className="me-2" />}Salvar
           </Button>
         </Form>

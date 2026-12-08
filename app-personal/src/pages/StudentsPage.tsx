@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Badge, Button, ButtonGroup, Card, Col, Form, Modal, Row, Spinner, Table } from 'react-bootstrap';
+import { Alert, Badge, Button, Card, Col, Form, Modal, Row, Spinner, Table } from 'react-bootstrap';
 import { InviteModal, type InviteState, formatDate } from '../components/InviteModal';
 import { StudentFormModal } from '../components/StudentFormModal';
 import type { InviteStatus, Student, StudentInvite } from '../models/student';
@@ -129,7 +129,7 @@ export function StudentsPage() {
                 onChange={(e) => setSearch(e.target.value)} />
             </Col>
             <Col md={6} className="text-md-end">
-              <Button onClick={() => openForm(null)}>+ Novo aluno</Button>
+              <Button variant='warning' onClick={() => openForm(null)}>Novo aluno</Button>
             </Col>
           </Row>
 
@@ -165,24 +165,22 @@ export function StudentsPage() {
                     ) : <span className="text-muted">—</span>}
                   </td>
                   <td className="text-end text-nowrap">
-                    <ButtonGroup size="sm">
                       {!student.hasAccount && (
-                        <Button variant="outline-success" onClick={() => void sendInvite(student)} disabled={invite?.loading}>
+                        <Button size='sm' className='me-1' variant="outline-dark" onClick={() => void sendInvite(student)} disabled={invite?.loading}>
                           {pending ? 'Ver convite' : 'Enviar convite'}
                         </Button>
                       )}
                       {pending && (
-                        <Button variant="outline-warning" onClick={() => void handleCancelInvite(student, pending)}
+                        <Button size='sm' className='me-1' variant="outline-dark" onClick={() => void handleCancelInvite(student, pending)}
                           disabled={canceling !== null}>
                           {canceling === pending.id && <Spinner size="sm" className="me-1" />}Cancelar convite
                         </Button>
                       )}
-                      <Button variant="outline-primary" onClick={() => openForm(student)} disabled={!student.editable}
+                      <Button size='sm' className='me-1' variant="outline-dark" onClick={() => openForm(student)} disabled={!student.editable}
                         title={student.editable ? undefined : 'O nome é gerenciado pela própria pessoa ou pelo administrador.'}>
                         Editar
                       </Button>
-                      <Button variant="outline-danger" onClick={() => setUnlinking(student)}>Desvincular</Button>
-                    </ButtonGroup>
+                      <Button size='sm' className='me-1' variant="outline-danger" onClick={() => setUnlinking(student)}>Desvincular</Button>
                   </td>
                 </tr>
                 );

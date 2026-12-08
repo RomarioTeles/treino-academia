@@ -74,7 +74,7 @@ export function StudentFormModal({ show, student, onClose, onSaved }: Props) {
         </Modal.Body>
         <Modal.Footer>
           <Button variant="secondary" onClick={onClose} disabled={saving}>Cancelar</Button>
-          <Button type="submit" disabled={saving}>
+          <Button variant='warning' type="submit" disabled={saving}>
             {saving && <Spinner size="sm" className="me-2" />}{editing ? 'Salvar' : 'Cadastrar'}
           </Button>
         </Modal.Footer>

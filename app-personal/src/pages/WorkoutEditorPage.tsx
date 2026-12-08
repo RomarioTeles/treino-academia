@@ -426,7 +426,7 @@ export function WorkoutEditorPage() {
           onClick={() => setDivisions((ds) => [...ds, { key: newKey(), name: nextDivisionName(ds), exercises: [] }])}>
           <FontAwesomeIcon icon={faPlus} /> Divisão
         </Button>
-        <Button type="submit" disabled={saving}>
+        <Button type="submit" variant='warning' disabled={saving}>
           {saving ? <Spinner size="sm" className="me-2" /> : <FontAwesomeIcon icon={faCloudUpload} />} Salvar ficha
         </Button>
       </div>
