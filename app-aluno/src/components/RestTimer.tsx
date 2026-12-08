@@ -59,7 +59,7 @@ export function RestTimer({ seconds }: { seconds: number }) {
           min={0}
           max={100}
           className="w-100"
-          variant={finished ? 'success' : 'primary'}
+          variant={finished ? 'dark' : 'warning'}
         />
         <span className={`fw-semibold fs-5 ms-2 font-monospace ${finished ? 'text-success' : ''}`} aria-live="polite">
           {mmss(remainingMs / 1000)}

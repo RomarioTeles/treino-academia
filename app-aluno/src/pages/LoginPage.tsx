@@ -37,11 +37,11 @@ export function LoginPage() {
           <Form.Control type="password" autoComplete="current-password" value={password}
             onChange={(e) => setPassword(e.target.value)} disabled={busy} />
         </Form.Group>
-        <Button type="submit" className="w-100" disabled={busy}>
+        <Button variant='warning' type="submit" className="w-100" disabled={busy}>
           {busy && <Spinner size="sm" className="me-2" />}Entrar
         </Button>
       </Form>
-      <div className="mt-3 small text-center"><Link to="/recuperar-senha">Esqueci a senha</Link></div>
+      <div className="mt-3 small text-center"><Link className='text-dark' to="/recuperar-senha">Esqueci a senha</Link></div>
       <p className="text-muted small text-center mt-3 mb-0">
         Ainda não tem conta? Use o link de convite enviado pelo seu personal.
       </p>
