@@ -192,6 +192,7 @@ export function WorkoutEditorPage() {
                 load: e.load ?? '',
                 restSeconds: String(e.restSeconds),
                 notes: e.notes ?? '',
+                supersetExerciseId: e.supersetExerciseId ?? ''
               })),
             })),
           });
