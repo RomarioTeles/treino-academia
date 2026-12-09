@@ -303,7 +303,73 @@ export function WorkoutEditorPage() {
   const studentMissing = Boolean(form.studentId) && !students.some((s) => s.id === form.studentId);
   const pickerDivision = form.divisions.find((d) => d.key === pickerFor);
 
-  
+  function getGroupRange(exercises: ExerciseForm[], index: number) {
+    const exercise = exercises[index];
+    const groupId = exercise.supersetExerciseId;
+
+    let start = index;
+    let end = index;
+
+    if (groupId != null) {
+      while (
+        start > 0 &&
+        exercises[start - 1].supersetExerciseId === groupId
+      ) {
+        start--;
+      }
+
+      while (
+        end < exercises.length - 1 &&
+        exercises[end + 1].supersetExerciseId === groupId
+      ) {
+        end++;
+      }
+    }
+
+    return { start, end };
+  }
+
+  function moveExerciseGroup(
+    exercises: ExerciseForm[],
+    index: number,
+    direction: -1 | 1
+  ) {
+    const { start, end } = getGroupRange(exercises, index);
+
+    const currentGroup = exercises.slice(start, end + 1);
+
+    if (direction === -1) {
+      if (start === 0) return exercises;
+
+      const previousRange = getGroupRange(exercises, start - 1);
+      const previousGroup = exercises.slice(
+        previousRange.start,
+        previousRange.end + 1
+      );
+
+      return [
+        ...exercises.slice(0, previousRange.start),
+        ...currentGroup,
+        ...previousGroup,
+        ...exercises.slice(end + 1),
+      ];
+    }
+
+    if (end === exercises.length - 1) return exercises;
+
+    const nextRange = getGroupRange(exercises, end + 1);
+    const nextGroup = exercises.slice(
+      nextRange.start,
+      nextRange.end + 1
+    );
+
+    return [
+      ...exercises.slice(0, start),
+      ...nextGroup,
+      ...currentGroup,
+      ...exercises.slice(nextRange.end + 1),
+    ];
+  }
 
   return (
     <Form noValidate onSubmit={submit}>
@@ -382,7 +448,33 @@ export function WorkoutEditorPage() {
                 onClick={() => setDivisions((ds) => move(ds, di, 1))}><FontAwesomeIcon icon={faArrowDown} /></Button>
               <Button size={'sm'} variant="outline-primary" disabled={saving} onClick={() => setPickerFor(division.key)}><FontAwesomeIcon icon={faPlus} /> Exercícios</Button>
               <Button size={'sm'} variant="outline-danger" disabled={saving}
-                onClick={() => setDivisions((ds) => ds.filter((d) => d.key !== division.key))}><FontAwesomeIcon icon={faTrash} /> Remover divisão</Button>
+                onClick={() => {
+                  setDivisions((ds) => {
+                    const updatedDivisions = ds.filter((d) => d.key !== division.key);
+
+                    // Exercícios que continuam sendo utilizados nas outras divisões
+                    const usedExerciseIds = new Set(
+                      updatedDivisions.flatMap((d) =>
+                        d.exercises.map((e) => e.exerciseId)
+                      )
+                    );
+
+                    setCatalog((c) => {
+                      const updated = new Map(c);
+
+                      // Remove do catálogo somente os exercícios que não são mais utilizados
+                      division.exercises.forEach((e) => {
+                        if (!usedExerciseIds.has(e.exerciseId)) {
+                          updated.delete(e.exerciseId);
+                        }
+                      });
+
+                      return updated;
+                    });
+
+                    return updatedDivisions;
+                  });
+                }}><FontAwesomeIcon icon={faTrash} /> Remover divisão</Button>
             </div>
           </Card.Header>
           <ListGroup variant="flush">
@@ -393,10 +485,10 @@ export function WorkoutEditorPage() {
               const exercise = catalog.get(item.exerciseId);
               const k = `e${item.key}`;
 
-              const isSuperset = item.supersetExerciseId != null;
+              const isSuperset = !!item.supersetExerciseId;
 
               const previous = division.exercises[ei - 1];
-              const next = division.exercises[ei + 1];
+              //const next = division.exercises[ei + 1];
 
               const isFirstSuperset =
                 isSuperset && previous?.supersetExerciseId !== item.supersetExerciseId;
@@ -412,11 +504,14 @@ export function WorkoutEditorPage() {
                 onChange: (e: { target: { value: string } }) =>
                   updateExercise(division.key, item.key, { [name]: e.target.value } as Partial<ExerciseForm>),
               });
+
+              const { start, end } = getGroupRange(division.exercises, ei);
+
               return (
                 <ListGroup.Item
-                    key={item.key}
-                    className={`${isSuperset ? 'border-3 border-top-0 border-bottom-0 border-end-0 border-warning bg-warning-subtle' : ''}`}
-                  >
+                  key={item.key}
+                  className={`${isSuperset ? 'border-3 border-top-0 border-bottom-0 border-end-0 border-warning bg-warning-subtle' : ''}`}
+                >
                   <div className="d-flex gap-3 align-items-start">
                     <div className="flex-grow-1">
                       {isFirstSuperset && (
@@ -432,18 +527,47 @@ export function WorkoutEditorPage() {
                       <Row>
                         <Col xs={2}><span className="text-muted fw-semibold pt-1">{ei + 1}.</span></Col>
                         <Col xs={10} className='d-flex justify-content-end align-items-baseline gap-2'>
-                          <Button size='sm' variant="outline-secondary" disabled={saving || ei === 0} title="Mover para cima"
-                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, -1) })}><FontAwesomeIcon icon={faArrowUp} /></Button>
-                          <Button size='sm' variant="outline-secondary" disabled={saving || ei === division.exercises.length - 1} title="Mover para baixo"
-                            onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, 1) })}><FontAwesomeIcon icon={faArrowDown} /></Button>
-                          <Button size={'sm'} variant="outline-primary" disabled={saving} onClick={() => {
-                            const groupId = item.supersetExerciseId ?? item.exerciseId;
-                            updateExercise(division.key, item.key, {
-                              supersetExerciseId: groupId,
-                            });
-                            setSupersetExerciseId(groupId);
-                            setPickerFor(division.key);
-                          }}><FontAwesomeIcon icon={faPlus} /> super série</Button>
+                          {(!isSuperset || isFirstSuperset) &&
+                            <Button
+                              size="sm"
+                              variant="outline-secondary"
+                              disabled={saving || start === 0}
+                              title="Mover para cima"
+                              onClick={() =>
+                                updateDivision(division.key, {
+                                  exercises: moveExerciseGroup(division.exercises, ei, -1),
+                                })
+                              }
+                            >
+                              <FontAwesomeIcon icon={faArrowUp} />
+                            </Button>
+                          }
+
+                          {(!isSuperset || isFirstSuperset) &&
+                            <Button
+                              size="sm"
+                              variant="outline-secondary"
+                              disabled={saving || end === division.exercises.length - 1}
+                              title="Mover para baixo"
+                              onClick={() =>
+                                updateDivision(division.key, {
+                                  exercises: moveExerciseGroup(division.exercises, ei, 1),
+                                })
+                              }
+                            >
+                              <FontAwesomeIcon icon={faArrowDown} />
+                            </Button>
+                          }
+                          {(!isSuperset || isFirstSuperset) &&
+                            <Button size={'sm'} variant="outline-primary" disabled={saving} onClick={() => {
+                              const groupId = item.supersetExerciseId ?? item.exerciseId;
+                              updateExercise(division.key, item.key, {
+                                supersetExerciseId: groupId,
+                              });
+                              setSupersetExerciseId(groupId);
+                              setPickerFor(division.key);
+                            }}><FontAwesomeIcon icon={faPlus} /> super série</Button>
+                          }
                           <Button size='sm' variant="outline-danger" disabled={saving} title="Remover da ficha"
                             onClick={() => {
                               updateDivision(division.key, { exercises: division.exercises.filter((e) => e.key !== item.key) });
