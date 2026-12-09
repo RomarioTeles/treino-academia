@@ -158,7 +158,6 @@ export function SessionPage() {
     const sets = progress[ei]?.sets ?? [];
     /** Derivado das séries: não há campo próprio de conclusão do exercício. */
     const completed = sets.length > 0 && sets.every((s) => s.done);
-    const anyDone = sets.some((s) => s.done);
     const exercise = catalog.get(item.exerciseId);
 
     return (
@@ -198,10 +197,16 @@ export function SessionPage() {
         {!completedSession && <div className='ms-auto border-bottom'><RestTimer seconds={item.restSeconds} /></div>}
         {!completedSession && sets.length > 0 && (
           <div className="d-flex mt-3 justify-content-end gap-2">
-            <Button variant="outline-secondary" disabled={!anyDone} onClick={() => setAllSets(ei, false)}>
-              Desfazer
+            <Button variant="outline-secondary" onClick={() => {
+              setAllSets(ei, false);
+              setSelectedExercise(null);
+            }}>
+              Voltar
             </Button>
-            <Button variant="warning" disabled={completed} onClick={() => setAllSets(ei, true)}>
+            <Button variant="warning" disabled={completed} onClick={() => {
+              setAllSets(ei, true);
+              setSelectedExercise(null);
+            }}>
               Concluir exercício
             </Button>
             

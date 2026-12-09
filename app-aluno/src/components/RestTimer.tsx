@@ -44,24 +44,32 @@ export function RestTimer({ seconds }: { seconds: number }) {
       <div className="d-flex align-items-center gap-2 my-2">
         <div className="d-flex align-items-center gap-2">
           {running ? (
-            <Button size='sm' variant="outline-secondary"
-              onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}><FontAwesomeIcon icon={faPause} /></Button>
+            <Button size='sm' variant="warning"
+              onClick={() => { setRemainingMs(Math.max(0, endsAt - Date.now())); setEndsAt(null); }}>
+                <FontAwesomeIcon icon={faPause} />
+              </Button>
           ) : (
-            <Button size='sm' variant="outline-warning" disabled={finished}
+            <Button size='sm' variant="warning" disabled={finished}
               onClick={() => setEndsAt(Date.now() + remainingMs)}>
               <FontAwesomeIcon icon={faPlay} />
             </Button>
           )}
-          <Button size='sm' variant="outline-secondary" onClick={() => { setEndsAt(null); setRemainingMs(seconds * 1000); }}> <FontAwesomeIcon icon={faUndo} /></Button>
+          <Button size='sm' variant="outline-secondary" 
+          onClick={() => { 
+            setEndsAt(null); 
+            let remainingMs = seconds * 1000;
+            setRemainingMs(remainingMs);
+            setEndsAt(Date.now() + remainingMs);
+            }}> <FontAwesomeIcon icon={faUndo} /></Button>
         </div>
         <ProgressBar
           now={progresso}
           min={0}
           max={100}
           className="w-100"
-          variant={finished ? 'dark' : 'warning'}
+          variant={'warning'}
         />
-        <span className={`fw-semibold fs-5 ms-2 font-monospace ${finished ? 'text-success' : ''}`} aria-live="polite">
+        <span className={`fw-semibold fs-5 ms-2 font-monospace`} aria-live="polite">
           {mmss(remainingMs / 1000)}
         </span>
       </div>

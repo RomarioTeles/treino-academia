@@ -1,4 +1,4 @@
-import { type ReactNode, useEffect, useState } from 'react';
+import { type ReactNode, useEffect, useMemo, useState } from 'react';
 import { Alert, Nav } from 'react-bootstrap';
 import { useCatalog } from '../hooks/useCatalog';
 import type { WorkoutSession } from '../models/session';
@@ -11,27 +11,32 @@ interface Props {
   divisionAction?: (index: number) => ReactNode;
   /** Índice da divisão com sessão em andamento (marcada na aba). */
   inProgressIndex?: number;
-  lastSession?: WorkoutSession
+  lastSession?: WorkoutSession | null | undefined;
 }
 
 /** Divisões (abas) e exercícios da ficha, na ordem definida pelo personal. Somente leitura. */
 export function WorkoutContent({ workout, divisionAction, inProgressIndex , lastSession}: Props) {
   const { catalog, muscles, error } = useCatalog(workout.divisions.flatMap((d) => d.exercises.map((e) => e.exerciseId)));
 
-  const nextDivisionIndex = lastSession
+  const nextDivisionIndex = useMemo(() => {
+    console.log(lastSession)
+    return lastSession
     ? ((lastSession.divisionIndex ?? -1) + 1) % workout.divisions.length
     : 0;
+  }, [lastSession, workout])
 
   const [active, setActive] = useState(inProgressIndex ?? 0);
 
   useEffect(() => {
-    setActive(inProgressIndex ?? nextDivisionIndex);
+    setActive(inProgressIndex || nextDivisionIndex);
   }, [inProgressIndex, nextDivisionIndex]);
   
   if (workout.divisions.length === 0) return <Alert variant="info" className="mt-3">Esta ficha ainda não tem divisões.</Alert>;
 
   const index = Math.min(active, workout.divisions.length - 1);
   const division = workout.divisions[index];
+
+  console.log(nextDivisionIndex, index)
 
   return (
     <>

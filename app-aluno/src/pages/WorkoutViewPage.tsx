@@ -111,7 +111,7 @@ export function WorkoutViewPage() {
         </Card.Body>
       </Card>
       <h2 className="h5 my-2">Divisões:</h2>
-      <WorkoutContent workout={workout} divisionAction={divisionAction}
+      <WorkoutContent workout={workout} divisionAction={divisionAction} lastSession={lastSession}
         inProgressIndex={inProgressIndex >= 0 ? inProgressIndex : undefined} />
       <div className="d-flex gap-2 justify-content-end mt-3">
         <Button variant='outline-secondary' size='lg'
