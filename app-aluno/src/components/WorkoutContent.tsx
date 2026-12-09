@@ -89,7 +89,7 @@ export function WorkoutContent({ workout, divisionAction, inProgressIndex, lastS
               </div>
             )}
 
-            {group.map((item, i) => {
+            {group.map((item) => {
               const position = division.exercises.indexOf(item);
 
               return (
