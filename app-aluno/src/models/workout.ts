@@ -11,6 +11,7 @@ export interface WorkoutExercise {
   load: string;
   restSeconds: number;
   notes: string;
+  supersetExerciseId?: string | null;
 }
 
 export interface WorkoutDivision {

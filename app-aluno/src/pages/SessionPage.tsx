@@ -209,7 +209,7 @@ export function SessionPage() {
             }}>
               Concluir exercício
             </Button>
-            
+
           </div>
         )}
       </ExercisePrescription>
@@ -258,6 +258,24 @@ export function SessionPage() {
     )
   }
 
+  const exerciseGroups = exercises.reduce<typeof exercises[]>(
+    (groups, exercise) => {
+      const lastGroup = groups[groups.length - 1];
+
+      if (
+        exercise.supersetExerciseId != null &&
+        lastGroup?.[0]?.supersetExerciseId === exercise.supersetExerciseId
+      ) {
+        lastGroup.push(exercise);
+      } else {
+        groups.push([exercise]);
+      }
+
+      return groups;
+    },
+    []
+  );
+
   return (
     <>
       <Card className={`mb-3 ${completedSession ? 'border-success' : 'border-warning'}`}>
@@ -289,16 +307,36 @@ export function SessionPage() {
       {catalogError && <Alert variant="danger">{catalogError}</Alert>}
       {exercises.length === 0 && <p className="text-muted">Nenhum exercício nesta divisão.</p>}
 
-      {!selectedExercise && exercises.map((item, ei) => {
-        const sets = progress[ei]?.sets ?? [];
-        /** Derivado das séries: não há campo próprio de conclusão do exercício. */
-        const completed = sets.length > 0 && sets.every((s) => s.done);
+      {!selectedExercise && exerciseGroups.map((group, gi) => {
+        const isSuperset = !!group[0].supersetExerciseId;
         return (
-          <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
-            exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed}
-            onClick={() => setSelectedExercise({ item, ei })} mode="itemlist" />
-        );
+          <div
+            key={`${gi}`}
+            className={isSuperset ? 'border border-warning rounded p-2 mb-3' : 'mb-3'}
+          >
+            {isSuperset && (
+              <div className="mb-2">
+                <Badge bg="warning">SUPER SÉRIE</Badge>
+                <small className="text-muted ms-2">
+                  {group.length} exercícios
+                </small>
+              </div>
+            )}
+
+            {group.map((item, ei) => {
+              const sets = progress[ei]?.sets ?? [];
+              /** Derivado das séries: não há campo próprio de conclusão do exercício. */
+              const completed = sets.length > 0 && sets.every((s) => s.done);
+              return (
+                <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
+                  exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed}
+                  onClick={() => setSelectedExercise({ item, ei })} mode="itemlist" />
+              );
+            })}
+          </div>
+        )
       })}
+
 
       {!completedSession && (
         <div className="d-flex gap-2 justify-content-end mt-3">
