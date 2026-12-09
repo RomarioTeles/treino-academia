@@ -30,6 +30,7 @@ interface ExerciseForm {
   load: string;
   restSeconds: string;
   notes: string;
+  supersetExerciseId?: string | null | undefined;
 }
 
 type EditableField = 'sets' | 'reps' | 'load' | 'restSeconds' | 'notes';
@@ -116,6 +117,7 @@ function toInput(form: WorkoutForm): WorkoutInput {
         load: e.load,
         restSeconds: Number(e.restSeconds),
         notes: e.notes,
+        supersetExerciseId: e.supersetExerciseId ?? ""
       })),
     })),
   };
@@ -149,6 +151,7 @@ export function WorkoutEditorPage() {
   const [saving, setSaving] = useState(false);
   const [pickerFor, setPickerFor] = useState<number | null>(null);
   const loadedId = useRef<string | undefined>(undefined);
+  const [supersetExerciseId, setSupersetExerciseId] = useState<string | null>(null);
 
   useEffect(() => {
     // Após criar, a URL muda para /treinos/:id: o formulário já está atualizado.
@@ -216,13 +219,48 @@ export function WorkoutEditorPage() {
 
   const addExercise = (exercise: CatalogExercise) => {
     if (pickerFor === null) return;
+
     setCatalog((c) => new Map(c).set(exercise.id, exercise));
-    setDivisions((ds) => ds.map((d) => (d.key !== pickerFor ? d : {
-      ...d,
-      exercises: [...d.exercises, {
-        key: newKey(), exerciseId: exercise.id, sets: '3', reps: '12', load: '', restSeconds: '60', notes: '',
-      }],
-    })));
+
+    setDivisions((ds) => ds.map((d) => {
+      if (d.key !== pickerFor || d.exercises.some((e) => e.exerciseId === exercise.id)) {
+        return d;
+      }
+
+      const key = newKey();
+
+      const newExercise: ExerciseForm = {
+        key,
+        exerciseId: exercise.id,
+        sets: '3',
+        reps: '12',
+        load: '',
+        restSeconds: '60',
+        notes: '',
+        supersetExerciseId
+      };
+
+      console.log(newExercise)
+
+      if (!supersetExerciseId) {
+        return { ...d, exercises: [...d.exercises, newExercise] };
+      }
+
+      const groupIndexes = d.exercises
+        .map((e, i) => e.supersetExerciseId === supersetExerciseId ? i : -1)
+        .filter((i) => i !== -1);
+
+      if (groupIndexes.length === 0) {
+        return { ...d, exercises: [...d.exercises, newExercise] };
+      }
+
+      const lastIndex = Math.max(...groupIndexes);
+
+      const exercises = [...d.exercises];
+      exercises.splice(lastIndex + 1, 0, newExercise);
+
+      return { ...d, exercises };
+    }));
   };
 
   const submit = async (event: FormEvent) => {
@@ -264,6 +302,8 @@ export function WorkoutEditorPage() {
 
   const studentMissing = Boolean(form.studentId) && !students.some((s) => s.id === form.studentId);
   const pickerDivision = form.divisions.find((d) => d.key === pickerFor);
+
+  
 
   return (
     <Form noValidate onSubmit={submit}>
@@ -352,6 +392,19 @@ export function WorkoutEditorPage() {
             {division.exercises.map((item, ei) => {
               const exercise = catalog.get(item.exerciseId);
               const k = `e${item.key}`;
+
+              const isSuperset = item.supersetExerciseId != null;
+
+              const previous = division.exercises[ei - 1];
+              const next = division.exercises[ei + 1];
+
+              const isFirstSuperset =
+                isSuperset && previous?.supersetExerciseId !== item.supersetExerciseId;
+
+              /*const isLastSuperset =
+                isSuperset && next?.supersetExerciseId !== item.supersetExerciseId;*/
+
+
               const field = (name: EditableField) => ({
                 value: item[name],
                 isInvalid: Boolean(errors[`${k}.${name}`]),
@@ -360,9 +413,22 @@ export function WorkoutEditorPage() {
                   updateExercise(division.key, item.key, { [name]: e.target.value } as Partial<ExerciseForm>),
               });
               return (
-                <ListGroup.Item key={item.key}>
+                <ListGroup.Item
+                    key={item.key}
+                    className={`${isSuperset ? 'border-3 border-top-0 border-bottom-0 border-end-0 border-warning bg-warning-subtle' : ''}`}
+                  >
                   <div className="d-flex gap-3 align-items-start">
                     <div className="flex-grow-1">
+                      {isFirstSuperset && (
+                        <div className="mb-2 d-flex align-items-center gap-2">
+                          <Badge bg="warning">SUPER SÉRIE</Badge>
+                          <small className="text-muted">
+                            {division.exercises.filter(
+                              e => e.supersetExerciseId === item.supersetExerciseId
+                            ).length} exercícios
+                          </small>
+                        </div>
+                      )}
                       <Row>
                         <Col xs={2}><span className="text-muted fw-semibold pt-1">{ei + 1}.</span></Col>
                         <Col xs={10} className='d-flex justify-content-end align-items-baseline gap-2'>
@@ -370,8 +436,23 @@ export function WorkoutEditorPage() {
                             onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, -1) })}><FontAwesomeIcon icon={faArrowUp} /></Button>
                           <Button size='sm' variant="outline-secondary" disabled={saving || ei === division.exercises.length - 1} title="Mover para baixo"
                             onClick={() => updateDivision(division.key, { exercises: move(division.exercises, ei, 1) })}><FontAwesomeIcon icon={faArrowDown} /></Button>
+                          <Button size={'sm'} variant="outline-primary" disabled={saving} onClick={() => {
+                            const groupId = item.supersetExerciseId ?? item.exerciseId;
+                            updateExercise(division.key, item.key, {
+                              supersetExerciseId: groupId,
+                            });
+                            setSupersetExerciseId(groupId);
+                            setPickerFor(division.key);
+                          }}><FontAwesomeIcon icon={faPlus} /> super série</Button>
                           <Button size='sm' variant="outline-danger" disabled={saving} title="Remover da ficha"
-                            onClick={() => updateDivision(division.key, { exercises: division.exercises.filter((e) => e.key !== item.key) })}>
+                            onClick={() => {
+                              updateDivision(division.key, { exercises: division.exercises.filter((e) => e.key !== item.key) });
+                              setCatalog((c) => {
+                                const updated = new Map(c);
+                                updated.delete(item.exerciseId);
+                                return updated;
+                              });
+                            }}>
                             <FontAwesomeIcon icon={faTrash} />
                           </Button>
                         </Col>
@@ -431,8 +512,9 @@ export function WorkoutEditorPage() {
         </Button>
       </div>
 
-      <ExercisePickerModal show={pickerFor !== null} divisionName={pickerDivision?.name ?? ''} muscles={muscles}
-        onClose={() => setPickerFor(null)} onAdd={addExercise} bodyParts={bodyParts} />
+      <ExercisePickerModal show={pickerFor !== null} divisionName={pickerDivision?.name ?? ''} muscles={muscles} values={[...catalog.values()]}
+        onClose={() => { setPickerFor(null); setSupersetExerciseId(null) }} onAdd={addExercise} bodyParts={bodyParts} />
+
     </Form>
   );
 }

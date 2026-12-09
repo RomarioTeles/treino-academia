@@ -16,6 +16,7 @@ export interface WorkoutExercise {
   restSeconds: number;
   /** Opcional. */
   notes: string;
+  supersetExerciseId?: string | null | undefined;
 }
 
 /** Divisão da ficha (A, B, C ou nome definido pelo personal), com os exercícios na ordem de execução. */

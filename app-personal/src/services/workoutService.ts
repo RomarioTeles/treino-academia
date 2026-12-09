@@ -55,6 +55,7 @@ function toData(input: WorkoutInput) {
         load: e.load.trim(),
         restSeconds: e.restSeconds,
         notes: e.notes.trim(),
+        supersetExerciseId: e.supersetExerciseId ?? ''
       })),
     })),
   };

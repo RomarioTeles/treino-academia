@@ -17,10 +17,11 @@ interface Props {
   bodyParts: BodyPart[];
   onClose: () => void;
   onAdd: (exercise: CatalogExercise) => void;
+  values: CatalogExercise[];
 }
 
 /** Pesquisa no catálogo `exercises` por nome (prefixo) e grupo muscular; permite adicionar vários seguidos. */
-export function ExercisePickerModal({ show, divisionName, muscles, bodyParts, onClose, onAdd }: Props) {
+export function ExercisePickerModal({ show, divisionName, muscles, bodyParts, onClose, onAdd, values = [] }: Props) {
   const [form, setForm] = useState<ExerciseSearch>({ search: '', muscle: '', bodyPart: ''});
   const [filters, setFilters] = useState<ExerciseSearch>({ search: '', muscle: '', bodyPart: '' });
   const [items, setItems] = useState<CatalogExercise[]>([]);
@@ -101,8 +102,9 @@ export function ExercisePickerModal({ show, divisionName, muscles, bodyParts, on
 
         {error && <Alert variant="danger" className="py-2">{error}</Alert>}
         <ListGroup>
-          {items.map((exercise) => {
-            const count = added.filter((id) => id === exercise.id).length;
+          {items
+          .map((exercise) => {
+            const count = added.filter((id) => id === exercise.id).length + values.filter(({id}) => id === exercise.id).length;
             return (
               <ListGroup.Item key={exercise.id} className="d-flex align-items-center gap-3">
                 <GifPreview url={exercise.gifUrl} alt={exercise.name} size={64} />
@@ -110,8 +112,8 @@ export function ExercisePickerModal({ show, divisionName, muscles, bodyParts, on
                   <div className="fw-semibold">{exercise.name}</div>
                   <small className="text-muted">{muscleLabels(muscles, exercise.primaryMuscles)}</small>
                 </div>
-                <Button size="sm" variant={count ? 'outline-success' : 'outline-primary'} onClick={() => add(exercise)}>
-                  {count ? `Adicionado (${count})` : 'Adicionar'}
+                <Button size="sm" disabled={!!count} variant={count ? 'outline-success' : 'outline-primary'} onClick={() => add(exercise)}>
+                  {count ? `Adicionado` : 'Adicionar'}
                 </Button>
               </ListGroup.Item>
             );
