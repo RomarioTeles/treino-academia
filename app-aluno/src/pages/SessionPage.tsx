@@ -198,10 +198,10 @@ export function SessionPage() {
         {!completedSession && sets.length > 0 && (
           <div className="d-flex mt-3 justify-content-end gap-2">
             <Button variant="outline-secondary" onClick={() => {
-              setAllSets(ei, false);
+              setAllSets(ei, completed);
               setSelectedExercise(null);
             }}>
-              Voltar
+              Fechar
             </Button>
             <Button variant="warning" disabled={completed} onClick={() => {
               setAllSets(ei, true);
@@ -323,14 +323,24 @@ export function SessionPage() {
               </div>
             )}
 
-            {group.map((item, ei) => {
-              const sets = progress[ei]?.sets ?? [];
-              /** Derivado das séries: não há campo próprio de conclusão do exercício. */
+            {group.map((item) => {
+              // Índice real do exercício na lista completa, não dentro do grupo
+              const exerciseIndex = exercises.indexOf(item);
+
+              const sets = progress[exerciseIndex]?.sets ?? [];
               const completed = sets.length > 0 && sets.every((s) => s.done);
+
               return (
-                <ExercisePrescription key={`${ei}-${item.exerciseId}`} position={ei + 1} item={item}
-                  exercise={catalog.get(item.exerciseId)} muscles={muscles} completed={completed}
-                  onClick={() => setSelectedExercise({ item, ei })} mode="itemlist" />
+                <ExercisePrescription
+                  key={`${exerciseIndex}-${item.exerciseId}`}
+                  position={exerciseIndex + 1}
+                  item={item}
+                  exercise={catalog.get(item.exerciseId)}
+                  muscles={muscles}
+                  completed={completed}
+                  onClick={() => setSelectedExercise({ item, ei: exerciseIndex })}
+                  mode="itemlist"
+                />
               );
             })}
           </div>
